@@ -1,0 +1,21 @@
+#define F(t,p,o) (*(t *)((s8 *)(p) + (o)))
+#define I(p,o) F(s32,p,o)
+typedef struct { s16 d; s16 i; s32 (*f)(void *, ...); } VE;
+typedef struct { VE e[90]; } VT;
+static __inline__ s32 NEG(s32 x) { s32 z = 0; return x < z; }
+#define VC(o,k) (o)->vt->e[k].f((char *)(o) + (o)->vt->e[k].d
+#define VCE(s,o,k) F(VT*,s,(o)+0x54)->e[k].f((char*)(s) + (o) + F(VT*,s,(o)+0x54)->e[k].d
+#define VCO(o,off,k) F(VT*,o,off)->e[k].f((char*)(o) + F(VT*,o,off)->e[k].d
+typedef struct { char p[0x28]; VT *vt; char p2[8]; u32 tag; char p3[0xc]; char name[8]; } O; typedef struct { char p[0x10]; O *o; void *x14; } S; static __inline__ u32 getTag(O *o) { return o->tag; }
+#define TAGS while (({ s32 t = VC(p->o,20)); t; }) != 6)
+#define OPEN if (VC(p->o,20)) != 5) VC(p->o,19), 5);
+#define NAME(c) O *o = p->o; VC(o,20)); c;
+typedef struct { s32 v[14]; } A14; typedef struct { s32 v[33]; } A33; typedef struct { s32 v[15]; } A15; typedef struct { s32 v[32]; } A32; typedef struct { s32 v[39]; } A39; typedef struct { s32 v[40]; } A40; typedef struct { s32 a,b,c,d; } R4; typedef struct { char c[8]; } N8; typedef struct { f32 x,y,z; } V;
+extern char displayNameBuffer[]; int copyFixedString(void*,void*,int); void *memset(void*,int,unsigned);
+static __inline__ void setname(char *q) { if (q) { copyFixedString(displayNameBuffer, q, 0x100); displayNameBuffer[0xff] = 0; } else displayNameBuffer[0] = 0; }
+
+
+typedef struct { char p[0x34]; char o[0x18]; V v; char q[0x38]; u32 f; char r[0x3c]; } E; static __inline__ void cp(V *d, V *s) { d->x = s->x; d->y = s->y; d->z = s->z; } void computeSuspensionOffset(void*,void*,void*), readObjectPosition(void*,void*);
+
+/* For each enabled element, computes the per-step change from its start offset to its suspension offset, then stores it in the element. */
+void computeSuspensionSteps(void *s) { V step, start, end; s32 index = 0; E *elem = F(E*,s,0x7c); s32 steps = I(F(void*,s,0x58),0xc); I(s,0x70) = 1; I(s,0x74) = steps; while (1) { if (index >= I(s,0x60)) break; if (elem->f & 1) { readObjectPosition(elem->o, &start); computeSuspensionOffset(s, elem, &end); step.x = (end.x - start.x) / (f32)I(s,0x74); step.y = (end.y - start.y) / (f32)I(s,0x74); step.z = (end.z - start.z) / (f32)I(s,0x74); cp(&elem->v, &step); } index++; elem++; } }

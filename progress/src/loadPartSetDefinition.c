@@ -1,0 +1,24 @@
+typedef struct { s16 d, i; s32 (*f)(); } VE; typedef struct { char p[0x28]; VE *vt; char q[0x18]; char x44[1]; } P; extern void expectToken(P *, s32), copyFixedString(char *, char *, s32); extern s32 readInt(P *), readArrayCount(P *); extern f32 readFloat(P *);
+#define NEXT(p) (p)->vt[20].f((char *)(p) + (p)->vt[20].d)
+#define ERR(p, k) (p)->vt[19].f((char *)(p) + (p)->vt[19].d, k)
+#define FL(p) readFloat(p)
+#define IN(p) readInt(p)
+#define NAME(p, d) NEXT(p); copyFixedString(d, (p)->x44, 8)
+extern void *allocMemBlock(u32), *allocInMemRegion(u32); extern void pushMemRegion(s32), popMemRegion(void), fatalError(void *, s32, s32, s32), freeHeapBlock(void *), func_80009E30_(void), setExtension(P *, char *), addName(void *, char *, void *), allocNameTableEntries(void *, s32); extern P *initDerivedObject(void *); extern void initBaseObject(P *);
+#define VT D_800CC968
+#define NO D_800CC940
+#define EXT D_800CC944
+typedef struct { f32 x, y, z; } V; typedef struct { s32 x0; u8 x4, x5, x6, x7, x8, x9, xa, xb, xc, xd, xe, xf; } E2; typedef struct { s32 x0, x4; E2 *x8; u32 xc; } E; typedef struct { VE *vt; } H; typedef struct { char p[0xec]; VE *vt; } J; typedef struct { char p[0x5c]; s32 x5c; } K; typedef struct { s32 a, b; VE *vt; K xc; char p[0x9c - 0x6c]; J *x9c; s32 xa0; H *xa4; E *xa8; f32 xac; u32 xb0; s32 xb4, xb8, xbc, xc0; char xc4, xc5[3]; } O; typedef struct { s32 x0, x4, x8, xc, x10; f32 x14; s32 x18, x1c, x20, x24, x28, x2c; s16 x30; s32 x34; } ST; extern VE D_800CC968[]; extern char D_800CC940[], D_800CC944[], D_800CC94C[]; extern s32 partMemRegion; extern E *findNameTableEntry(O *, char *); extern void buildRingMesh(char *, ST *), initViewState(K *, s32, f32), setObjectPosition(K *, V *), buildLookMatrix(K *, V *, V *), setS32ByIndex(s32, s32, s32); extern s32 findListEntryByName(s32, char *);
+static __inline__ P *mk(void) { P *q = allocInMemRegion(0x658); initBaseObject(q); q->vt = VT; return q; }
+#define OPEN(p, bin, k) if (bin) { p = initDerivedObject(allocInMemRegion(0x654)); if (p == 0) fatalError(NO, 0, 0, 0); setExtension(p, EXT); } else { p = mk(); if (p == 0) fatalError(NO, 0, 0, 0); } p->vt[17].f((char *)p + p->vt[17].d, k);
+#define SHUT(p) p->vt[9].f((char *)p + p->vt[9].d); if (p) p->vt[7].f((char *)p + p->vt[7].d, 3);
+#define PD(k) expectToken(p, k);
+#define EE o->xa8[i].x8[j]
+/* Reads a part set definition (token stream or binary) into the object: its entries with their sub-entries and colours, an optional name reference and float, then builds its ring mesh, view and part slot. */ void loadPartSetDefinition(O *o, s32 a1, H *a2, s32 name, s32 a5, s32 bin) { P *p; char buf[8]; u32 i, j, t; E *r; if (o->xa4) o->vt[3].f((char *)o + o->vt[3].d); o->xa4 = a2; OPEN(p, bin, name) PD(0x2C) PD(7) o->xb0 = IN(p); PD(8) pushMemRegion(partMemRegion); o->xa8 = allocMemBlock(o->xb0 * 16); popMemRegion(); if (o->xa8 == 0) fatalError(NO, 0, 0, 0); allocNameTableEntries(o, o->xb0); PD(5)
+i = 0; while (1) { if (i >= o->xb0) break; o->xa8[i].x0 = 0; o->xa8[i].x4 = 0; o->xa8[i].x8 = 0; o->xa8[i].xc = 0; PD(0x27) PD(7) o->xa8[i].xc = IN(p); PD(8) pushMemRegion(partMemRegion); o->xa8[i].x8 = allocMemBlock(o->xa8[i].xc * 16); popMemRegion(); if (o->xa8[i].x8 == 0) fatalError(NO, 0, 0, 0); NAME(p, buf); addName(o, buf, &o->xa8[i]); PD(5)
+j = 0; while (1) { if (j >= o->xa8[i].xc) break; EE.x0 = 1000; EE.x4 = 0xFF; EE.x5 = 0xFF; EE.x6 = 0xFF; EE.x7 = 0xFF; EE.x8 = 0xFF; EE.x9 = 0xFF; EE.xa = 0xFF; EE.xb = 0xFF; EE.xc = 0xFF; EE.xd = 0xFF; EE.xe = 0xFF; EE.xf = 0xFF; PD(0x27) PD(5) while ((t = NEXT(p)) != 6) { switch (t) { case 0x28: EE.x0 = IN(p); break; case 0x29: EE.x4 = IN(p); EE.x5 = IN(p); EE.x6 = IN(p); break; case 0x2A: EE.x8 = IN(p); EE.x9 = IN(p); EE.xa = IN(p); break; case 0x2B: EE.xc = IN(p); EE.xd = IN(p); EE.xe = IN(p); break; default: ERR(p, 0); break; } } j++; } PD(6) i++; } PD(6)
+r = 0; if (NEXT(p) == 0x2D) { NAME(p, buf); r = findNameTableEntry(o, buf); } if (r == 0) o->xb8 = 0; else o->xb8 = r - o->xa8; if (NEXT(p) == 0x2E) o->xac = FL(p); SHUT(p)
+o->xb4 = 0; o->xbc = 0; o->xc0 = 0; o->xa0 = o->xa4->vt[6].f((char *)o->xa4 + o->xa4->vt[6].d);
+{ ST st; st.x0 = a1; st.x4 = o->xa0; st.x18 = 0xB; st.x1c = 1; st.x20 = 0; st.x24 = 0; st.x8 = 0; st.xc = 0; st.x10 = 0; st.x28 = 1; st.x2c = 0; st.x30 = 1; st.x34 = 0; st.x14 = 100.0f; buildRingMesh(o->xc5, &st); }
+{ V a, b, c; K *k = &o->xc; initViewState(k, o->xa0, 1e37f); k->x5c |= 2; c.x = 0.0f; c.y = 0.0f; c.z = 0.0f; a.x = 1.0f; a.y = 0.0f; a.z = 0.0f; b.x = 0.0f; b.y = 0.0f; b.z = 1.0f; setObjectPosition(k, &c); buildLookMatrix(k, &a, &b); }
+{ s32 l = o->xa0; copyFixedString(buf, D_800CC94C, 8); setS32ByIndex(l, 0, findListEntryByName(a1, buf)); } o->x9c = (J *)o->xa4->vt[3].f((char *)o->xa4 + o->xa4->vt[3].d); { J *q = o->x9c; ((void (*)(char *, s32, s32, s32, f32))q->vt[6].f)((char *)q + q->vt[6].d, a1, a5, bin, 1.0f); } }

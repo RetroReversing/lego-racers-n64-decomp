@@ -1,0 +1,5 @@
+typedef struct { s16 fc; } Lp; typedef struct { u32 in, out; s16 ff, fb, gain; f32 rsinc, rsval; s32 rsd; f32 rsg; Lp *lp; void *rs; } Dl; typedef struct { char p[0x20]; Dl *d; } Fx; extern struct { char p[0x40]; s32 rate; } *audioSynth; void initLowPassFilter(Lp *);
+
+/* Sets one parameter of a delay-line effect. id 2.. encodes the line (id-2)/8 and the parameter (id-2)%8. */
+s32 setDelayParam(void *fl, s32 id, void *pv) { Fx *fx = (Fx *)fl; s32 param = (id - 2) % 8; s32 line = (id - 2) / 8; s32 value = *(s32 *)pv; switch (param) { case 0: fx->d[line].in = (u32)value & 0xfffffff8; break; case 1: fx->d[line].out = (u32)value & 0xfffffff8; break; case 3: fx->d[line].ff = value; break; case 2: fx->d[line].fb = value; break; case 4: fx->d[line].gain = value; break; case 5: fx->d[line].rsinc = ((((f32)value) / 1000.0f) * 2.0) / audioSynth->rate; break;
+case 6: { f64 g = ((f32)value) / 173123.404906676; s32 n = fx->d[line].out - fx->d[line].in; f64 l = n; if (n < 0) l += 4294967296.0; fx->d[line].rsg = g * l; break; } case 7: if (fx->d[line].lp) { fx->d[line].lp->fc = value; initLowPassFilter(fx->d[line].lp); } break; } return 0; }

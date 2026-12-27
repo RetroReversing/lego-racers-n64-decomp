@@ -1,0 +1,4 @@
+typedef struct { char p[0x2CA4]; s32 x; } G;
+typedef struct { char p[0x68]; s32 n; char p1[0xC8-0x6C]; G *g; char p2[4]; s32 arr[1]; } S;
+void packPartKey(s32, u8 *); s32 isPanelMaskFull(void *);
+/* Appends the index of each part in partTable whose class passes classMask to the selection's arr, skipping the entry already keyed to the current selection. */ void gatherMaskedParts(S *p, char *partTable, char *g, u32 classMask) { s32 partIdx = 0; s32 specialClass = 0x80; s32 bit = 1; u8 key[8]; loop: if (partIdx < *(s32 *)(partTable + 4)) { packPartKey(p->g->x, key); if (key[0] != partIdx) { s32 partClass = (u8)(partTable + partIdx)[0x158]; s32 keep; if (partClass == specialClass) keep = isPanelMaskFull(g + 0x2380); else { if (partClass < 3) goto add; keep = (bit << (partClass - 3)) & classMask; } if (!keep) goto next; } add: p->arr[p->n++] = partIdx; next: partIdx++; goto loop; } }

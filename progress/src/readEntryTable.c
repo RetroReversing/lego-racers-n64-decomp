@@ -1,0 +1,15 @@
+typedef struct { s16 d; s16 i; s32 (*f)(void*, ...); } VE;
+#define VC(o,v,k) (o)->v->e[k].f((char *)(o) + (o)->v->e[k].d
+typedef struct { VE e[60]; } VT;
+#define P(o,off,t) (*(t*)((char*)(o)+(off)))
+void fatalError(const char *, s32, s32, s32);
+void *allocMemBlock(u32); void freeMemBlock(void *);
+#define W(c) while (({ int z_ = (c); z_; }))
+
+
+void pushMemRegion(void *); void popMemRegion(void); void *allocInMemRegion(u32); typedef struct { char p[0x28]; VT *v; char q[4]; s32 f30; s32 p34; s32 x38; char q2[8]; char s[8]; } P0; void expectToken(P0 *, s32); s32 readInt(P0 *); f32 readFloat(P0 *); u32 readArrayCount(P0 *); void copyFixedString(char *, const char *, s32); void memset(void *, s32, s32); void addName(void *, char *, void *); void allocNameTableEntries(void *, u32); P0 *initDerivedObject(P0 *); void initBaseObject(P0 *); void setExtension(P0 *, const char *);
+typedef struct { char nm[8]; u32 x8; s32 xc, x10; char nm2[8]; f32 a[3], b[3], c[3], x40, x44, x48; } E; typedef struct { char p[0x50]; u32 x50; char q[0x24]; u32 n; E *a; } T;
+
+/* Reads the entry table: a count, then for each entry a name, an anchor point and its int, float
+   and sub-record fields. An entry id at or above the table limit (x50) is an error. */
+void readEntryTable(T *table, P0 *parser) { u32 i; s32 token; E *entry; f32 v[3]; s32 hasAnchor; f32 unit; table->n = readArrayCount(parser); table->a = allocMemBlock(table->n * sizeof(E)); memset(table->a, 0, table->n * sizeof(E)); entry = table->a; v[0] = 0.0f; v[1] = 0.0f; v[2] = 0.0f; unit = 1.0f; for (i = 0; ({ s32 z = i < table->n; z; }); i++) { expectToken(parser, 0x43); if (VC(parser, v, 20)) != 2) { parser->f30 = 1; entry->nm[0] = 0; } else copyFixedString(entry->nm, parser->s, 8); expectToken(parser, 5); hasAnchor = 0; entry->x8 = -1; entry->b[0] = unit; entry->x40 = unit; entry->c[2] = -1.0f; entry->x44 = 100.0f; entry->x48 = 65.0f; while ((token = VC(parser, v, 20))) != 6) { switch (token) { case 0x2f: entry->x8 = readInt(parser); if (entry->x8 >= table->x50 && table->x50 != 0) VC(parser, v, 19), 15); entry->xc = readInt(parser); break; case 0x35: token = VC(parser, v, 20)); if (token == 2) { entry->x10 = -1; copyFixedString(entry->nm2, parser->s, 8); } else { if (token != 4) VC(parser, v, 19), 4); entry->x10 = parser->x38; entry->nm2[0] = 0; } break; case 0x31: entry->a[0] = readFloat(parser); entry->a[1] = readFloat(parser); entry->a[2] = readFloat(parser); break; case 0x44: hasAnchor = 1; v[0] = readFloat(parser); v[1] = readFloat(parser); v[2] = readFloat(parser); break; case 0x32: entry->b[0] = readFloat(parser); entry->b[1] = readFloat(parser); entry->b[2] = readFloat(parser); entry->c[0] = -readFloat(parser); entry->c[1] = -readFloat(parser); entry->c[2] = -readFloat(parser); break; case 0x45: entry->x40 = readFloat(parser); break; case 0x46: entry->x44 = readFloat(parser); break; case 0x47: entry->x48 = readFloat(parser); break; default: VC(parser, v, 19), 0); break; } } if (hasAnchor) { entry->b[0] = v[0] - entry->a[0]; entry->b[1] = v[1] - entry->a[1]; entry->b[2] = v[2] - entry->a[2]; } entry++; } expectToken(parser, 6); }

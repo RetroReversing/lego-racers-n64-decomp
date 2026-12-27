@@ -1,0 +1,2 @@
+typedef struct { s16 d, i; s32 (*f)(void *, s32); } VE; typedef struct { s32 p[9]; VE *vt; } A; typedef struct { s32 a[4]; s32 x10; s32 b[4]; A *o; s32 c[15]; s32 x64; } O;
+/* If the entry is active (field 0x10 set) and not stopped (field 0x64 clear), calls the child's slot-8 handler with the given argument. */ void notifyActiveChild(O *o, s32 b) { if (o->x10 && !o->x64) o->o->vt[8].f((char *)o->o + o->o->vt[8].d, b); }

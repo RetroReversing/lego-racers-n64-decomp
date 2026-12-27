@@ -1,0 +1,2 @@
+typedef struct { char p[0x84]; f32 f[3]; } T; typedef struct { s32 a[5]; s32 x14; s32 b[2]; T *t; f32 f24[3]; s32 x30; } O;
+/* Copies the saved vec3 at obj+0x24 into obj->target->f, or fills it with -1 when the flag at obj+0x30 is set, then sets obj+0x14 to 3. */ void copyOverrideVector(O *obj) { u32 axis = 0; while (1) { if (axis >= 3) break; if (obj->x30) obj->t->f[axis] = -1.0f; else obj->t->f[axis] = obj->f24[axis]; axis++; } obj->x14 = 3; }

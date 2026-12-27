@@ -1,0 +1,31 @@
+typedef unsigned long U32L; typedef long S32L;
+typedef void *OSMesg;
+typedef struct OSMesgQueue_s { void *a, *b; S32L v, f, m; OSMesg *msg; } OSMesgQueue;
+typedef struct OSThread_s { char p[0x1b0]; } OSThread;
+struct NNScClient { struct NNScClient *next; OSMesgQueue *msgQ; };
+struct NNSched { U32L retraceMsg; U32L prenmiMsg;
+ OSMesgQueue audioRequestMQ; OSMesg audioRequestBuf[8]; OSMesgQueue graphicsRequestMQ; OSMesg graphicsRequestBuf[8];
+ OSMesgQueue retraceMQ; OSMesg retraceMsgBuf[8]; OSMesgQueue rspMQ; OSMesg rspMsgBuf[8]; OSMesgQueue rdpMQ; OSMesg rdpMsgBuf[8];
+ OSMesgQueue waitMQ; OSMesg waitMsgBuf[8]; OSThread schedulerThread; OSThread audioThread; OSThread graphicsThread;
+ struct NNScClient *clientList; void *curGraphicsTask; void *curAudioTask; void *graphicsTaskSuspended; U32L firstTime; };
+struct NNScPerf { U32L gtask_cnt; U32L autask_cnt; u64 retrace_time; u64 gtask_stime[8]; u64 rdp_etime[8]; u64 rsp_etime[8]; u64 autask_stime[4]; u64 autask_etime[4]; u64 pad110; };
+void osCreateMesgQueue(OSMesgQueue *, OSMesg *, S32L); void osViSetEvent(OSMesgQueue *, OSMesg, U32L); void osSetEventMesg(U32L, OSMesgQueue *, OSMesg);
+void osCreateThread(OSThread *, S32L, void (*)(void *), void *, void *, S32L); void osStartThread(OSThread *);
+void nnscSchedulerLoop(void *); void audioTaskLoop(void *); void graphicsTaskLoop(void *); extern u64 D_800292B0[], D_8002B2B0[], D_8002D2B0[];
+/* Resets the scheduler state, creates its message queues, hooks the retrace/RSP/RDP events, and starts the scheduler, audio and graphics threads. */ void initScheduler(struct NNSched *sched) {
+    sched->curGraphicsTask = 0; sched->curAudioTask = 0; sched->graphicsTaskSuspended = 0; sched->clientList = 0; sched->firstTime = 1;
+    sched->retraceMsg = 1; sched->prenmiMsg = 3;
+    osCreateMesgQueue(&sched->retraceMQ, sched->retraceMsgBuf, 8);
+    osCreateMesgQueue(&sched->rspMQ, sched->rspMsgBuf, 8);
+    osCreateMesgQueue(&sched->rdpMQ, sched->rdpMsgBuf, 8);
+    osCreateMesgQueue(&sched->graphicsRequestMQ, sched->graphicsRequestBuf, 8);
+    osCreateMesgQueue(&sched->audioRequestMQ, sched->audioRequestBuf, 8);
+    osCreateMesgQueue(&sched->waitMQ, sched->waitMsgBuf, 8);
+    osViSetEvent(&sched->retraceMQ, (OSMesg)666, 1);
+    osSetEventMesg(4, &sched->rspMQ, (OSMesg)667);
+    osSetEventMesg(9, &sched->rdpMQ, (OSMesg)668);
+    osSetEventMesg(14, &sched->retraceMQ, (OSMesg)669);
+    osCreateThread(&sched->schedulerThread, 19, nnscSchedulerLoop, sched, D_800292B0, 120); osStartThread(&sched->schedulerThread);
+    osCreateThread(&sched->audioThread, 18, audioTaskLoop, sched, D_8002B2B0, 110); osStartThread(&sched->audioThread);
+    osCreateThread(&sched->graphicsThread, 17, graphicsTaskLoop, sched, D_8002D2B0, 100); osStartThread(&sched->graphicsThread);
+}

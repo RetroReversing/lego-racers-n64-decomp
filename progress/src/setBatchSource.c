@@ -1,0 +1,4 @@
+typedef struct { s16 d, i; s32 (*f)(); } VE; typedef struct { VE *vt; } A; typedef struct { s32 a[2]; VE *vt; } Q; typedef struct { s32 a[7]; s32 x1c; } R; typedef struct { s32 a[3]; s32 xc; } C; typedef struct { s32 a; Q *x4; A *x8; C *xc; s32 x10, x14; } O; extern void releaseBatchSlot(O *);
+
+/* Points a batch at a new source and config: releases any previous item, stores the source and config, then creates an item from the source's factory and starts it with the source's id. */
+void setBatchSource(O *batch, A *source, C *config, s32 flags) { Q *item; s32 id; if (batch->x4) releaseBatchSlot(batch); batch->xc = config; batch->x14 = flags | 8; batch->x10 = batch->xc->xc; batch->x8 = source; id = ((R *)source->vt[2].f((char *)source + source->vt[2].d))->x1c; item = batch->x4 = (Q *)batch->x8->vt[5].f((char *)batch->x8 + batch->x8->vt[5].d, batch->x8->vt); item->vt[9].f((char *)item + item->vt[9].d, id, batch, batch->x10); }

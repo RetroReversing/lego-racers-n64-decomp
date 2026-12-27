@@ -1,0 +1,1 @@
+/* Reads the little-endian u16 that follows a table of table[0]*table[1] entries (the two header bytes give rows and row size). */ s32 readTableTrailerU16(u8 *table) { s32 count = table[0] * table[1]; u8 *entry; entry = (u8 *)((count + 1) * 2); entry += (s32)table; return entry[0] | (entry[1] << 8); }

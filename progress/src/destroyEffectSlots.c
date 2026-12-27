@@ -1,0 +1,22 @@
+typedef struct { void *vt; char p[0x230]; } O; extern char slotObjectVtable[]; extern void destroyObjectBlocks(O *), destroyEntryBase(void *, s32), freeHeapBlock(void *);
+/* Destructor: resets the vtable, runs the base destructor, destroys each effect slot, and frees the object when flags bit 0 is set. */ void destroyEffectSlots(O *self, s32 flags) { self->vt = slotObjectVtable; destroyObjectBlocks(self);
+ destroyEntryBase((char *)self + 0x218, 2);
+ destroyEntryBase((char *)self + 0x204, 2);
+ destroyEntryBase((char *)self + 0x1f0, 2);
+ destroyEntryBase((char *)self + 0x1dc, 2);
+ destroyEntryBase((char *)self + 0x1c8, 2);
+ destroyEntryBase((char *)self + 0x1b4, 2);
+ destroyEntryBase((char *)self + 0x1a0, 2);
+ destroyEntryBase((char *)self + 0x18c, 2);
+ destroyEntryBase((char *)self + 0x178, 2);
+ destroyEntryBase((char *)self + 0x164, 2);
+ destroyEntryBase((char *)self + 0x150, 2);
+ destroyEntryBase((char *)self + 0x13c, 2);
+ destroyEntryBase((char *)self + 0x120, 2);
+ destroyEntryBase((char *)self + 0x10c, 2);
+ destroyEntryBase((char *)self + 0xf8, 2);
+ destroyEntryBase((char *)self + 0xe4, 2);
+ destroyEntryBase((char *)self + 0xd0, 2);
+ destroyEntryBase((char *)self + 0xbc, 2);
+ destroyEntryBase((char *)self + 0xa8, 2);
+ if (flags & 1) freeHeapBlock(self); }

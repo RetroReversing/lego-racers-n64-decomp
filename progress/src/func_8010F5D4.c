@@ -1,0 +1,3 @@
+typedef struct { s32 a, b, c; } V3;
+typedef struct { u8 pad[0x140]; s32 x140, x144, x148, x14c, x150, x154[6], x16c, x170, x174, x178, x17c[2], x184[2], x18c, x190; V3 x194[6], x1dc[6], x224[6]; s32 x26c[6]; u8 p284[0x294 - 0x284]; s32 x294, x298; u8 x29c; } T;
+void func_8010F5D4(T *a) { u32 i; a->x140 = 0; a->x148 = 0; a->x144 = 0; a->x14c = 0; for (i = 0; i < 6; i++) { a->x154[i] = 0; a->x194[i].a = 0; a->x194[i].b = 0; a->x194[i].c = 0; a->x1dc[i].a = 0; a->x1dc[i].b = 0; a->x1dc[i].c = 0; a->x224[i].a = 0; a->x224[i].b = 0; a->x224[i].c = 0; a->x26c[i] = 0; } a->x16c = 0; a->x170 = 0; a->x174 = 0; a->x178 = 0; for (i = 0; i < 2; i++) { a->x17c[i] = 0; a->x184[i] = 0; } a->x18c = 0; a->x190 = 0; a->x294 = 0; a->x298 = 0; a->x29c = 0; }

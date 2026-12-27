@@ -1,0 +1,7 @@
+typedef struct { f32 x, y, z; } V; void vec3Normalize(V *, V *);
+static __inline__ void sub(V *o, V *a, V *b) { o->x = a->x - b->x; o->y = a->y - b->y; o->z = a->z - b->z; }
+static __inline__ void add(V *o, V *a, V *b) { o->x = a->x + b->x; o->y = a->y + b->y; o->z = a->z + b->z; }
+static __inline__ void scl(V *o, V *a, f32 s) { o->x = a->x * s; o->y = a->y * s; o->z = a->z * s; }
+static __inline__ f32 dot(V *a, V *b) { return a->x * b->x + a->y * b->y + a->z * b->z; }
+/* Steps pos toward target by speed * dt along the direction to the target. Returns 1 once pos is within the squared radius of target or has passed it, otherwise 0. */
+s32 moveTowardTarget(V *target, V *pos, f32 radiusSq, f32 speed, f32 dt) { V toTarget, toTargetAfter, step; V *dir; f32 dist; toTarget.x = target->x - pos->x; toTarget.y = target->y - pos->y; toTarget.z = target->z - pos->z; if (toTarget.x * toTarget.x + toTarget.y * toTarget.y + toTarget.z * toTarget.z < radiusSq) return 1; vec3Normalize(&toTarget, &toTarget); dist = speed * dt; dir = &toTarget; step.x = toTarget.x * dist; step.y = dir->y * dist; step.z = dir->z * dist; pos->x += step.x; pos->y += step.y; pos->z += step.z; toTargetAfter.x = target->x - pos->x; toTargetAfter.y = target->y - pos->y; toTargetAfter.z = target->z - pos->z; if (toTargetAfter.x * toTarget.x + toTargetAfter.y * dir->y + toTargetAfter.z * dir->z <= 0.0f) return 1; return 0; }

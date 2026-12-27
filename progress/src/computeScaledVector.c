@@ -1,0 +1,5 @@
+typedef struct { s16 d, i; s32 (*f)(); } VE; typedef struct { f32 x, y, z, w; } V; typedef struct { char p[0x34]; f32 x34; } S; typedef struct { char p[0x24]; VE *vt; char q[0x30]; f32 x58; char r[0x1c]; S *x78; } A; typedef struct { s32 a[2]; A *x8; } O; extern void propagateVectorChain(s32, s32, V *, V *);
+static __inline__ void scaleVector(V *v, f32 s, V *r) { r->x = v->x * s; r->y = v->y * s; r->z = v->z * s; }
+/* Computes the owner's offset vector for the given index, scales it by the node's scale and the owner's factor, and writes it to out through the node's transform slot. */
+void computeScaledVector(O *owner, s32 index, V *out) { V origin, offset; f32 s; A *node; s32 handle; node = owner->x8; node->vt[24].f((char *)node + node->vt[24].d, 0); node = owner->x8; handle = node->vt[23].f((char *)node + node->vt[23].d, 0); origin.x = 0.0f; origin.y = 0.0f; origin.z = 0.0f; propagateVectorChain(handle, index, &origin, &offset);
+ { f32 k = owner->x8->x78->x34; scaleVector(&offset, owner->x8->x58 * k, &offset); } node = owner->x8; node->vt[12].f((char *)node + node->vt[12].d, &offset, out); }

@@ -1,0 +1,9 @@
+#define F(t,p,o) (*(t *)((s8 *)(p) + (o)))
+#define I(p,o) F(s32,p,o)
+#define currentMap I(F(char*,world,0),0x1c)
+extern char D_8002FB34[]; int copyFixedString(void*,void*,int);
+static __inline__ void setStatusText(char *q) { if (q) { copyFixedString(D_8002FB34, q, 0x100); D_8002FB34[0xff] = 0; } else D_8002FB34[0] = 0; }
+extern char D_800CD434[], D_800CD448[], D_800CD458[], D_800CD468[], D_800CD478[], D_800CD488[], D_800CD498[], D_800CD4A4[], D_800CD4B0[];
+void loadPieceModel(void*,void*,s32), releaseAndSetMaterialSlot(void*,s32,s32), initPartModel(void*,void*,s32,s32), loadEntryList(void*,void*,s32), setupSceneModel(void*,s32,s32,void*,void*), loadEntryFile(void*,void*,void*,void*,s32), parseEntryTableBlock(void*,s32*), addAllSlotPairs(void*);
+/* Loads the course assets for a world: the file set for the variant, the entry lists, and the course data, then starts the course. */
+void loadCourseAssets(char *owner, char *world, s32 variant) { s32 courseArgs[5]; s32 a, b; if (!world) world = F(char*,owner,0x354); setStatusText(D_800CD434); a = I(F(char*,F(char*,world,0),4),0x6c); b = I(F(char*,F(char*,world,0),4),0x78); if (variant) { loadPieceModel(world + 0x2cc0, D_800CD448, currentMap); releaseAndSetMaterialSlot(world + 0x3c84, a, b); initPartModel(world + 0x3c84, D_800CD458, currentMap, 1); } else { loadPieceModel(world + 0x2cc0, D_800CD468, currentMap); releaseAndSetMaterialSlot(world + 0x3c84, a, b); initPartModel(world + 0x3c84, D_800CD478, currentMap, 1); } loadEntryList(world + 0x3c84, D_800CD488, currentMap); setupSceneModel(world + 0x2cf8, a, b, world + 0x2cc0, world + 0x3c84); loadEntryFile(world + 0x2cac, D_800CD498, world + 0x2cc0, world + 0x3c84, currentMap); courseArgs[2] = -1; courseArgs[0] = a; courseArgs[1] = b; courseArgs[3] = (s32)D_800CD4A4; courseArgs[4] = currentMap; parseEntryTableBlock(world + 0x3d3c, courseArgs); addAllSlotPairs(world + 0x3d3c); setStatusText(D_800CD4B0); }

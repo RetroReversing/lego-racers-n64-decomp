@@ -1,0 +1,43 @@
+/* machine draft (m2c) for gcc-2.7.2-kmc -G0 -mips3 -mgp32 -mfp32 -O2, tried by autopilot */
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_BITS_F32(expr) (m2c_bits = (u32)(expr), *(f32 *)&m2c_bits)
+extern u32 m2c_bits;
+#define M2C_PTR_FROM_F32(type, expr) ((type)(m2c_fbits = (expr), *(u32 *)&m2c_fbits))
+extern f32 m2c_fbits;
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+M2C_UNK multiplyMatrix4x4(void *, void *, void *);      /* extern */
+M2C_UNK updateViewportScale();                            /* extern */
+
+/* Refreshes an object's viewport scale and view callbacks when its flags ask for it, then combines two matrices into the third. */
+void refreshObjectMatrices(void *obj) {
+    s32 flags;
+    void *view;
+    void *view2;
+
+    flags = M2C_FIELD(obj, s32 *, 0x2C);
+    if (flags & 3) {
+        if (flags & 2) {
+            updateViewportScale();
+        }
+        if (M2C_FIELD(obj, s32 *, 0x2C) & 1) {
+            view = M2C_FIELD(obj, M2C_UNK **, 0x11C);
+            M2C_FIELD(view, M2C_UNK (**)(void *), 0xC)(obj + M2C_FIELD(view, s16 *, 8));
+        }
+        if (M2C_FIELD(obj, s32 *, 0x2C) & 2) {
+            view2 = M2C_FIELD(obj, M2C_UNK **, 0x11C);
+            M2C_FIELD(view2, M2C_UNK (**)(void *), 0x14)(obj + M2C_FIELD(view2, s16 *, 0x10));
+        }
+        multiplyMatrix4x4(obj + 0x1B0, obj + 0x1F0, obj + 0x230);
+    }
+}

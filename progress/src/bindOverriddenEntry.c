@@ -1,0 +1,3 @@
+typedef struct { s32 w[0xB8 / 4]; } B;
+B *findEntryState(void *, u16); B *findEntryByIdName(void *, u16); void initPairedEntries(void *, B *, B *); s32 bindEntryToObject(void *, B *, B *);
+/* Looks up a state entry and an override entry by id, merges the state into a copy, and binds the copy to obj. Returns 0 if either entry is missing. */ s32 bindOverriddenEntry(void *ctx, void *obj, u16 stateId, u16 overrideId) { B merged; B *state = findEntryState(ctx, stateId); B *override = findEntryByIdName(ctx, overrideId); if (!state || !override) return 0; merged = *state; initPairedEntries(ctx, &merged, override); return bindEntryToObject(obj, &merged, override); }

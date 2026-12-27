@@ -1,0 +1,10 @@
+typedef struct { s16 d; s16 i; s32 (*f)(void *, ...); } VE;
+#define VC(o, k) (o)->vt[k].f((char *)(o) + (o)->vt[k].d
+typedef struct { f32 x, y, z, a, b; u32 fl; s32 q[2]; } V; typedef struct { s32 p[2]; VE *vt; } O; typedef struct { char p[0x12c]; O *o; } S; extern V D_80132530[]; extern f32 envMatrix[4][4];
+static __inline__ u32 cc(u32 a, u32 b) { return (b & ~(a << 1)) | a; }
+static __inline__ u32 cd(u32 x, u32 y) { u32 a = (x >> 31) | ((y & 0x80000000) >> 29), b = (((0x3F800000 - x) & 0x80000000) >> 30) | (((0x3F800000 - y) & 0x80000000) >> 28); return (b & ~(a << 1)) | a; }
+static __inline__ u32 ce(f32 *p) { u32 x = *(u32 *)&p[0], y = *(u32 *)&p[1]; u32 a = (x >> 31) | ((y & 0x80000000) >> 29), b = (((0x3F800000 - x) & 0x80000000) >> 30) | (((0x3F800000 - y) & 0x80000000) >> 28); return (b & ~(a << 1)) | a; }
+static __inline__ u32 cf(V *v) { u32 x = *(u32 *)&v->a, y = *(u32 *)&v->b; u32 a = (x >> 31) | ((y & 0x80000000) >> 29), b = (((0x3F800000 - x) & 0x80000000) >> 30) | (((0x3F800000 - y) & 0x80000000) >> 28); return (b & ~(a << 1)) | a; }
+
+/* Transforms count vertices from the shared vertex table starting at tableStart: the owner's slot-6 transform runs on each, its x/y are mapped through envMatrix into texture coordinates (a, b), and fl gets clip bits for coordinates below 0 or above 1. */
+void transformVertexRange(S *state, s32 tableStart, u32 index, u32 count) { V *v = &D_80132530[tableStart]; u32 end = index + count; for (; index < end; index++, v++) { u32 below, above, x, y; VC(state->o, 6), index, v); v->a = v->x * envMatrix[0][0]; v->b = v->x * envMatrix[0][1]; v->a += v->y * envMatrix[1][0]; v->b += v->y * envMatrix[1][1]; v->a += v->z * envMatrix[2][0]; v->b += v->z * envMatrix[2][1]; v->a += envMatrix[3][0]; v->b += envMatrix[3][1]; x = *(u32 *)&v->a; y = *(u32 *)&v->b; below = x >> 31; below |= (y & 0x80000000) >> 29; above = ((0x3F800000 - x) & 0x80000000) >> 30; above |= ((0x3F800000 - y) & 0x80000000) >> 28; v->fl = (above & ~(below << 1)) | below;} }

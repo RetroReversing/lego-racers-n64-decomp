@@ -1,0 +1,9 @@
+typedef struct { s16 d, i; s32 (*f)(); } VE; typedef struct { char p[0x28]; VE *vt; char q[0x18]; char x44[1]; } P; extern void expectToken(P *, s32), copyFixedString(char *, char *, s32); extern s32 readInt(P *), readArrayCount(P *); extern f32 readFloat(P *);
+#define NEXT(p) (p)->vt[20].f((char *)(p) + (p)->vt[20].d)
+#define ERR(p, k) (p)->vt[19].f((char *)(p) + (p)->vt[19].d, k)
+#define FL(p) readFloat(p)
+#define IN(p) readInt(p)
+#define NAME(p, d) NEXT(p); copyFixedString(d, (p)->x44, 8)
+extern void *allocMemBlock(u32), *allocInMemRegion(u32); extern void pushMemRegion(s32), popMemRegion(void), fatalError(void *, s32, s32, s32), freeHeapBlock(void *), func_80009E30_(void), setExtension(P *, char *), addName(void *, char *, void *), allocNameTableEntries(void *, s32); extern P *initDerivedObject(void *); extern void initBaseObject(P *);
+typedef struct { char p[0x44]; s32 x44; char x48[8]; s32 x50; char q[0x10]; char *x64; s32 x68, x6c; } O; extern u32 strlen(char *); extern char *strcpy(char *, char *); extern s32 gOverlaySlot; extern char D_800CB2B0[]; extern void parseEntryExtraProperty(O *, P *, s32, s32, s32);
+/* Reads the tokens of one entry block until its closing token: two ints, a heap-copied string, a fixed name, and unknown tokens handed to a fallback parser; errors if no name was read. */ void parseEntryBody(O *o, P *p, s32 a, s32 b) { u32 t; expectToken(p, 5); o->x44 = 3; while (1) { t = NEXT(p); if (t == 6) break; switch (t) { case 0x40: o->x50 = IN(p); o->x6c = IN(p); break; case 0x41: { char *s; NEXT(p); pushMemRegion(gOverlaySlot); s = p->x44; o->x64 = allocMemBlock(strlen(s) + 1); popMemRegion(); if (o->x64 == 0) fatalError(D_800CB2B0, 0, 0, 0); strcpy(o->x64, s); break; } case 0x42: NAME(p, o->x48); break; default: parseEntryExtraProperty(o, p, t, a, b); break; } } if ((u8)o->x48[0] == 0) ERR(p, 0x13); }

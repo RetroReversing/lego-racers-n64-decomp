@@ -1,0 +1,6 @@
+typedef struct { s16 d, i; s32 (*f)(); } VE; typedef struct { char p[0x28]; VE *vt; char q[0x18]; char x44[1]; } P; typedef struct { char s[9]; } N; typedef struct { char p[0x9c]; u32 n; void **a; N *b; } O; extern void *entryMemRegion; extern char D_800CAD10[];
+extern void expectToken(P *, s32), pushMemRegion(void *), popMemRegion(void), fatalError(void *, s32, s32, s32), copyFixedString(char *, char *, s32); extern s32 readInt(P *); extern void *allocMemBlock(s32);
+#define V(k) parser->vt[k].f((char *)parser + parser->vt[k].d
+/* Reads a counted table from the parser: allocates the id array and the name array, then copies each 8-character name into its slot, NUL-terminated. */
+void readIdNameArray(O *obj, P *parser) { u32 i; if (obj->a) V(19), 0x12); expectToken(parser, 7); obj->n = readInt(parser); if (obj->n == 0) V(19), 4); expectToken(parser, 8); expectToken(parser, 5); pushMemRegion(entryMemRegion); obj->a = allocMemBlock(obj->n * 4); popMemRegion(); obj->b = allocMemBlock(obj->n * sizeof(N));
+ if (obj->a == 0 || obj->b == 0) fatalError(D_800CAD10, 0, 0, 0); i = 0; while (1) { if (i >= obj->n) break; V(20)); copyFixedString(obj->b[i].s, parser->x44, 8); ((N *)(i * sizeof(N) + (u32)obj->b))->s[8] = 0; i++; } expectToken(parser, 6); }

@@ -1,0 +1,2 @@
+typedef struct { s16 d, i; s32 (*f)(); } VE; typedef struct { VE *vt; } A; typedef struct { s32 a[2]; s32 c; } B; 
+/* If the pending count held in the owner's state is nonzero, passes it to the target object's vtable slot 22 to send it. */ void flushPendingCount(char *owner) { s32 count = (*(B **)(owner + 0x4740))->c; if (count) { A *a = *(A **)(owner + 0x473C); a->vt[22].f((char *)a + a->vt[22].d, count); } }

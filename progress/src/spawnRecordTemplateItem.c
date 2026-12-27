@@ -1,0 +1,3 @@
+typedef struct { s32 v[33]; } T;
+T *findEntryState(void *, u16); s32 findEntryByIdName(void *, u16); void initSubEntry(void *, T *); s32 applyItemRecord(s32, T *, s32);
+/* Looks up the state and override entries for two ids, copies the state entry with defaults applied, and spawns it with applyItemRecord; returns 0 if either lookup fails. */ s32 spawnRecordTemplateItem(void *manager, s32 parent, u16 stateId, u16 overrideId) { T *state = findEntryState(manager, stateId); s32 override = findEntryByIdName(manager, overrideId); T entry; if (!state || !override) return 0; entry = *state; initSubEntry(manager, &entry); return applyItemRecord(parent, &entry, override); }

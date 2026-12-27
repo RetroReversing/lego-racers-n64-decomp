@@ -1,0 +1,7 @@
+typedef struct { s16 d, i; s32 (*f)(); } VE;
+typedef struct { char p[0xC]; } E; typedef struct { s32 a[4]; u32 n; E *e; } O; typedef struct { char p[0x28]; VE *vt; char q[0x18]; char x44[1]; } P; extern void *D_80126A50; extern void readMeshData(E *, P *), allocNameTableEntries(O *, u32), addName(O *, char *, E *), copyFixedString(char *, char *, s32);
+extern void pushMemRegion(void *), popMemRegion(void), fatalError(void *, s32, s32, s32), expectToken(void *, s32); extern s32 readArrayCount(void *); extern void *allocMemBlock(u32); extern void vec3SetUnitZ(E *);
+static __inline__ s32 *cook(s32 *v, s32 n) { v += 2; v[-2] = n; return v; }
+static __inline__ E *newE(s32 n) { s32 *v = (s32 *)allocMemBlock(n * sizeof(E) + 8); s32 i; E *e, *p; e = (E *)cook(v, n); p = e; i = n - 1; if (i >= 0) { do { vec3SetUnitZ(p); i--; p++; } while (i != -1); } return e; }
+/* Reads a count and then that many named entries into table. Each entry starts with token 0x2C, has its name registered in the name table, and is filled by readMeshData. */
+void readDataNames(O *table, P *reader) { char name[8]; u32 index; allocNameTableEntries(table, table->n = readArrayCount(reader)); pushMemRegion(D_80126A50); table->e = newE(table->n); popMemRegion(); index = 0; while (1) { if (index >= table->n) break; expectToken(reader, 0x2C); reader->vt[20].f((char *)reader + reader->vt[20].d); copyFixedString(name, reader->x44, 8); addName(table, name, &table->e[index]); readMeshData(&table->e[index], reader); index++; } }

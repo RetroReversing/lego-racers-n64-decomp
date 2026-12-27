@@ -1,0 +1,3 @@
+typedef struct { s32 w[0x38 / 4]; } B;
+B *findEntryState(void *, u16); B *findEntryByIdName(void *, u16); void initEntryDefaults(void *, B *); s32 bindEntryRecord(void *, B *, B *);
+/* Looks up the state and override entries for two ids, copies the state entry with default fields applied, and spawns it as a plain template item; returns 0 if either lookup fails. */ s32 spawnPlainTemplateItem(void *p, void *q, u16 a, u16 b) { B entry; B *state = findEntryState(p, a); B *override = findEntryByIdName(p, b); if (!state || !override) return 0; entry = *state; initEntryDefaults(p, &entry); return bindEntryRecord(q, &entry, override); }

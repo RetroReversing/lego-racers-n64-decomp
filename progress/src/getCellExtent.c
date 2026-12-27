@@ -1,0 +1,1 @@
+/* Returns how far the cell's second 6-bit value exceeds its first, or 0 if it does not. */ s32 getCellExtent(u8 *cell) { s32 extent = cell[1] & 0x3F; extent -= cell[0] & 0x3F; if (extent < 0) extent = 0; return extent; }

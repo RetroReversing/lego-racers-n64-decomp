@@ -1,0 +1,2 @@
+typedef struct { char p[0x84]; f32 f[3]; } T; typedef struct { s32 a[5]; s32 fl; } Q; typedef struct { s32 a[3]; s32 c; s32 d[2]; Q *q; T *t; } O;
+/* Marks the tracked position invalid by setting its three coordinates to -1 and flagging it for update, unless the linked flags say it is already locked. */ void invalidateTrackedPosition(O *obj) { u32 axis; if (obj->q == 0 || !(obj->q->fl & 2)) { axis = 0; while (1) { if (axis >= 3) break; obj->t->f[axis] = -1.0f; axis++; } obj->c = 1; } }

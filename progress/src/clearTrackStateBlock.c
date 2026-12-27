@@ -1,0 +1,50 @@
+extern f32 D_8003DE60;
+
+/* Zeroes a track-state block (words 0-43, except word 1 which is cleared last) and sets the float at byte offset 0x90 to a default value. */
+/* Zeroes a track-state block (words 0-43 except 36) and sets the float at byte offset 0x90 to a default value. */ void clearTrackStateBlock(s32 *state) {
+    f32 defaultValue = D_8003DE60;
+    state[0] = 0;
+    state[2] = 0;
+    state[3] = 0;
+    state[4] = 0;
+    state[5] = 0;
+    state[6] = 0;
+    state[7] = 0;
+    state[8] = 0;
+    state[9] = 0;
+    state[10] = 0;
+    state[11] = 0;
+    state[12] = 0;
+    state[13] = 0;
+    state[14] = 0;
+    state[15] = 0;
+    state[16] = 0;
+    state[17] = 0;
+    state[18] = 0;
+    state[19] = 0;
+    state[20] = 0;
+    state[21] = 0;
+    state[22] = 0;
+    state[23] = 0;
+    state[24] = 0;
+    state[25] = 0;
+    state[26] = 0;
+    state[27] = 0;
+    state[28] = 0;
+    state[29] = 0;
+    state[30] = 0;
+    state[31] = 0;
+    state[32] = 0;
+    state[33] = 0;
+    state[34] = 0;
+    state[35] = 0;
+    state[1] = 0;
+    state[37] = 0;
+    state[38] = 0;
+    state[39] = 0;
+    state[40] = 0;
+    state[41] = 0;
+    state[42] = 0;
+    state[43] = 0;
+    *(f32 *)&state[0x90 / 4] = defaultValue;
+}

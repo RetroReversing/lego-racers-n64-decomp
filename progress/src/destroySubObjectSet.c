@@ -1,0 +1,4 @@
+extern char D_800CCA50[];
+typedef struct { void *vt; } S;
+void shutdownSceneObject(S *); void destroySubObject(void *, s32); void destroyStringPart(void *, s32); void destroyNodePart(void *, s32); void teardownSceneObject(S *, s32);
+/* Resets the object's vtable, releases its nine embedded sub-objects, then tears down the base scene object. */ void destroySubObjectSet(S *obj, s32 flags) { obj->vt = D_800CCA50; shutdownSceneObject(obj); destroySubObject((char *)obj + 0x1F24, 2); destroySubObject((char *)obj + 0x1C34, 2); destroyStringPart((char *)obj + 0x1BBC, 2); destroyStringPart((char *)obj + 0x1B44, 2); destroyStringPart((char *)obj + 0x1ACC, 2); destroyStringPart((char *)obj + 0x1A54, 2); destroyStringPart((char *)obj + 0x19DC, 2); destroyStringPart((char *)obj + 0x1964, 2); destroyNodePart((char *)obj + 0x1908, 2); teardownSceneObject(obj, flags); }

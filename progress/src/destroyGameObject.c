@@ -1,0 +1,25 @@
+typedef struct { void *vt; } O; extern char D_800CBEA0[]; extern void releaseGameObjectRefs(O *), freeHeapBlock(void *);
+extern void releaseStringBuffer(void *, s32);
+extern void destroyObjectPart(void *, s32);
+extern void shutdownEntryItems(void *, s32);
+extern void destroyOwnerEntry(void *, s32);
+extern void destroyItemEntry(void *, s32);
+extern void destroyRecordObject(void *, s32);
+extern void destroyMaterialSlot(void *, s32);
+extern void flushAndDestroyObject(void *, s32);
+extern void destroyCountedBlock(void *, s32);
+extern void destroyVehicleObject(void *, s32);
+extern void freeEntryArrayWithFlags(void *, s32);
+extern void flushPanelAndFreeBlock(void *, s32);
+extern void releaseObjectTables(void *, s32);
+extern void destroyElementArrayObject(void *, s32);
+extern void freeObjectParts(void *, s32);
+extern void destroyObjectAndFreeBlock(void *, s32);
+extern void destroyPooledEntryObject(void *, s32);
+extern void destroySubsystems(void *, s32);
+extern void destroyBufferAndFreeBlock(void *, s32);
+extern void destroySessionObject(void *, s32);
+extern void destroyEntryOwnerObject(void *, s32);
+extern void destroySegmentNode(void *, s32);
+extern void destroyCodeRecordSlot(void *, s32);
+/* Destructor: resets the vtable, tears down embedded subsystems, and frees the object when flags bit 0 is set. */ void destroyGameObject(O *obj, s32 flags) { obj->vt = D_800CBEA0; releaseGameObjectRefs(obj); destroySessionObject((char *)obj + 0x47C4, 2); destroyCodeRecordSlot((char *)obj + 0x47B8, 2); releaseStringBuffer((char *)obj + 0x47AC, 2); releaseStringBuffer((char *)obj + 0x47A0, 2); destroyObjectPart((char *)obj + 0x4788, 2); destroyObjectPart((char *)obj + 0x4774, 2); destroyObjectPart((char *)obj + 0x4760, 2); destroyObjectPart((char *)obj + 0x474C, 2); destroySegmentNode((char *)obj + 0x46DC, 2); destroyEntryOwnerObject((char *)obj + 0x4638, 2); destroyObjectAndFreeBlock((char *)obj + 0x4634, 2); flushPanelAndFreeBlock((char *)obj + 0x45A0, 2); flushAndDestroyObject((char *)obj + 0x4544, 2); destroyCountedBlock((char *)obj + 0x3DE0, 2); shutdownEntryItems((char *)obj + 0x3DD8, 2); destroyPooledEntryObject((char *)obj + 0x3DC4, 2); destroyElementArrayObject((char *)obj + 0x3DB0, 2); destroyItemEntry((char *)obj + 0x3D7C, 2); destroyOwnerEntry((char *)obj + 0x3D40, 2); destroyRecordObject((char *)obj + 0x3CC0, 2); destroyMaterialSlot((char *)obj + 0x3C88, 2); destroyVehicleObject((char *)obj + 0x2CFC, 2); releaseObjectTables((char *)obj + 0x2CC4, 2); freeEntryArrayWithFlags((char *)obj + 0x2CB0, 2); destroySubsystems((char *)obj + 0x2A8, 2); freeObjectParts((char *)obj + 0x14, 2); destroyBufferAndFreeBlock((char *)obj + 0x8, 2); if (flags & 1) freeHeapBlock(obj); }

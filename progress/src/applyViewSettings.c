@@ -1,0 +1,4 @@
+typedef struct { s16 d, i; s32 (*f)(); } VE; typedef struct { s32 x0; s32 a[2]; f32 xc, x10; } B; typedef struct { char p[8]; B *x8; char q[0x24]; u8 x30; char r[0xd3]; s32 x104; } A; typedef struct { char p[0xc]; u8 xc; char q[0x12]; u8 x1f, x20, x21, x22, x23; } S; typedef struct { VE *vt; } G; typedef struct { s32 a; A *x4; char p[0x2620]; S s; char q[0x1fd4]; G *x4620; } O;
+#define CALL ((s32 (*)(void *, f32))g->vt[7].f)((char *)g + g->vt[7].d, 0.8f)
+static __inline__ void nop1(S *q) { }
+/* Copies view settings from the record into the current view and its sub-object, scaling 0-255 values to 0-1. */ void applyViewSettings(O *view) { S *s = &view->s; S *src = s; { s32 value = s->xc; view->x4->x104 = value; value = s->x23; view->x4->x30 = value; } if (view->x4->x8) { G *g; view->x4->x8->x10 = src->x1f / 255.0f; g = view->x4620; if (g) CALL; view->x4->x8->xc = src->x20 / 255.0f; if (src->x21) view->x4->x8->x0 &= ~4; else view->x4->x8->x0 |= 4; nop1(src); } }

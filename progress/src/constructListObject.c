@@ -1,0 +1,5 @@
+extern char D_800CDA50[];
+typedef struct { void *vt; } S;
+void constructObjectArrays(S *); void initObjectSubobject(void *); void initNodeWithVtable(void *); void initItemB(void *); void resetListObjectState(S *);
+/* Constructor for a list-style object: sets its vtable, builds its arrays and string buffers and initialises its sub-objects. */
+S *constructListObject(S *obj) { char *item; s32 count; constructObjectArrays(obj); obj->vt = D_800CDA50; initObjectSubobject((char *)obj + 0x172C); item = (char *)obj + 0x1788; count = 5; do { initObjectSubobject(item); count--; item += 0x5C; } while (count != -1); initNodeWithVtable((char *)obj + 0x19B0); initNodeWithVtable((char *)obj + 0x1A28); initNodeWithVtable((char *)obj + 0x1AA0); initNodeWithVtable((char *)obj + 0x1B18); item = (char *)obj + 0x1B9C; count = 1; do { initItemB(item); count--; item += 0xC; } while (count != -1); item = (char *)obj + 0x1BF4; count = 1; do { initNodeWithVtable(item); count--; item += 0x78; } while (count != -1); resetListObjectState(obj); return obj; }

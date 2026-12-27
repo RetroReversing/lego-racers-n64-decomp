@@ -1,0 +1,10 @@
+typedef struct { s16 d, i; s32 (*f)(); } VE; typedef struct { char p[0x28]; VE *vt; char q[0x18]; char x44[1]; } P; extern void expectToken(P *, s32), copyFixedString(char *, char *, s32); extern s32 readInt(P *), readArrayCount(P *); extern f32 readFloat(P *);
+#define NEXT(p) (p)->vt[20].f((char *)(p) + (p)->vt[20].d)
+#define ERR(p, k) (p)->vt[19].f((char *)(p) + (p)->vt[19].d, k)
+#define FL(p) readFloat(p)
+#define IN(p) readInt(p)
+#define NAME(p, d) NEXT(p); copyFixedString(d, (p)->x44, 8)
+extern void *allocMemBlock(u32), *allocInMemRegion(u32); extern void pushMemRegion(s32), popMemRegion(void), fatalError(void *, s32, s32, s32), freeHeapBlock(void *), func_80009E30_(void), setExtension(P *, char *), addName(void *, char *, void *), allocNameTableEntries(void *, s32); extern P *initDerivedObject(void *); extern void initBaseObject(P *);
+typedef struct { s16 v0, v1, v2, v3, v4; u8 c0, c1, c2, c3; } E; typedef struct { u16 count, format; s32 a; VE *vt; E *records; } O; extern s32 sRecordMemRegion; extern char sRecordAllocFailMsg[]; extern void memset(void *, s32, s32);
+/* Reads a table of fixed-size records; format 1 carries one extra byte per record. */
+void readDataRecords(O *table, P *p, s32 format) { E *rec, *recEnd; if (table->count) table->vt[4].f((char *)table + table->vt[4].d); table->format = format; table->count = readArrayCount(p); pushMemRegion(sRecordMemRegion); table->records = allocMemBlock(table->count * sizeof(E)); popMemRegion(); if (table->records == 0) fatalError(sRecordAllocFailMsg, 0, 0, 0); memset(table->records, 0, table->count * sizeof(E)); rec = table->records; recEnd = rec + table->count; if (table->format == 1) { for (; rec < recEnd; rec++) { rec->v0 = IN(p); rec->v1 = IN(p); rec->v2 = IN(p); rec->v3 = IN(p); rec->v4 = IN(p); rec->c0 = IN(p); rec->c1 = IN(p); rec->c2 = IN(p); rec->c3 = IN(p); } } else { for (; rec < recEnd; rec++) { rec->v0 = IN(p); rec->v1 = IN(p); rec->v2 = IN(p); rec->v3 = IN(p); rec->v4 = IN(p); rec->c0 = IN(p); rec->c1 = IN(p); rec->c2 = IN(p); } } expectToken(p, 6); }

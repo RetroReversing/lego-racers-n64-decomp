@@ -1,0 +1,10 @@
+#define S(p,o) (*(s32 *)((u8 *)(p) + (o)))
+#define F(p,o) (*(f32 *)((u8 *)(p) + (o)))
+#define P(p,o) (*(u8 **)((u8 *)(p) + (o)))
+#define A(p,o) ((void *)((u8 *)(p) + (o)))
+typedef struct { f32 x, y, z; } V3; typedef struct { s32 x, y, z; } I3; typedef struct { s16 d; s16 i; void (*f)(void *, ...); } VE; typedef struct { s16 d; s16 i; s32 (*f)(void *, ...); } VS; typedef struct { s16 d; s16 i; u8 *(*f)(void *, ...); } VP;
+typedef struct { u8 p[0x1C0]; I3 v[4]; } T; typedef struct { u8 p[0x38]; I3 v[4]; } B2; extern s32 D_8002FAB0; extern u16 D_8002F2B0[]; extern u8 D_800CDE54[];
+static __inline__ u16 rnd(void) { D_8002FAB0 = (D_8002FAB0 + 1) & 0x3FF; return D_8002F2B0[D_8002FAB0]; }
+void func_80112B38(void *); void func_80001C20(void *, void *, s32); void func_80054BE8(void *, void *, s32); void func_80055054(void *, s32, void *); void func_80065C74(void *, s32); void func_80115A1C(void *);
+static __inline__ void of(u8 *p, s32 f) { S(p, 0x5C) |= f; }
+void func_80112750(void *a, void *b, void *c) { u32 i; if (S(a, 0) & 1) func_80112B38(a); P(a, 0x3C) = P(b, 0); P(a, 0x40) = P(b, 4); P(a, 0x44) = P(b, 8); P(a, 0x48) = P(b, 0xC); *(I3 *)A(a, 0x4C) = *(I3 *)A(b, 0x10); P(a, 0x64) = P(c, 8); { u8 *r = P(b, 0x1C); P(a, 0x1F0) = r; P(a, 0x1F4) = r + 0x3FC; } P(a, 0x294) = P(c, 0x1C); P(a, 0x298) = P(c, 0x20); P(a, 0x1F8) = P(c, 0x24); S(a, 0) = 3; if (S(c, 0x30)) S(a, 0) = 7; F(a, 0x1B0) = F(b, 0x20); F(a, 0x1B4) = F(b, 0x24); F(a, 0x1B8) = F(b, 0x28); F(a, 0x1BC) = F(b, 0x2C); func_80001C20(A(a, 0x74), A(b, 0x30), 8); func_80054BE8(A(a, 0x230), P(c, 0), 1); func_80055054(A(a, 0x230), 0, A(a, 0x74)); func_80054BE8(A(a, 0x23C), P(c, 0), 1); func_80055054(A(a, 0x23C), 0, D_800CDE54); S(a, 0x3A0) = rnd() % 2000; for (i = 0; i < 4; i++) ((T *)a)->v[i] = ((B2 *)b)->v[i]; func_80065C74(P(a, 0x44), 0); of(P(a, 0x44), 0x10000); if (P(a, 0x40)) { func_80065C74(P(a, 0x40), 0); of(P(a, 0x40), 0x10000); } func_80065C74(P(a, 0x48), 9); of(P(a, 0x48), 0x10000); if (S(c, 0x3C) & 0x200) S(a, 0) |= 0x400; if (S(c, 0x3C) & 0x400) S(a, 0) |= 0x800; if (S(c, 0x3C) & 0x800) S(a, 0) |= 0x1000; func_80115A1C(a); }

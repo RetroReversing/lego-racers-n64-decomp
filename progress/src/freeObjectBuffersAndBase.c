@@ -1,0 +1,4 @@
+typedef struct { s32 enabled; char pad[0x20]; void *buffers[10]; } ObjectBuffers;
+void freeMemBlock(void *); void releaseObjectBase(ObjectBuffers *);
+/* Frees the object's ten buffers when it is enabled, then releases the object base. */
+void freeObjectBuffersAndBase(ObjectBuffers *obj) { if (obj->enabled) { if (obj->buffers[0]) freeMemBlock(obj->buffers[0]); if (obj->buffers[1]) freeMemBlock(obj->buffers[1]); if (obj->buffers[2]) freeMemBlock(obj->buffers[2]); if (obj->buffers[3]) freeMemBlock(obj->buffers[3]); if (obj->buffers[4]) freeMemBlock(obj->buffers[4]); if (obj->buffers[5]) freeMemBlock(obj->buffers[5]); if (obj->buffers[6]) freeMemBlock(obj->buffers[6]); if (obj->buffers[7]) freeMemBlock(obj->buffers[7]); if (obj->buffers[8]) freeMemBlock(obj->buffers[8]); if (obj->buffers[9]) freeMemBlock(obj->buffers[9]); releaseObjectBase(obj); } }
