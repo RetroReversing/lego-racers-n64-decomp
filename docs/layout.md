@@ -96,7 +96,7 @@ The parts of the game file that hold code, and where each is loaded in memory. S
 | `code_80100324` | `0x000B66E4` | `0x80100324` | 44 bytes | `inferred_slot_857C0` | 1: [func\_80100324](../progress/src/func_80100324.c "[[func_80100324]]") | 1 |
 | `code_80100350` | `0x000B6710` | `0x80100350` | 44 bytes | `inferred_slot_857C0` | 1: [func\_80100350](../progress/src/func_80100350.c "[[func_80100350]]") | 1 |
 | `code_8010037C` | `0x000B673C` | `0x8010037C` | 52 bytes | `inferred_slot_857C0` | 1: [func\_8010037C](../progress/src/func_8010037C.c "[[func_8010037C]]") | 1 |
-| `code_801003D4` | `0x000B6794` | `0x801003D4` | 36 bytes | `inferred_slot_857C0` | 1: `func_801003D4` | 0 |
+| `code_801003D4` | `0x000B6794` | `0x801003D4` | 36 bytes | `inferred_slot_857C0` | 1: [func\_801003D4](../progress/src/func_801003D4.c "[[func_801003D4]]") | 0 |
 | `code_801003F8` | `0x000B67B8` | `0x801003F8` | 28 bytes | `inferred_slot_857C0` | 1: [func\_801003F8](../progress/src/func_801003F8.c "[[func_801003F8]]") | 1 |
 | `code_80100414` | `0x000B67D4` | `0x80100414` | 180 bytes | `inferred_slot_857C0` | 1: [func\_80100414](../progress/src/func_80100414.c "[[func_80100414]]") | 0 |
 | `code_801004C8` | `0x000B6888` | `0x801004C8` | 256 bytes | `inferred_slot_857C0` | 1: [func\_801004C8](../progress/src/func_801004C8.c "[[func_801004C8]]") | 0 |
@@ -293,7 +293,7 @@ The parts of the game file that hold code, and where each is loaded in memory. S
 | `code_8010DDF0` | `0x000C41B0` | `0x8010DDF0` | 40 bytes | `inferred_slot_857C0` | 1: [func\_8010DDF0](../progress/src/func_8010DDF0.c "[[func_8010DDF0]]") | 1 |
 | `code_8010DE18` | `0x000C41D8` | `0x8010DE18` | 24 bytes | `inferred_slot_857C0` | 1: [func\_8010DE18](../progress/src/func_8010DE18.c "[[func_8010DE18]]") | 1 |
 | `code_8010DE30` | `0x000C41F0` | `0x8010DE30` | 396 bytes | `inferred_slot_857C0` | 1: [func\_8010DE30](../progress/src/func_8010DE30.c "[[func_8010DE30]]") | 1 |
-| `code_8010DFF8` | `0x000C43B8` | `0x8010DFF8` | 192 bytes | `inferred_slot_857C0` | 1: `func_8010DFF8` | 0 |
+| `code_8010DFF8` | `0x000C43B8` | `0x8010DFF8` | 192 bytes | `inferred_slot_857C0` | 1: [func\_8010DFF8](../progress/src/func_8010DFF8.c "[[func_8010DFF8]]") | 0 |
 | `code_8010E0B8` | `0x000C4478` | `0x8010E0B8` | 44 bytes | `inferred_slot_857C0` | 1: [func\_8010E0B8](../progress/src/func_8010E0B8.c "[[func_8010E0B8]]") | 1 |
 | `code_8010E0E4` | `0x000C44A4` | `0x8010E0E4` | 24 bytes | `inferred_slot_857C0` | 1: [func\_8010E0E4](../progress/src/func_8010E0E4.c "[[func_8010E0E4]]") | 1 |
 | `code_8010E0FC` | `0x000C44BC` | `0x8010E0FC` | 104 bytes | `inferred_slot_857C0` | 1: [func\_8010E0FC](../progress/src/func_8010E0FC.c "[[func_8010E0FC]]") | 1 |
@@ -348,7 +348,7 @@ The parts of the game file that hold code, and where each is loaded in memory. S
 | `code_801117C0` | `0x000C7B80` | `0x801117C0` | 360 bytes | `inferred_slot_857C0` | 1: [func\_801117C0](../progress/src/func_801117C0.c "[[func_801117C0]]") | 1 |
 | `code_80111928` | `0x000C7CE8` | `0x80111928` | 160 bytes | `inferred_slot_857C0` | 1: [func\_80111928](../progress/src/func_80111928.c "[[func_80111928]]") | 1 |
 | `code_801119C8` | `0x000C7D88` | `0x801119C8` | 212 bytes | `inferred_slot_857C0` | 1: [func\_801119C8](../progress/src/func_801119C8.c "[[func_801119C8]]") | 1 |
-| `code_80111B80` | `0x000C7F40` | `0x80111B80` | 276 bytes | `inferred_slot_857C0` | 1: `func_80111B80` | 0 |
+| `code_80111B80` | `0x000C7F40` | `0x80111B80` | 276 bytes | `inferred_slot_857C0` | 1: [func\_80111B80](../progress/src/func_80111B80.c "[[func_80111B80]]") | 0 |
 | `code_80111C94` | `0x000C8054` | `0x80111C94` | 356 bytes | `inferred_slot_857C0` | 1: [func\_80111C94](../progress/src/func_80111C94.c "[[func_80111C94]]") | 1 |
 | `code_80111DF8` | `0x000C81B8` | `0x80111DF8` | 252 bytes | `inferred_slot_857C0` | 1: [func\_80111DF8](../progress/src/func_80111DF8.c "[[func_80111DF8]]") | 1 |
 | `code_80111EF4` | `0x000C82B4` | `0x80111EF4` | 60 bytes | `inferred_slot_857C0` | 1: [func\_80111EF4](../progress/src/func_80111EF4.c "[[func_80111EF4]]") | 1 |
