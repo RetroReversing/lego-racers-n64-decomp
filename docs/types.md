@@ -334,50 +334,52 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 
 | Layout | Fields | At least | Read in two ways | Used by |
 | --- | --- | --- | --- | --- |
-| `S_destroyIndexedObject_arg0` | 125 | 21,552 bytes | 4 | 94: [destroyIndexedObject](../progress/src/destroyIndexedObject.c "[[destroyIndexedObject]]"), [allocIndexTable](../progress/src/allocIndexTable.c "[[allocIndexTable]]"), [freeIndexTable](../progress/src/freeIndexTable.c "[[freeIndexTable]]"), [appendAverageSample](../progress/src/appendAverageSample.c "[[appendAverageSample]]"), [snapToPathKey](../progress/src/snapToPathKey.c "[[snapToPathKey]]"), … |
-| `S_initStandingsHeader_arg0` | 257 | 9,576 bytes | 1 | 77: [updateImpactTimers](../progress/src/updateImpactTimers.c "[[updateImpactTimers]]"), [updateImpactState](../progress/src/updateImpactState.c "[[updateImpactState]]"), [updateImpactResponse](../progress/src/updateImpactResponse.c "[[updateImpactResponse]]"), [applyImpactSpeedLimit](../progress/src/applyImpactSpeedLimit.c "[[applyImpactSpeedLimit]]"), [stopChaseRacer](../progress/src/stopChaseRacer.c "[[stopChaseRacer]]"), … |
-| `S_updateTimedPulse_arg0` | 59 | 13,120 bytes | 1 | 49: [updateTimedPulse](../progress/src/updateTimedPulse.c "[[updateTimedPulse]]"), [stopEffect](../progress/src/stopEffect.c "[[stopEffect]]"), [resetSequenceState](../progress/src/resetSequenceState.c "[[resetSequenceState]]"), [startPulseEffect](../progress/src/startPulseEffect.c "[[startPulseEffect]]"), [setEffectStrength](../progress/src/setEffectStrength.c "[[setEffectStrength]]"), … |
-| `S_resetEntryTableHeaderAndReturn_arg0` | 40 | 13,100 bytes | 0 | 37: [resetEntryTableHeader](../progress/src/resetEntryTableHeader.c "[[resetEntryTableHeader]]"), [allocEntryTable](../progress/src/allocEntryTable.c "[[allocEntryTable]]"), [freeEntryTable](../progress/src/freeEntryTable.c "[[freeEntryTable]]"), [initAttachedObject](../progress/src/initAttachedObject.c "[[initAttachedObject]]"), [destroyBoundObject](../progress/src/destroyBoundObject.c "[[destroyBoundObject]]"), … |
-| `S_dispatchEntryEvent_arg2` | 93 | 3,624 bytes | 0 | 36: [processEventRecord](../progress/src/processEventRecord.c "[[processEventRecord]]"), [forwardMatchingEntries](../progress/src/forwardMatchingEntries.c "[[forwardMatchingEntries]]"), [notifyItemsById](../progress/src/notifyItemsById.c "[[notifyItemsById]]"), [spawnMirroredEffect](../progress/src/spawnMirroredEffect.c "[[spawnMirroredEffect]]"), [func\_800FDD2C](../progress/src/func_800FDD2C.c "[[func_800FDD2C]]"), … |
-| `S_func_80101D04_arg1` | 91 | 11,284 bytes | 0 | 34: [updateTimedPulse](../progress/src/updateTimedPulse.c "[[updateTimedPulse]]"), [stopEffect](../progress/src/stopEffect.c "[[stopEffect]]"), [callOwnedObjectHandler](../progress/src/callOwnedObjectHandler.c "[[callOwnedObjectHandler]]"), [notifyLinkedObject](../progress/src/notifyLinkedObject.c "[[notifyLinkedObject]]"), [func\_80101D5C](../progress/src/func_80101D5C.c "[[func_80101D5C]]"), … |
+| `S_initRecordEntryPool_arg1` | 143 | 13,144 bytes | 10 | 135: [initEntryPool](../progress/src/initEntryPool.c "[[initEntryPool]]"), [releaseEntryPool](../progress/src/releaseEntryPool.c "[[releaseEntryPool]]"), [initViewSet](../progress/src/initViewSet.c "[[initViewSet]]"), [releaseEntryHandle](../progress/src/releaseEntryHandle.c "[[releaseEntryHandle]]"), [initEntryView](../progress/src/initEntryView.c "[[initEntryView]]"), … |
+| `S_dispatchEntryEvent_arg2` | 164 | 11,284 bytes | 4 | 114: [initEntryPool](../progress/src/initEntryPool.c "[[initEntryPool]]"), [releaseEntryPool](../progress/src/releaseEntryPool.c "[[releaseEntryPool]]"), [initViewSet](../progress/src/initViewSet.c "[[initViewSet]]"), [releaseEntryHandle](../progress/src/releaseEntryHandle.c "[[releaseEntryHandle]]"), [initEntryView](../progress/src/initEntryView.c "[[initEntryView]]"), … |
+| `S_destroyIndexedObject_arg0` | 118 | 21,552 bytes | 4 | 84: [destroyIndexedObject](../progress/src/destroyIndexedObject.c "[[destroyIndexedObject]]"), [allocIndexTable](../progress/src/allocIndexTable.c "[[allocIndexTable]]"), [freeIndexTable](../progress/src/freeIndexTable.c "[[freeIndexTable]]"), [appendAverageSample](../progress/src/appendAverageSample.c "[[appendAverageSample]]"), [snapToPathKey](../progress/src/snapToPathKey.c "[[snapToPathKey]]"), … |
+| `S_initStandingsHeader_arg0` | 257 | 9,576 bytes | 1 | 79: [updateImpactTimers](../progress/src/updateImpactTimers.c "[[updateImpactTimers]]"), [updateImpactState](../progress/src/updateImpactState.c "[[updateImpactState]]"), [updateImpactResponse](../progress/src/updateImpactResponse.c "[[updateImpactResponse]]"), [applyImpactSpeedLimit](../progress/src/applyImpactSpeedLimit.c "[[applyImpactSpeedLimit]]"), [stopChaseRacer](../progress/src/stopChaseRacer.c "[[stopChaseRacer]]"), … |
+| `S_resetEntryTableHeaderAndReturn_arg0` | 35 | 9,100 bytes | 0 | 36: [resetEntryTableHeader](../progress/src/resetEntryTableHeader.c "[[resetEntryTableHeader]]"), [allocEntryTable](../progress/src/allocEntryTable.c "[[allocEntryTable]]"), [freeEntryTable](../progress/src/freeEntryTable.c "[[freeEntryTable]]"), [initAttachedObject](../progress/src/initAttachedObject.c "[[initAttachedObject]]"), [destroyBoundObject](../progress/src/destroyBoundObject.c "[[destroyBoundObject]]"), … |
 | `S_resetChannel_arg0` | 89 | 224 bytes | 0 | 34: [resetChannel](../progress/src/resetChannel.c "[[resetChannel]]"), [readEnvelopeParams](../progress/src/readEnvelopeParams.c "[[readEnvelopeParams]]"), [startBankEntry](../progress/src/startBankEntry.c "[[startBankEntry]]"), [playStreamSound](../progress/src/playStreamSound.c "[[playStreamSound]]"), [audioInit](../progress/src/audioInit.c "[[audioInit]]"), … |
-| `S_splitAlignedQuads_arg0` | 61 | 11,432 bytes | 0 | 32: [splitAlignedQuads](../progress/src/splitAlignedQuads.c "[[splitAlignedQuads]]"), [updateItemPool](../progress/src/updateItemPool.c "[[updateItemPool]]"), [resetIndexState](../progress/src/resetIndexState.c "[[resetIndexState]]"), [addSortedEntry](../progress/src/addSortedEntry.c "[[addSortedEntry]]"), [setSceneSlot](../progress/src/setSceneSlot.c "[[setSceneSlot]]"), … |
 | `S_parseResourceEntry_arg2` | 61 | 552 bytes | 0 | 30: [initSlotTableObject](../progress/src/initSlotTableObject.c "[[initSlotTableObject]]"), [destroyEffectSlots](../progress/src/destroyEffectSlots.c "[[destroyEffectSlots]]"), [clearObjectState](../progress/src/clearObjectState.c "[[clearObjectState]]"), [loadObjectDefinition](../progress/src/loadObjectDefinition.c "[[loadObjectDefinition]]"), [destroyObjectBlocks](../progress/src/destroyObjectBlocks.c "[[destroyObjectBlocks]]"), … |
-| `S_addMenuSlot_arg1` | 35 | 216 bytes | 0 | 30: [setupMenuSlot](../progress/src/setupMenuSlot.c "[[setupMenuSlot]]"), [setupMaterialTable](../progress/src/setupMaterialTable.c "[[setupMaterialTable]]"), [gatherMaskedParts](../progress/src/gatherMaskedParts.c "[[gatherMaskedParts]]"), [collectPartIndices](../progress/src/collectPartIndices.c "[[collectPartIndices]]"), [collectAvailableParts](../progress/src/collectAvailableParts.c "[[collectAvailableParts]]"), … |
 | `S_initRunStateObject_arg0` | 27 | 984 bytes | 0 | 30: [initRunStateObject](../progress/src/initRunStateObject.c "[[initRunStateObject]]"), [destroyEntriesObject](../progress/src/destroyEntriesObject.c "[[destroyEntriesObject]]"), [clearObjectRunState](../progress/src/clearObjectRunState.c "[[clearObjectRunState]]"), [shutdownEntries](../progress/src/shutdownEntries.c "[[shutdownEntries]]"), [initVehiclePartObject](../progress/src/initVehiclePartObject.c "[[initVehiclePartObject]]"), … |
 | `S_displayNameBuffer` | 2 | 256 bytes | 0 | 30: [buildStreamPath](../progress/src/buildStreamPath.c "[[buildStreamPath]]"), [setDisplayName](../progress/src/setDisplayName.c "[[setDisplayName]]"), [loadEntryGcFile](../progress/src/loadEntryGcFile.c "[[loadEntryGcFile]]"), [initNamedObject](../progress/src/initNamedObject.c "[[initNamedObject]]"), [createMissingSlotEntries](../progress/src/createMissingSlotEntries.c "[[createMissingSlotEntries]]"), … |
+| `S_splitAlignedQuads_arg0` | 60 | 3,980 bytes | 0 | 29: [splitAlignedQuads](../progress/src/splitAlignedQuads.c "[[splitAlignedQuads]]"), [updateItemPool](../progress/src/updateItemPool.c "[[updateItemPool]]"), [resetIndexState](../progress/src/resetIndexState.c "[[resetIndexState]]"), [addSortedEntry](../progress/src/addSortedEntry.c "[[addSortedEntry]]"), [setSceneSlot](../progress/src/setSceneSlot.c "[[setSceneSlot]]"), … |
 | `S_setupRacerObjectBase_arg0` | 32 | 164 bytes | 0 | 28: [setupRacerObjectBase](../progress/src/setupRacerObjectBase.c "[[setupRacerObjectBase]]"), [destroyBufferedBaseObject](../progress/src/destroyBufferedBaseObject.c "[[destroyBufferedBaseObject]]"), [resetObjectBuffers](../progress/src/resetObjectBuffers.c "[[resetObjectBuffers]]"), [releaseBufferedState](../progress/src/releaseBufferedState.c "[[releaseBufferedState]]"), [destroySessionObject](../progress/src/destroySessionObject.c "[[destroySessionObject]]"), … |
-| `S_resetPairedChildren_arg0` | 32 | 17,964 bytes | 0 | 27: [resetPairedChildren](../progress/src/resetPairedChildren.c "[[resetPairedChildren]]"), [refreshNamePanel](../progress/src/refreshNamePanel.c "[[refreshNamePanel]]"), [updateNamedPanelClaim](../progress/src/updateNamedPanelClaim.c "[[updateNamedPanelClaim]]"), [setupPanelRecord](../progress/src/setupPanelRecord.c "[[setupPanelRecord]]"), [claimNamedPanelFlag](../progress/src/claimNamedPanelFlag.c "[[claimNamedPanelFlag]]"), … |
+| `S_func_80104E4C_arg1` | 36 | 4,796 bytes | 0 | 26: [func\_80104A58](../progress/src/func_80104A58.c "[[func_80104A58]]"), [func\_80104E4C](../progress/src/func_80104E4C.c "[[func_80104E4C]]"), [func\_80104F9C](../progress/src/func_80104F9C.c "[[func_80104F9C]]"), [func\_8010518C](../progress/src/func_8010518C.c "[[func_8010518C]]"), [func\_80105348](../progress/src/func_80105348.c "[[func_80105348]]"), … |
 | `S_D_80039120` | 19 | 80 bytes | 0 | 26: [synInit](../progress/src/synInit.c "[[synInit]]"), [initReverbPoolSlot](../progress/src/initReverbPoolSlot.c "[[initReverbPoolSlot]]"), [setupReverbFx](../progress/src/setupReverbFx.c "[[setupReverbFx]]"), [applyReverbPreset](../progress/src/applyReverbPreset.c "[[applyReverbPreset]]"), [buildVoiceMixCommands](../progress/src/buildVoiceMixCommands.c "[[buildVoiceMixCommands]]"), … |
+| `S_func_8013083C_arg1` | 20 | 188 bytes | 0 | 25: [forwardMatchingEntries](../progress/src/forwardMatchingEntries.c "[[forwardMatchingEntries]]"), [notifyItemsById](../progress/src/notifyItemsById.c "[[notifyItemsById]]"), [updateRacerFrame](../progress/src/updateRacerFrame.c "[[updateRacerFrame]]"), [setupViewSlots](../progress/src/setupViewSlots.c "[[setupViewSlots]]"), [func\_800FC85C](../progress/src/func_800FC85C.c "[[func_800FC85C]]"), … |
 | `S_D_800CAF20` | 12 | 168 bytes | 0 | 24: [parseResourceEntry](../progress/src/parseResourceEntry.c "[[parseResourceEntry]]"), [loadObjectDefinition](../progress/src/loadObjectDefinition.c "[[loadObjectDefinition]]"), [parseEntityTable](../progress/src/parseEntityTable.c "[[parseEntityTable]]"), [parseRecordBlock](../progress/src/parseRecordBlock.c "[[parseRecordBlock]]"), [readNameIdTable](../progress/src/readNameIdTable.c "[[readNameIdTable]]"), … |
 | `S_initGameSession_arg0` | 50 | 18,512 bytes | 0 | 23: [runCodeEntryScreen](../progress/src/runCodeEntryScreen.c "[[runCodeEntryScreen]]"), [initGameSession](../progress/src/initGameSession.c "[[initGameSession]]"), [destroyGameObject](../progress/src/destroyGameObject.c "[[destroyGameObject]]"), [clearSessionRefs](../progress/src/clearSessionRefs.c "[[clearSessionRefs]]"), [loadCodeRecordView](../progress/src/loadCodeRecordView.c "[[loadCodeRecordView]]"), … |
 | `S_randomTable` | 2 | 2 bytes | 0 | 22: [stepTrailEmitter](../progress/src/stepTrailEmitter.c "[[stepTrailEmitter]]"), [tryPlacePieceRandomized](../progress/src/tryPlacePieceRandomized.c "[[tryPlacePieceRandomized]]"), [initPlacedObject](../progress/src/initPlacedObject.c "[[initPlacedObject]]"), [emitterUpdate](../progress/src/emitterUpdate.c "[[emitterUpdate]]"), [initEntry](../progress/src/initEntry.c "[[initEntry]]"), … |
 | `S_loadTrackDataFile_arg0` | 50 | 240 bytes | 0 | 21: [loadTrackDataFile](../progress/src/loadTrackDataFile.c "[[loadTrackDataFile]]"), [readNameListCompact](../progress/src/readNameListCompact.c "[[readNameListCompact]]"), [readNameList](../progress/src/readNameList.c "[[readNameList]]"), [loadTrackNameTable](../progress/src/loadTrackNameTable.c "[[loadTrackNameTable]]"), [readNameListAlt](../progress/src/readNameListAlt.c "[[readNameListAlt]]"), … |
 | `S_initEntitySubObject_arg0` | 42 | 736 bytes | 1 | 19: [initEntitySubObject](../progress/src/initEntitySubObject.c "[[initEntitySubObject]]"), [spawnCenteredLabel](../progress/src/spawnCenteredLabel.c "[[spawnCenteredLabel]]"), [initEntityFromDesc](../progress/src/initEntityFromDesc.c "[[initEntityFromDesc]]"), [storeTextRectFractions](../progress/src/storeTextRectFractions.c "[[storeTextRectFractions]]"), [spawnItemFromTemplate](../progress/src/spawnItemFromTemplate.c "[[spawnItemFromTemplate]]"), … |
+| `S_resetPairedChildren_arg0` | 26 | 17,964 bytes | 0 | 19: [resetPairedChildren](../progress/src/resetPairedChildren.c "[[resetPairedChildren]]"), [refreshNamePanel](../progress/src/refreshNamePanel.c "[[refreshNamePanel]]"), [updateNamedPanelClaim](../progress/src/updateNamedPanelClaim.c "[[updateNamedPanelClaim]]"), [setupPanelRecord](../progress/src/setupPanelRecord.c "[[setupPanelRecord]]"), [claimNamedPanelFlag](../progress/src/claimNamedPanelFlag.c "[[claimNamedPanelFlag]]"), … |
+| `S_doubleObjectBoundingRadius_arg1` | 50 | 372 bytes | 3 | 18: [setupMenuSlot](../progress/src/setupMenuSlot.c "[[setupMenuSlot]]"), [stepMenuSelection](../progress/src/stepMenuSelection.c "[[stepMenuSelection]]"), [initRangeSlots](../progress/src/initRangeSlots.c "[[initRangeSlots]]"), [scaleSegmentRects](../progress/src/scaleSegmentRects.c "[[scaleSegmentRects]]"), [doubleObjectBoundingRadius](../progress/src/doubleObjectBoundingRadius.c "[[doubleObjectBoundingRadius]]"), … |
 | `S_D_8003E178` | 10 | 168 bytes | 0 | 18: [loadTrackDataFile](../progress/src/loadTrackDataFile.c "[[loadTrackDataFile]]"), [readNameListCompact](../progress/src/readNameListCompact.c "[[readNameListCompact]]"), [readNameList](../progress/src/readNameList.c "[[readNameList]]"), [loadTrackNameTable](../progress/src/loadTrackNameTable.c "[[loadTrackNameTable]]"), [readNameListAlt](../progress/src/readNameListAlt.c "[[readNameListAlt]]"), … |
 | `S_readNameListCompact_arg1` | 4 | 68 bytes | 0 | 18: [loadTrackDataFile](../progress/src/loadTrackDataFile.c "[[loadTrackDataFile]]"), [readNameListCompact](../progress/src/readNameListCompact.c "[[readNameListCompact]]"), [readNameList](../progress/src/readNameList.c "[[readNameList]]"), [loadTrackNameTable](../progress/src/loadTrackNameTable.c "[[loadTrackNameTable]]"), [readNameListAlt](../progress/src/readNameListAlt.c "[[readNameListAlt]]"), … |
 | `S_updateTrackPoint_arg1` | 22 | 596 bytes | 1 | 16: [updateTrackPoint](../progress/src/updateTrackPoint.c "[[updateTrackPoint]]"), [stepTrackFollower](../progress/src/stepTrackFollower.c "[[stepTrackFollower]]"), [emitTrailCurve](../progress/src/emitTrailCurve.c "[[emitTrailCurve]]"), [func\_80119A2C](../progress/src/func_80119A2C.c "[[func_80119A2C]]"), [func\_80124340](../progress/src/func_80124340.c "[[func_80124340]]"), … |
+| `S_setCameraLookAt_arg0` | 15 | 288 bytes | 0 | 16: [setCameraLookAt](../progress/src/setCameraLookAt.c "[[setCameraLookAt]]"), [setCameraViewport](../progress/src/setCameraViewport.c "[[setCameraViewport]]"), [setCameraAspect](../progress/src/setCameraAspect.c "[[setCameraAspect]]"), [setObjectWords24And28](../progress/src/setObjectWords24And28.c "[[setObjectWords24And28]]"), [clearObjectWords24And28](../progress/src/clearObjectWords24And28.c "[[clearObjectWords24And28]]"), … |
 | `S_gMemHeapPool` | 9 | 468 bytes | 0 | 16: [initMemoryRegions](../progress/src/initMemoryRegions.c "[[initMemoryRegions]]"), [setCommandEntry](../progress/src/setCommandEntry.c "[[setCommandEntry]]"), [initCommandEntry](../progress/src/initCommandEntry.c "[[initCommandEntry]]"), [clearPoolEntry](../progress/src/clearPoolEntry.c "[[clearPoolEntry]]"), [allocFromHeap](../progress/src/allocFromHeap.c "[[allocFromHeap]]"), … |
 | `S_releaseListsAndFreeBlock_arg0` | 36 | 144 bytes | 0 | 15: [loadObjectLists](../progress/src/loadObjectLists.c "[[loadObjectLists]]"), [loadPlacedObjects](../progress/src/loadPlacedObjects.c "[[loadPlacedObjects]]"), [loadGolEntries](../progress/src/loadGolEntries.c "[[loadGolEntries]]"), [loadSceneEntryList](../progress/src/loadSceneEntryList.c "[[loadSceneEntryList]]"), [readEntryList](../progress/src/readEntryList.c "[[readEntryList]]"), … |
 | `S_flushObjectNodes_arg0` | 22 | 168 bytes | 0 | 15: [flushObjectNodes](../progress/src/flushObjectNodes.c "[[flushObjectNodes]]"), [drainNodeList](../progress/src/drainNodeList.c "[[drainNodeList]]"), [clearNodeFlags](../progress/src/clearNodeFlags.c "[[clearNodeFlags]]"), [advancePlayback](../progress/src/advancePlayback.c "[[advancePlayback]]"), [setNodeRect](../progress/src/setNodeRect.c "[[setNodeRect]]"), … |
 | `S_staticObjectRecord` | 46 | 6,104 bytes | 0 | 14: [initStateDefaults](../progress/src/initStateDefaults.c "[[initStateDefaults]]"), [destroyObjectRecord](../progress/src/destroyObjectRecord.c "[[destroyObjectRecord]]"), [beginLoadJob](../progress/src/beginLoadJob.c "[[beginLoadJob]]"), [runLoaderLoop](../progress/src/runLoaderLoop.c "[[runLoaderLoop]]"), [initRenderSurface](../progress/src/initRenderSurface.c "[[initRenderSurface]]"), … |
 | `S_initSoundEntry_arg0` | 41 | 1,868 bytes | 0 | 14: [initSoundEntry](../progress/src/initSoundEntry.c "[[initSoundEntry]]"), [placeWidgetInColumn](../progress/src/placeWidgetInColumn.c "[[placeWidgetInColumn]]"), [layoutWidgetParts](../progress/src/layoutWidgetParts.c "[[layoutWidgetParts]]"), [positionWidgetBelow](../progress/src/positionWidgetBelow.c "[[positionWidgetBelow]]"), [layoutWidget](../progress/src/layoutWidget.c "[[layoutWidget]]"), … |
 | `S_runCodeEntryScreen_arg0` | 16 | 264 bytes | 0 | 14: [loadCodeRecordView](../progress/src/loadCodeRecordView.c "[[loadCodeRecordView]]"), [loadNamedEntryPanel](../progress/src/loadNamedEntryPanel.c "[[loadNamedEntryPanel]]"), [setupViewFromOwner](../progress/src/setupViewFromOwner.c "[[setupViewFromOwner]]"), [startSceneGroup](../progress/src/startSceneGroup.c "[[startSceneGroup]]"), [initCodeRecordParts](../progress/src/initCodeRecordParts.c "[[initCodeRecordParts]]"), … |
+| `S_initLayoutElement_arg1` | 15 | 304 bytes | 0 | 14: [initLayoutElement](../progress/src/initLayoutElement.c "[[initLayoutElement]]"), [func\_80100E68](../progress/src/func_80100E68.c "[[func_80100E68]]"), [func\_80104270](../progress/src/func_80104270.c "[[func_80104270]]"), [func\_80104A58](../progress/src/func_80104A58.c "[[func_80104A58]]"), [func\_80104E4C](../progress/src/func_80104E4C.c "[[func_80104E4C]]"), … |
 | `S_OBJECT_READER_VTABLE` | 10 | 168 bytes | 0 | 14: [loadObjectLists](../progress/src/loadObjectLists.c "[[loadObjectLists]]"), [loadPlacedObjects](../progress/src/loadPlacedObjects.c "[[loadPlacedObjects]]"), [loadGolEntries](../progress/src/loadGolEntries.c "[[loadGolEntries]]"), [loadSceneEntryList](../progress/src/loadSceneEntryList.c "[[loadSceneEntryList]]"), [readEntryList](../progress/src/readEntryList.c "[[readEntryList]]"), … |
 | `S_initFlaggedChildObject_arg0` | 8 | 28 bytes | 0 | 14: [rebuildSubObject](../progress/src/rebuildSubObject.c "[[rebuildSubObject]]"), [initFlaggedChildObject](../progress/src/initFlaggedChildObject.c "[[initFlaggedChildObject]]"), [constructSubObject](../progress/src/constructSubObject.c "[[constructSubObject]]"), [initSubObject](../progress/src/initSubObject.c "[[initSubObject]]"), [createChildByKind](../progress/src/createChildByKind.c "[[createChildByKind]]"), … |
 | `S_tryPlacePieceRandomized_arg1` | 6 | 24 bytes | 0 | 14: [tryPlacePieceRandomized](../progress/src/tryPlacePieceRandomized.c "[[tryPlacePieceRandomized]]"), [checkPieceFit](../progress/src/checkPieceFit.c "[[checkPieceFit]]"), [buildPieceGeometry](../progress/src/buildPieceGeometry.c "[[buildPieceGeometry]]"), [queuePieceDraw](../progress/src/queuePieceDraw.c "[[queuePieceDraw]]"), [computePieceBounds](../progress/src/computePieceBounds.c "[[computePieceBounds]]"), … |
 | `S_setupTrackCamera_arg0` | 33 | 716 bytes | 0 | 13: [setupTrackCamera](../progress/src/setupTrackCamera.c "[[setupTrackCamera]]"), [refreshTrackCamera](../progress/src/refreshTrackCamera.c "[[refreshTrackCamera]]"), [setupCameraView](../progress/src/setupCameraView.c "[[setupCameraView]]"), [bindPartSlots](../progress/src/bindPartSlots.c "[[bindPartSlots]]"), [loadTrackCameraRecord](../progress/src/loadTrackCameraRecord.c "[[loadTrackCameraRecord]]"), … |
 | `S_createNamedEntry_arg0` | 30 | 120 bytes | 0 | 13: [createNamedEntry](../progress/src/createNamedEntry.c "[[createNamedEntry]]"), [addNamedPart](../progress/src/addNamedPart.c "[[addNamedPart]]"), [createMissingSlotEntries](../progress/src/createMissingSlotEntries.c "[[createMissingSlotEntries]]"), [isPartInBounds](../progress/src/isPartInBounds.c "[[isPartInBounds]]"), [mergeNewPartSlots](../progress/src/mergeNewPartSlots.c "[[mergeNewPartSlots]]"), … |
 | `S_buildMeshDisplayList_arg1` | 25 | 6,656 bytes | 0 | 13: [buildMeshDisplayList](../progress/src/buildMeshDisplayList.c "[[buildMeshDisplayList]]"), [buildMeshGfx](../progress/src/buildMeshGfx.c "[[buildMeshGfx]]"), [runPartCommands](../progress/src/runPartCommands.c "[[runPartCommands]]"), [drawModelInstance](../progress/src/drawModelInstance.c "[[drawModelInstance]]"), [setObjectFrame](../progress/src/setObjectFrame.c "[[setObjectFrame]]"), … |
+| `S_func_801084A4_arg0` | 24 | 13,144 bytes | 0 | 13: [func\_801084A4](../progress/src/func_801084A4.c "[[func_801084A4]]"), [func\_801088B8](../progress/src/func_801088B8.c "[[func_801088B8]]"), [func\_8010891C](../progress/src/func_8010891C.c "[[func_8010891C]]"), [func\_80108980](../progress/src/func_80108980.c "[[func_80108980]]"), [func\_801089E4](../progress/src/func_801089E4.c "[[func_801089E4]]"), … |
 | `S_func_80101588_arg0` | 14 | 2,436 bytes | 0 | 13: [func\_80101588](../progress/src/func_80101588.c "[[func_80101588]]"), [func\_80101600](../progress/src/func_80101600.c "[[func_80101600]]"), [func\_80101740](../progress/src/func_80101740.c "[[func_80101740]]"), [func\_801018E0](../progress/src/func_801018E0.c "[[func_801018E0]]"), [func\_80101B84](../progress/src/func_80101B84.c "[[func_80101B84]]"), … |
 | `S_func_8010EFE8_arg1` | 10 | 44 bytes | 0 | 13: [func\_80101588](../progress/src/func_80101588.c "[[func_80101588]]"), [func\_80101600](../progress/src/func_80101600.c "[[func_80101600]]"), [func\_80101740](../progress/src/func_80101740.c "[[func_80101740]]"), [func\_801018E0](../progress/src/func_801018E0.c "[[func_801018E0]]"), [func\_80101B84](../progress/src/func_80101B84.c "[[func_80101B84]]"), … |
 | `S___osRunningThread` | 2 | 284 bytes | 0 | 13: `__osDisableInt`, [osJamMesg](../progress/src/osJamMesg.c "[[osJamMesg]]"), `func_8001D310`, `__osEnqueueAndYield`, `.L8001DAEC`, … |
 | `S___osRunningThread_0` | 60 | 432 bytes | 0 | 12: [osJamMesg](../progress/src/osJamMesg.c "[[osJamMesg]]"), `func_8001D310`, `__osEnqueueAndYield`, `.L8001DAEC`, [osRecvMesg](../progress/src/osRecvMesg.c "[[osRecvMesg]]"), … |
 | `S_func_801204A0_arg1` | 60 | 6,504 bytes | 0 | 12: [func\_801204A0](../progress/src/func_801204A0.c "[[func_801204A0]]"), [func\_80120518](../progress/src/func_80120518.c "[[func_80120518]]"), [func\_80123418](../progress/src/func_80123418.c "[[func_80123418]]"), [func\_80123540](../progress/src/func_80123540.c "[[func_80123540]]"), [func\_80124394](../progress/src/func_80124394.c "[[func_80124394]]"), … |
-| `S_doubleObjectBoundingRadius_arg1` | 48 | 372 bytes | 0 | 12: [setupMenuSlot](../progress/src/setupMenuSlot.c "[[setupMenuSlot]]"), [stepMenuSelection](../progress/src/stepMenuSelection.c "[[stepMenuSelection]]"), [initRangeSlots](../progress/src/initRangeSlots.c "[[initRangeSlots]]"), [scaleSegmentRects](../progress/src/scaleSegmentRects.c "[[scaleSegmentRects]]"), [doubleObjectBoundingRadius](../progress/src/doubleObjectBoundingRadius.c "[[doubleObjectBoundingRadius]]"), … |
-| `S_destroyObjectSlot_arg0` | 43 | 13,144 bytes | 0 | 12: [updateSlotSelection](../progress/src/updateSlotSelection.c "[[updateSlotSelection]]"), [releaseObjectSlot](../progress/src/releaseObjectSlot.c "[[releaseObjectSlot]]"), [func\_80101CC4](../progress/src/func_80101CC4.c "[[func_80101CC4]]"), [func\_80103E50](../progress/src/func_80103E50.c "[[func_80103E50]]"), [func\_80104F80](../progress/src/func_80104F80.c "[[func_80104F80]]"), … |
 | `S_func_80112D40_arg0` | 40 | 996 bytes | 0 | 12: [func\_80112D40](../progress/src/func_80112D40.c "[[func_80112D40]]"), [func\_8011312C](../progress/src/func_8011312C.c "[[func_8011312C]]"), [func\_801131F8](../progress/src/func_801131F8.c "[[func_801131F8]]"), [func\_80113318](../progress/src/func_80113318.c "[[func_80113318]]"), [func\_80113BC0](../progress/src/func_80113BC0.c "[[func_80113BC0]]"), … |
-| `S_D_800CCA50` | 21 | 9,088 bytes | 0 | 12: [updateSlotSelection](../progress/src/updateSlotSelection.c "[[updateSlotSelection]]"), [sumSlotWeights](../progress/src/sumSlotWeights.c "[[sumSlotWeights]]"), [showNameTableMenu](../progress/src/showNameTableMenu.c "[[showNameTableMenu]]"), [reloadEntryPanel](../progress/src/reloadEntryPanel.c "[[reloadEntryPanel]]"), [updateSelectedEntry](../progress/src/updateSelectedEntry.c "[[updateSelectedEntry]]"), … |
+| `S_func_801227D0_arg0` | 16 | 101 bytes | 0 | 12: [func\_801227D0](../progress/src/func_801227D0.c "[[func_801227D0]]"), [func\_8012280C](../progress/src/func_8012280C.c "[[func_8012280C]]"), [func\_80122854](../progress/src/func_80122854.c "[[func_80122854]]"), [func\_80122874](../progress/src/func_80122874.c "[[func_80122874]]"), [func\_80122BD0](../progress/src/func_80122BD0.c "[[func_80122BD0]]"), … |
 | `S_func_8011AC18_arg1` | 14 | 88 bytes | 0 | 12: [updateChaseRacer](../progress/src/updateChaseRacer.c "[[updateChaseRacer]]"), [func\_800FDD2C](../progress/src/func_800FDD2C.c "[[func_800FDD2C]]"), [func\_800FDFFC](../progress/src/func_800FDFFC.c "[[func_800FDFFC]]"), [func\_800FE814](../progress/src/func_800FE814.c "[[func_800FE814]]"), [func\_800FF448](../progress/src/func_800FF448.c "[[func_800FF448]]"), … |
 | `S_emitNodeCommandList_arg0` | 9 | 76 bytes | 0 | 12: [scaleMatrixForPart](../progress/src/scaleMatrixForPart.c "[[scaleMatrixForPart]]"), [emitNodeCommandList](../progress/src/emitNodeCommandList.c "[[emitNodeCommandList]]"), [buildMeshDisplayList](../progress/src/buildMeshDisplayList.c "[[buildMeshDisplayList]]"), [buildModelDisplayList](../progress/src/buildModelDisplayList.c "[[buildModelDisplayList]]"), [buildPartDisplayList](../progress/src/buildPartDisplayList.c "[[buildPartDisplayList]]"), … |
 | `S_unlinkLargeNodeFromList_arg1` | 69 | 6,716 bytes | 0 | 11: [unlinkLargeNodeFromList](../progress/src/unlinkLargeNodeFromList.c "[[unlinkLargeNodeFromList]]"), [initGolObjectBase](../progress/src/initGolObjectBase.c "[[initGolObjectBase]]"), [destroyObjectBase](../progress/src/destroyObjectBase.c "[[destroyObjectBase]]"), [clearObjectLists](../progress/src/clearObjectLists.c "[[clearObjectLists]]"), [initGolRenderObject](../progress/src/initGolRenderObject.c "[[initGolRenderObject]]"), … |
@@ -385,7 +387,6 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_initVtblObject_arg0` | 31 | 669 bytes | 0 | 11: [initVtblObject](../progress/src/initVtblObject.c "[[initVtblObject]]"), [destroyRecordObject](../progress/src/destroyRecordObject.c "[[destroyRecordObject]]"), [zeroObjectStateFields](../progress/src/zeroObjectStateFields.c "[[zeroObjectStateFields]]"), [releaseRecordTable](../progress/src/releaseRecordTable.c "[[releaseRecordTable]]"), [releaseTableHandles](../progress/src/releaseTableHandles.c "[[releaseTableHandles]]"), … |
 | `S_spawnRacerTemplates_arg0` | 31 | 11,796 bytes | 0 | 11: [loadSelectedRecordDetail](../progress/src/loadSelectedRecordDetail.c "[[loadSelectedRecordDetail]]"), [selectListEntryByName](../progress/src/selectListEntryByName.c "[[selectListEntryByName]]"), [updateSoundPlayer](../progress/src/updateSoundPlayer.c "[[updateSoundPlayer]]"), [setupRacerParts](../progress/src/setupRacerParts.c "[[setupRacerParts]]"), [setRecordFieldAndSelect](../progress/src/setRecordFieldAndSelect.c "[[setRecordFieldAndSelect]]"), … |
 | `S_D_8009C070` | 14 | 56 bytes | 0 | 11: [vfunc1\_\_11GolFontBasePvT1](../progress/src/vfunc1__11GolFontBasePvT1.c "[[vfunc1__11GolFontBasePvT1]]"), [layoutFontGlyphs](../progress/src/layoutFontGlyphs.c "[[layoutFontGlyphs]]"), [unpackGlyphPixels](../progress/src/unpackGlyphPixels.c "[[unpackGlyphPixels]]"), [countRowsUntilMatch](../progress/src/countRowsUntilMatch.c "[[countRowsUntilMatch]]"), [countGlyphColumns](../progress/src/countGlyphColumns.c "[[countGlyphColumns]]"), … |
-| `S_setCameraLookAt_arg0` | 13 | 288 bytes | 0 | 11: [setCameraLookAt](../progress/src/setCameraLookAt.c "[[setCameraLookAt]]"), [setCameraViewport](../progress/src/setCameraViewport.c "[[setCameraViewport]]"), [setCameraAspect](../progress/src/setCameraAspect.c "[[setCameraAspect]]"), [updateViewEntries](../progress/src/updateViewEntries.c "[[updateViewEntries]]"), [func\_800FC844](../progress/src/func_800FC844.c "[[func_800FC844]]"), … |
 | `S_D_800CA950` | 8 | 168 bytes | 0 | 11: [createPanelObject](../progress/src/createPanelObject.c "[[createPanelObject]]"), [parseNameTripleSection](../progress/src/parseNameTripleSection.c "[[parseNameTripleSection]]"), [parseNamePair](../progress/src/parseNamePair.c "[[parseNamePair]]"), [parseNameIntSection](../progress/src/parseNameIntSection.c "[[parseNameIntSection]]"), [parseFaceTable](../progress/src/parseFaceTable.c "[[parseFaceTable]]"), … |
 | `S_findRecordIndexByName_arg0` | 6 | 64 bytes | 0 | 11: [findRecordIndexByName](../progress/src/findRecordIndexByName.c "[[findRecordIndexByName]]"), [mergeNewPartSlots](../progress/src/mergeNewPartSlots.c "[[mergeNewPartSlots]]"), [checkItemChanged](../progress/src/checkItemChanged.c "[[checkItemChanged]]"), [createRegionPanel](../progress/src/createRegionPanel.c "[[createRegionPanel]]"), [copyKeyframeRange](../progress/src/copyKeyframeRange.c "[[copyKeyframeRange]]"), … |
 | `S_parseNameTripleSection_arg1` | 5 | 99 bytes | 0 | 11: [createPanelObject](../progress/src/createPanelObject.c "[[createPanelObject]]"), [parseNameTripleSection](../progress/src/parseNameTripleSection.c "[[parseNameTripleSection]]"), [parseNamePair](../progress/src/parseNamePair.c "[[parseNamePair]]"), [parseNameIntSection](../progress/src/parseNameIntSection.c "[[parseNameIntSection]]"), [parseFaceTable](../progress/src/parseFaceTable.c "[[parseFaceTable]]"), … |
@@ -393,9 +394,9 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_clipTriangleToLimit_arg0` | 66 | 320 bytes | 0 | 10: [clipTriangleToLimit](../progress/src/clipTriangleToLimit.c "[[clipTriangleToLimit]]"), [clipTriangleMinX](../progress/src/clipTriangleMinX.c "[[clipTriangleMinX]]"), [clipTriangleMaxX](../progress/src/clipTriangleMaxX.c "[[clipTriangleMaxX]]"), [drawClippedTriangle](../progress/src/drawClippedTriangle.c "[[drawClippedTriangle]]"), [drawDirectionArrow](../progress/src/drawDirectionArrow.c "[[drawDirectionArrow]]"), … |
 | `S_initSynthVoice_arg0` | 39 | 136 bytes | 0 | 10: [synInit](../progress/src/synInit.c "[[synInit]]"), [initSynthVoice](../progress/src/initSynthVoice.c "[[initSynthVoice]]"), [audioFillBuffer](../progress/src/audioFillBuffer.c "[[audioFillBuffer]]"), [audioVoiceCommand](../progress/src/audioVoiceCommand.c "[[audioVoiceCommand]]"), [audioMixSamples](../progress/src/audioMixSamples.c "[[audioMixSamples]]"), … |
 | `S_fileParserIoError_arg0` | 26 | 1,620 bytes | 0 | 10: [fileParserIoError](../progress/src/fileParserIoError.c "[[fileParserIoError]]"), [selectFileParserDriver](../progress/src/selectFileParserDriver.c "[[selectFileParserDriver]]"), [nextRepeatedToken\_\_13GolFileParser](../progress/src/nextRepeatedToken__13GolFileParser.c "[[nextRepeatedToken__13GolFileParser]]"), [readFloat](../progress/src/readFloat.c "[[readFloat]]"), [readInt](../progress/src/readInt.c "[[readInt]]"), … |
+| `S_D_800CCA50` | 19 | 9,088 bytes | 0 | 10: [updateSlotSelection](../progress/src/updateSlotSelection.c "[[updateSlotSelection]]"), [sumSlotWeights](../progress/src/sumSlotWeights.c "[[sumSlotWeights]]"), [showNameTableMenu](../progress/src/showNameTableMenu.c "[[showNameTableMenu]]"), [reloadEntryPanel](../progress/src/reloadEntryPanel.c "[[reloadEntryPanel]]"), [refreshScreenPage](../progress/src/refreshScreenPage.c "[[refreshScreenPage]]"), … |
 | `S_spawnListRow_arg0` | 12 | 6,020 bytes | 0 | 10: [spawnListRow](../progress/src/spawnListRow.c "[[spawnListRow]]"), [removeSlotsForNode](../progress/src/removeSlotsForNode.c "[[removeSlotsForNode]]"), [selectListEntry](../progress/src/selectListEntry.c "[[selectListEntry]]"), [linkItemIntoList](../progress/src/linkItemIntoList.c "[[linkItemIntoList]]"), [insertListItemAt](../progress/src/insertListItemAt.c "[[insertListItemAt]]"), … |
 | `S_D_800310D0` | 11 | 48 bytes | 0 | 10: [readViCounter](../progress/src/readViCounter.c "[[readViCounter]]"), [\_\_osViInit](../progress/src/__osViInit.c "[[__osViInit]]"), [readViNextCounter](../progress/src/readViNextCounter.c "[[readViNextCounter]]"), [viMgrMain](../progress/src/viMgrMain.c "[[viMgrMain]]"), [osViSetEvent](../progress/src/osViSetEvent.c "[[osViSetEvent]]"), … |
-| `S_updateTimedPulse_arg0_4` | 10 | 928 bytes | 0 | 10: [func\_80106FA8](../progress/src/func_80106FA8.c "[[func_80106FA8]]"), [func\_80107568](../progress/src/func_80107568.c "[[func_80107568]]"), [func\_80107730](../progress/src/func_80107730.c "[[func_80107730]]"), [func\_80107930](../progress/src/func_80107930.c "[[func_80107930]]"), [func\_80107C0C](../progress/src/func_80107C0C.c "[[func_80107C0C]]"), … |
 | `S_initReverbPool_arg0` | 6 | 40 bytes | 0 | 10: [synInit](../progress/src/synInit.c "[[synInit]]"), [initReverbPoolSlot](../progress/src/initReverbPoolSlot.c "[[initReverbPoolSlot]]"), [initReverbPool](../progress/src/initReverbPool.c "[[initReverbPool]]"), [setupReverbFx](../progress/src/setupReverbFx.c "[[setupReverbFx]]"), [applyReverbPreset](../progress/src/applyReverbPreset.c "[[applyReverbPreset]]"), … |
 | `S_drawBoxIfVisible_arg0` | 39 | 308 bytes | 0 | 9: [drawBoxIfVisible](../progress/src/drawBoxIfVisible.c "[[drawBoxIfVisible]]"), [beginSegmentMotion](../progress/src/beginSegmentMotion.c "[[beginSegmentMotion]]"), [finishTriangleBatch](../progress/src/finishTriangleBatch.c "[[finishTriangleBatch]]"), [buildEnvMatrix](../progress/src/buildEnvMatrix.c "[[buildEnvMatrix]]"), [transformVertexRange](../progress/src/transformVertexRange.c "[[transformVertexRange]]"), … |
 | `S_destroyTween_arg0` | 37 | 648 bytes | 0 | 9: [destroyTween](../progress/src/destroyTween.c "[[destroyTween]]"), [initTweenCamera](../progress/src/initTweenCamera.c "[[initTweenCamera]]"), [resetTweenState](../progress/src/resetTweenState.c "[[resetTweenState]]"), [endTween](../progress/src/endTween.c "[[endTween]]"), [updateTween](../progress/src/updateTween.c "[[updateTween]]"), … |
@@ -403,11 +404,11 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_alInit_arg0` | 19 | 76 bytes | 0 | 9: [alFxParamHdl](../progress/src/alFxParamHdl.c "[[alFxParamHdl]]"), [alSynNew](../progress/src/alSynNew.c "[[alSynNew]]"), [alAudioFrame](../progress/src/alAudioFrame.c "[[alAudioFrame]]"), [allocParam](../progress/src/allocParam.c "[[allocParam]]"), [releaseAudioNode](../progress/src/releaseAudioNode.c "[[releaseAudioNode]]"), … |
 | `S_initPanelObject_arg0` | 19 | 92 bytes | 0 | 9: [initPanelObject](../progress/src/initPanelObject.c "[[initPanelObject]]"), [loadEntryGcFile](../progress/src/loadEntryGcFile.c "[[loadEntryGcFile]]"), [createPanelChildren](../progress/src/createPanelChildren.c "[[createPanelChildren]]"), [promoteMatchingEntries](../progress/src/promoteMatchingEntries.c "[[promoteMatchingEntries]]"), [updateEntryMaxima](../progress/src/updateEntryMaxima.c "[[updateEntryMaxima]]"), … |
 | `S_copyObjectRotation_arg0` | 17 | 148 bytes | 0 | 9: [copyObjectRotation](../progress/src/copyObjectRotation.c "[[copyObjectRotation]]"), [scaleMatrix3x3](../progress/src/scaleMatrix3x3.c "[[scaleMatrix3x3]]"), [scaleMatrixForPart](../progress/src/scaleMatrixForPart.c "[[scaleMatrixForPart]]"), [drawWithClipping](../progress/src/drawWithClipping.c "[[drawWithClipping]]"), [drawModelInstance](../progress/src/drawModelInstance.c "[[drawModelInstance]]"), … |
-| `S_func_8013083C_arg1` | 14 | 188 bytes | 0 | 9: [forwardMatchingEntries](../progress/src/forwardMatchingEntries.c "[[forwardMatchingEntries]]"), [notifyItemsById](../progress/src/notifyItemsById.c "[[notifyItemsById]]"), [func\_80116898](../progress/src/func_80116898.c "[[func_80116898]]"), [func\_8012E794](../progress/src/func_8012E794.c "[[func_8012E794]]"), [func\_8012EF58](../progress/src/func_8012EF58.c "[[func_8012EF58]]"), … |
-| `S_func_801227D0_arg0` | 13 | 101 bytes | 0 | 9: [func\_801227D0](../progress/src/func_801227D0.c "[[func_801227D0]]"), [func\_8012280C](../progress/src/func_8012280C.c "[[func_8012280C]]"), [func\_80122854](../progress/src/func_80122854.c "[[func_80122854]]"), [func\_80122874](../progress/src/func_80122874.c "[[func_80122874]]"), [func\_80122BD0](../progress/src/func_80122BD0.c "[[func_80122BD0]]"), … |
 | `S_activateNodeAt_arg0` | 12 | 156 bytes | 0 | 9: [activateNodeAt](../progress/src/activateNodeAt.c "[[activateNodeAt]]"), [appendListValue](../progress/src/appendListValue.c "[[appendListValue]]"), [removeListener](../progress/src/removeListener.c "[[removeListener]]"), [setNodeActiveFromState](../progress/src/setNodeActiveFromState.c "[[setNodeActiveFromState]]"), [setActiveSceneGroup](../progress/src/setActiveSceneGroup.c "[[setActiveSceneGroup]]"), … |
 | `S_initObjectEntries_arg0` | 12 | 20,572 bytes | 0 | 9: [initObjectEntries](../progress/src/initObjectEntries.c "[[initObjectEntries]]"), [initSceneObjects](../progress/src/initSceneObjects.c "[[initSceneObjects]]"), [initMenuControls](../progress/src/initMenuControls.c "[[initMenuControls]]"), [initMenuScene](../progress/src/initMenuScene.c "[[initMenuScene]]"), [refreshPanelWidgets](../progress/src/refreshPanelWidgets.c "[[refreshPanelWidgets]]"), … |
 | `S_D_800CB650` | 10 | 168 bytes | 0 | 9: [readLevelRecordFields](../progress/src/readLevelRecordFields.c "[[readLevelRecordFields]]"), [parseRecordEntry](../progress/src/parseRecordEntry.c "[[parseRecordEntry]]"), [readEntryRecord](../progress/src/readEntryRecord.c "[[readEntryRecord]]"), [parseNamedRecord](../progress/src/parseNamedRecord.c "[[parseNamedRecord]]"), [readNameEntryBody](../progress/src/readNameEntryBody.c "[[readNameEntryBody]]"), … |
+| `S_updateSelectedEntry_arg0` | 10 | 14,148 bytes | 0 | 9: [updateSelectedEntry](../progress/src/updateSelectedEntry.c "[[updateSelectedEntry]]"), [reloadPanelState](../progress/src/reloadPanelState.c "[[reloadPanelState]]"), [loadSelectedTrackRecords](../progress/src/loadSelectedTrackRecords.c "[[loadSelectedTrackRecords]]"), [refreshEntryItems](../progress/src/refreshEntryItems.c "[[refreshEntryItems]]"), [loadMatchingSlot](../progress/src/loadMatchingSlot.c "[[loadMatchingSlot]]"), … |
+| `S_func_8010AB60_arg1` | 4 | 332 bytes | 0 | 9: [func\_8010E468](../progress/src/func_8010E468.c "[[func_8010E468]]"), [func\_8010E4E8](../progress/src/func_8010E4E8.c "[[func_8010E4E8]]"), [func\_8010E530](../progress/src/func_8010E530.c "[[func_8010E530]]"), [func\_8010E59C](../progress/src/func_8010E59C.c "[[func_8010E59C]]"), [func\_8010E5B4](../progress/src/func_8010E5B4.c "[[func_8010E5B4]]"), … |
 | `S_isTableEntryValid_arg0` | 3 | 18,348 bytes | 0 | 9: [isTableEntryValid](../progress/src/isTableEntryValid.c "[[isTableEntryValid]]"), [isTableEntryDone](../progress/src/isTableEntryDone.c "[[isTableEntryDone]]"), [sendTwoWordRequest](../progress/src/sendTwoWordRequest.c "[[sendTwoWordRequest]]"), [sendPakRequest](../progress/src/sendPakRequest.c "[[sendPakRequest]]"), [sendPakRequestAndWait](../progress/src/sendPakRequestAndWait.c "[[sendPakRequestAndWait]]"), … |
 | `S_forwardIfActive_arg0` | 3 | 16 bytes | 0 | 9: [forwardIfActive](../progress/src/forwardIfActive.c "[[forwardIfActive]]"), [forwardIfInactive](../progress/src/forwardIfInactive.c "[[forwardIfInactive]]"), [broadcastEventById](../progress/src/broadcastEventById.c "[[broadcastEventById]]"), [dispatchIdEvent](../progress/src/dispatchIdEvent.c "[[dispatchIdEvent]]"), [markEntryPtrsById](../progress/src/markEntryPtrsById.c "[[markEntryPtrsById]]"), … |
 | `S_initPhasedObject_arg0` | 53 | 720 bytes | 0 | 8: [initPhasedObject](../progress/src/initPhasedObject.c "[[initPhasedObject]]"), [resetPhasedObjectState](../progress/src/resetPhasedObjectState.c "[[resetPhasedObjectState]]"), [initRangedObject](../progress/src/initRangedObject.c "[[initRangedObject]]"), [resetRangedFields](../progress/src/resetRangedFields.c "[[resetRangedFields]]"), [setupNodeObject](../progress/src/setupNodeObject.c "[[setupNodeObject]]"), … |
@@ -421,7 +422,6 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_updateImpactTimers_arg0` | 20 | 84 bytes | 0 | 8: [updateImpactTimers](../progress/src/updateImpactTimers.c "[[updateImpactTimers]]"), [updateImpactState](../progress/src/updateImpactState.c "[[updateImpactState]]"), [updateImpactResponse](../progress/src/updateImpactResponse.c "[[updateImpactResponse]]"), [applyImpactSpeedLimit](../progress/src/applyImpactSpeedLimit.c "[[applyImpactSpeedLimit]]"), [endImpactEffect](../progress/src/endImpactEffect.c "[[endImpactEffect]]"), … |
 | `S_func_80102DA0_arg2` | 18 | 3,432 bytes | 0 | 8: [func\_80102DA0](../progress/src/func_80102DA0.c "[[func_80102DA0]]"), [func\_801031A8](../progress/src/func_801031A8.c "[[func_801031A8]]"), [func\_801035DC](../progress/src/func_801035DC.c "[[func_801035DC]]"), [func\_8010D174](../progress/src/func_8010D174.c "[[func_8010D174]]"), [func\_80121034](../progress/src/func_80121034.c "[[func_80121034]]"), … |
 | `S_constructLevelState_arg0` | 15 | 21,552 bytes | 0 | 8: [constructLevelState](../progress/src/constructLevelState.c "[[constructLevelState]]"), [resetLevelState](../progress/src/resetLevelState.c "[[resetLevelState]]"), [constructListObject](../progress/src/constructListObject.c "[[constructListObject]]"), [resetListObjectState](../progress/src/resetListObjectState.c "[[resetListObjectState]]"), [initLevelObject](../progress/src/initLevelObject.c "[[initLevelObject]]"), … |
-| `S_setupViewSlots_arg1` | 13 | 3,508 bytes | 0 | 8: [updateRacerFrame](../progress/src/updateRacerFrame.c "[[updateRacerFrame]]"), [setupViewSlots](../progress/src/setupViewSlots.c "[[setupViewSlots]]"), [commitPendingBuffer](../progress/src/commitPendingBuffer.c "[[commitPendingBuffer]]"), [func\_80108054](../progress/src/func_80108054.c "[[func_80108054]]"), [func\_80109C20](../progress/src/func_80109C20.c "[[func_80109C20]]"), … |
 | `S_osPfsInitPak_arg1` | 12 | 102 bytes | 0 | 8: `osPfsInitPak`, [\_\_osPfsCheckRamArea](../progress/src/__osPfsCheckRamArea.c "[[__osPfsCheckRamArea]]"), [osPfsChecker](../progress/src/osPfsChecker.c "[[osPfsChecker]]"), `corrupted_init`, [pfsCountInodePageCopies](../progress/src/pfsCountInodePageCopies.c "[[pfsCountInodePageCopies]]"), … |
 | `S_blendVertexAttrs_arg1` | 12 | 32 bytes | 0 | 8: [blendVertexAttrs](../progress/src/blendVertexAttrs.c "[[blendVertexAttrs]]"), [splitAlignedQuads](../progress/src/splitAlignedQuads.c "[[splitAlignedQuads]]"), [addSortedEntry](../progress/src/addSortedEntry.c "[[addSortedEntry]]"), [allocEntryTables](../progress/src/allocEntryTables.c "[[allocEntryTables]]"), [buildPieceGeometry](../progress/src/buildPieceGeometry.c "[[buildPieceGeometry]]"), … |
 | `S_D_8003CE60` | 11 | 168 bytes | 0 | 8: [loadMaterialFile](../progress/src/loadMaterialFile.c "[[loadMaterialFile]]"), [loadMaterialTable](../progress/src/loadMaterialTable.c "[[loadMaterialTable]]"), [loadModelFile](../progress/src/loadModelFile.c "[[loadModelFile]]"), [parseParrotObject](../progress/src/parseParrotObject.c "[[parseParrotObject]]"), [loadSubObject](../progress/src/loadSubObject.c "[[loadSubObject]]"), … |
@@ -437,6 +437,7 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_initTrackStateObject_arg0` | 55 | 280 bytes | 0 | 7: [initTrackStateObject](../progress/src/initTrackStateObject.c "[[initTrackStateObject]]"), [clearTrackStateBlock](../progress/src/clearTrackStateBlock.c "[[clearTrackStateBlock]]"), [destroyTrackObject](../progress/src/destroyTrackObject.c "[[destroyTrackObject]]"), [destroyTrackState](../progress/src/destroyTrackState.c "[[destroyTrackState]]"), [initRegionObjectFields](../progress/src/initRegionObjectFields.c "[[initRegionObjectFields]]"), … |
 | `S_computePerspectiveFrustum_arg0` | 45 | 646 bytes | 0 | 7: [computePerspectiveFrustum](../progress/src/computePerspectiveFrustum.c "[[computePerspectiveFrustum]]"), [computeExtentFrustum](../progress/src/computeExtentFrustum.c "[[computeExtentFrustum]]"), [setViewportCamera](../progress/src/setViewportCamera.c "[[setViewportCamera]]"), [updateViewportScale](../progress/src/updateViewportScale.c "[[updateViewportScale]]"), [updateCameraViewport](../progress/src/updateCameraViewport.c "[[updateCameraViewport]]"), … |
 | `S_func_8012E9CC_arg0` | 30 | 228 bytes | 0 | 7: [func\_8012C824](../progress/src/func_8012C824.c "[[func_8012C824]]"), [func\_8012C8F0](../progress/src/func_8012C8F0.c "[[func_8012C8F0]]"), [func\_8012E9CC](../progress/src/func_8012E9CC.c "[[func_8012E9CC]]"), [func\_8012EF58](../progress/src/func_8012EF58.c "[[func_8012EF58]]"), [func\_8012F2B4](../progress/src/func_8012F2B4.c "[[func_8012F2B4]]"), … |
+| `S_initGlobalSubsystem_arg0` | 28 | 9,972 bytes | 0 | 7: [initRenderBuffers](../progress/src/initRenderBuffers.c "[[initRenderBuffers]]"), [updateSlotSelection](../progress/src/updateSlotSelection.c "[[updateSlotSelection]]"), [func\_80100938](../progress/src/func_80100938.c "[[func_80100938]]"), [func\_80100A24](../progress/src/func_80100A24.c "[[func_80100A24]]"), [func\_80100AD0](../progress/src/func_80100AD0.c "[[func_80100AD0]]"), … |
 | `S_setBatchSource_arg2` | 20 | 108 bytes | 0 | 7: [setBatchSource](../progress/src/setBatchSource.c "[[setBatchSource]]"), [initBatch](../progress/src/initBatch.c "[[initBatch]]"), [releaseBatchItems](../progress/src/releaseBatchItems.c "[[releaseBatchItems]]"), [setupBatchFromRecord](../progress/src/setupBatchFromRecord.c "[[setupBatchFromRecord]]"), [destroyBatchBoundHandle](../progress/src/destroyBatchBoundHandle.c "[[destroyBatchBoundHandle]]"), … |
 | `S_initObjectWithVtable_arg0` | 17 | 80 bytes | 0 | 7: [initObjectWithVtable](../progress/src/initObjectWithVtable.c "[[initObjectWithVtable]]"), [destroyResettableObject](../progress/src/destroyResettableObject.c "[[destroyResettableObject]]"), [clearObjectBaseFields](../progress/src/clearObjectBaseFields.c "[[clearObjectBaseFields]]"), [resetObjectBase](../progress/src/resetObjectBase.c "[[resetObjectBase]]"), [initNamedObjectFields](../progress/src/initNamedObjectFields.c "[[initNamedObjectFields]]"), … |
 | `S_initNamedTableEntry_arg0` | 17 | 80 bytes | 0 | 7: [initNamedTableEntry](../progress/src/initNamedTableEntry.c "[[initNamedTableEntry]]"), [resetEntryDefaultFields](../progress/src/resetEntryDefaultFields.c "[[resetEntryDefaultFields]]"), [parseEntryTokens](../progress/src/parseEntryTokens.c "[[parseEntryTokens]]"), [parseEntryProperty](../progress/src/parseEntryProperty.c "[[parseEntryProperty]]"), [initGroupRecordEntry](../progress/src/initGroupRecordEntry.c "[[initGroupRecordEntry]]"), … |
@@ -448,7 +449,6 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S___scTaskComplete_arg1` | 9 | 88 bytes | 0 | 7: [\_\_scHandleRSP](../progress/src/__scHandleRSP.c "[[__scHandleRSP]]"), [\_\_scHandleRDP](../progress/src/__scHandleRDP.c "[[__scHandleRDP]]"), [\_\_scTaskComplete](../progress/src/__scTaskComplete.c "[[__scTaskComplete]]"), [scAppendList](../progress/src/scAppendList.c "[[scAppendList]]"), `__scExec`, … |
 | `S_clearTableEntryRecord_arg0` | 9 | 21 bytes | 0 | 7: [clearEntryRecord](../progress/src/clearEntryRecord.c "[[clearEntryRecord]]"), [updateEntryTimer](../progress/src/updateEntryTimer.c "[[updateEntryTimer]]"), [freeEntryIfFlagged](../progress/src/freeEntryIfFlagged.c "[[freeEntryIfFlagged]]"), [updateEntryTimers](../progress/src/updateEntryTimers.c "[[updateEntryTimers]]"), [freeFlaggedEntries](../progress/src/freeFlaggedEntries.c "[[freeFlaggedEntries]]"), … |
 | `S_destroyAttachedObject_arg0` | 9 | 572 bytes | 0 | 7: [destroyAttachedObject](../progress/src/destroyAttachedObject.c "[[destroyAttachedObject]]"), [detachChildObject](../progress/src/detachChildObject.c "[[detachChildObject]]"), [destroyLinkedObject](../progress/src/destroyLinkedObject.c "[[destroyLinkedObject]]"), [detachLinkNode](../progress/src/detachLinkNode.c "[[detachLinkNode]]"), [destroyChildLinkObject](../progress/src/destroyChildLinkObject.c "[[destroyChildLinkObject]]"), … |
-| `S_func_8012BC24_arg0` | 9 | 6,556 bytes | 0 | 7: [updateEffectEmitter](../progress/src/updateEffectEmitter.c "[[updateEffectEmitter]]"), [emitRandomVectorEffect](../progress/src/emitRandomVectorEffect.c "[[emitRandomVectorEffect]]"), [updateOrbitMotion](../progress/src/updateOrbitMotion.c "[[updateOrbitMotion]]"), [func\_8010CACC](../progress/src/func_8010CACC.c "[[func_8010CACC]]"), [func\_8012BD38](../progress/src/func_8012BD38.c "[[func_8012BD38]]"), … |
 | `S_setActiveSceneGroup_arg1` | 8 | 84 bytes | 0 | 7: [setActiveSceneGroup](../progress/src/setActiveSceneGroup.c "[[setActiveSceneGroup]]"), [clearActiveSceneGroup](../progress/src/clearActiveSceneGroup.c "[[clearActiveSceneGroup]]"), [initRaceSlots](../progress/src/initRaceSlots.c "[[initRaceSlots]]"), [rebuildEntryList](../progress/src/rebuildEntryList.c "[[rebuildEntryList]]"), [refreshEntryLabels](../progress/src/refreshEntryLabels.c "[[refreshEntryLabels]]"), … |
 | `S_appendMenuEntry_arg1` | 7 | 88 bytes | 0 | 7: [updateSegmentPlayback](../progress/src/updateSegmentPlayback.c "[[updateSegmentPlayback]]"), [linkItemIntoList](../progress/src/linkItemIntoList.c "[[linkItemIntoList]]"), [insertListItemAt](../progress/src/insertListItemAt.c "[[insertListItemAt]]"), [unlinkSlotNode](../progress/src/unlinkSlotNode.c "[[unlinkSlotNode]]"), [listInsertAfter](../progress/src/listInsertAfter.c "[[listInsertAfter]]"), … |
 | `S_initSoundVoice_arg0` | 6 | 28 bytes | 0 | 7: [initSoundVoice](../progress/src/initSoundVoice.c "[[initSoundVoice]]"), [queueVoiceVolume](../progress/src/queueVoiceVolume.c "[[queueVoiceVolume]]"), [setVoicePan](../progress/src/setVoicePan.c "[[setVoicePan]]"), [setVoicePitch](../progress/src/setVoicePitch.c "[[setVoicePitch]]"), [setVoiceVolume](../progress/src/setVoiceVolume.c "[[setVoiceVolume]]"), … |
@@ -461,14 +461,15 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_initEntryBase_arg0` | 25 | 112 bytes | 0 | 6: [initEntryBase](../progress/src/initEntryBase.c "[[initEntryBase]]"), [resetRuntimeFields](../progress/src/resetRuntimeFields.c "[[resetRuntimeFields]]"), [initEntryWithVtable](../progress/src/initEntryWithVtable.c "[[initEntryWithVtable]]"), [resetEntryRuntimeFields](../progress/src/resetEntryRuntimeFields.c "[[resetEntryRuntimeFields]]"), [initNamedEntry](../progress/src/initNamedEntry.c "[[initNamedEntry]]"), … |
 | `S_initPendingObject_arg0` | 19 | 88 bytes | 0 | 6: [resetPendingState](../progress/src/resetPendingState.c "[[resetPendingState]]"), [flushPendingValues](../progress/src/flushPendingValues.c "[[flushPendingValues]]"), [initBasicObjectWithCounters](../progress/src/initBasicObjectWithCounters.c "[[initBasicObjectWithCounters]]"), [destroyObjectEntry](../progress/src/destroyObjectEntry.c "[[destroyObjectEntry]]"), [clearObjectCounters](../progress/src/clearObjectCounters.c "[[clearObjectCounters]]"), … |
 | `S_func_8012F9A0_arg0` | 19 | 228 bytes | 0 | 6: [func\_801299C0](../progress/src/func_801299C0.c "[[func_801299C0]]"), [func\_8012F9A0](../progress/src/func_8012F9A0.c "[[func_8012F9A0]]"), [func\_8012F9E4](../progress/src/func_8012F9E4.c "[[func_8012F9E4]]"), [func\_8012FA2C](../progress/src/func_8012FA2C.c "[[func_8012FA2C]]"), [func\_8012FA70](../progress/src/func_8012FA70.c "[[func_8012FA70]]"), … |
+| `S_initObjectLists_arg0` | 16 | 240 bytes | 0 | 6: [initObjectLists](../progress/src/initObjectLists.c "[[initObjectLists]]"), [initSlotBuffers](../progress/src/initSlotBuffers.c "[[initSlotBuffers]]"), [setupNamedEntry](../progress/src/setupNamedEntry.c "[[setupNamedEntry]]"), [func\_80105664](../progress/src/func_80105664.c "[[func_80105664]]"), [func\_80105ECC](../progress/src/func_80105ECC.c "[[func_80105ECC]]"), … |
 | `S_isPointInTriangle_arg1` | 15 | 60 bytes | 0 | 6: [isPointInTriangle](../progress/src/isPointInTriangle.c "[[isPointInTriangle]]"), [findSegmentTriangleHit](../progress/src/findSegmentTriangleHit.c "[[findSegmentTriangleHit]]"), [raycastMeshGroup](../progress/src/raycastMeshGroup.c "[[raycastMeshGroup]]"), [sweepSphereHit](../progress/src/sweepSphereHit.c "[[sweepSphereHit]]"), [func\_8011ED54](../progress/src/func_8011ED54.c "[[func_8011ED54]]"), … |
 | `S_vfunc1__11GolFontBasePvT1_arg0` | 14 | 64 bytes | 0 | 6: [vfunc1\_\_11GolFontBasePvT1](../progress/src/vfunc1__11GolFontBasePvT1.c "[[vfunc1__11GolFontBasePvT1]]"), [layoutFontGlyphs](../progress/src/layoutFontGlyphs.c "[[layoutFontGlyphs]]"), [unpackGlyphPixels](../progress/src/unpackGlyphPixels.c "[[unpackGlyphPixels]]"), [pixelRowMatches](../progress/src/pixelRowMatches.c "[[pixelRowMatches]]"), [layoutGlyphAtlas](../progress/src/layoutGlyphAtlas.c "[[layoutGlyphAtlas]]"), … |
 | `S_setEntryPlacement_arg0` | 14 | 56 bytes | 0 | 6: [stampPieceOnBoard](../progress/src/stampPieceOnBoard.c "[[stampPieceOnBoard]]"), [getPieceIfClear](../progress/src/getPieceIfClear.c "[[getPieceIfClear]]"), [setEntryPlacement](../progress/src/setEntryPlacement.c "[[setEntryPlacement]]"), [addPlacementEntry](../progress/src/addPlacementEntry.c "[[addPlacementEntry]]"), [tryRemovePlacement](../progress/src/tryRemovePlacement.c "[[tryRemovePlacement]]"), … |
 | `S_updateRacerFrame_arg0` | 14 | 945 bytes | 0 | 6: [updateRacerFrame](../progress/src/updateRacerFrame.c "[[updateRacerFrame]]"), [resetTrackState](../progress/src/resetTrackState.c "[[resetTrackState]]"), [setupViewSlots](../progress/src/setupViewSlots.c "[[setupViewSlots]]"), [commitPendingBuffer](../progress/src/commitPendingBuffer.c "[[commitPendingBuffer]]"), [loadTrackPiece](../progress/src/loadTrackPiece.c "[[loadTrackPiece]]"), … |
+| `S_func_800FBF00_arg0` | 14 | 308 bytes | 0 | 6: [func\_800FBF00](../progress/src/func_800FBF00.c "[[func_800FBF00]]"), [func\_800FBF28](../progress/src/func_800FBF28.c "[[func_800FBF28]]"), [func\_800FBF50](../progress/src/func_800FBF50.c "[[func_800FBF50]]"), [func\_800FBFA0](../progress/src/func_800FBFA0.c "[[func_800FBFA0]]"), [func\_800FC998](../progress/src/func_800FC998.c "[[func_800FC998]]"), … |
 | `S_setupMenuSlot_arg1` | 14 | 132 bytes | 0 | 6: [setupMenuSlot](../progress/src/setupMenuSlot.c "[[setupMenuSlot]]"), [bindEntryToSlot](../progress/src/bindEntryToSlot.c "[[bindEntryToSlot]]"), [bindEntryRecord](../progress/src/bindEntryRecord.c "[[bindEntryRecord]]"), [updateCameraFrame](../progress/src/updateCameraFrame.c "[[updateCameraFrame]]"), [updateCameraRig](../progress/src/updateCameraRig.c "[[updateCameraRig]]"), … |
 | `S_bmpDecodeToSurface_arg0` | 13 | 3,800 bytes | 0 | 6: [bmpDecodeToSurface](../progress/src/bmpDecodeToSurface.c "[[bmpDecodeToSurface]]"), [convertImgToSurface](../progress/src/convertImgToSurface.c "[[convertImgToSurface]]"), [imgReplicateRowX](../progress/src/imgReplicateRowX.c "[[imgReplicateRowX]]"), [tgaDecodeToSurface](../progress/src/tgaDecodeToSurface.c "[[tgaDecodeToSurface]]"), [decodeTgaRle](../progress/src/decodeTgaRle.c "[[decodeTgaRle]]"), … |
 | `S_bindPanelLayoutItems_arg1` | 13 | 184 bytes | 0 | 6: [bindPanelLayoutItems](../progress/src/bindPanelLayoutItems.c "[[bindPanelLayoutItems]]"), [setClonedLinkValue](../progress/src/setClonedLinkValue.c "[[setClonedLinkValue]]"), [linkClonedTemplate](../progress/src/linkClonedTemplate.c "[[linkClonedTemplate]]"), [initEntryFromTemplate](../progress/src/initEntryFromTemplate.c "[[initEntryFromTemplate]]"), [runClonedTemplate](../progress/src/runClonedTemplate.c "[[runClonedTemplate]]"), … |
-| `S_func_8012058C_arg0` | 13 | 228 bytes | 0 | 6: [func\_8012058C](../progress/src/func_8012058C.c "[[func_8012058C]]"), [func\_80127A98](../progress/src/func_80127A98.c "[[func_80127A98]]"), [func\_8012BD38](../progress/src/func_8012BD38.c "[[func_8012BD38]]"), [func\_8012C104](../progress/src/func_8012C104.c "[[func_8012C104]]"), [func\_8012C634](../progress/src/func_8012C634.c "[[func_8012C634]]"), … |
 | `S_initStreamBase_arg0` | 12 | 48 bytes | 0 | 6: [initStreamBase](../progress/src/initStreamBase.c "[[initStreamBase]]"), [destroyStreamBase](../progress/src/destroyStreamBase.c "[[destroyStreamBase]]"), [clearStreamState](../progress/src/clearStreamState.c "[[clearStreamState]]"), [releaseStreamBuffer](../progress/src/releaseStreamBuffer.c "[[releaseStreamBuffer]]"), [initStreamObject](../progress/src/initStreamObject.c "[[initStreamObject]]"), … |
 | `S_D_80082860` | 12 | 1,500 bytes | 0 | 6: [vfunc1\_\_11GolFontBasePvT1](../progress/src/vfunc1__11GolFontBasePvT1.c "[[vfunc1__11GolFontBasePvT1]]"), [drawTileGrid](../progress/src/drawTileGrid.c "[[drawTileGrid]]"), [destroyGolImgFile](../progress/src/destroyGolImgFile.c "[[destroyGolImgFile]]"), [closeGolImgFile](../progress/src/closeGolImgFile.c "[[closeGolImgFile]]"), [initExtendedImgFile](../progress/src/initExtendedImgFile.c "[[initExtendedImgFile]]"), … |
 | `S_appendReverbDelayCommands_arg1` | 11 | 40 bytes | 0 | 6: [setupReverbFx](../progress/src/setupReverbFx.c "[[setupReverbFx]]"), [buildReverbCommands](../progress/src/buildReverbCommands.c "[[buildReverbCommands]]"), [appendReverbDelayCommands](../progress/src/appendReverbDelayCommands.c "[[appendReverbDelayCommands]]"), [alFxPull](../progress/src/alFxPull.c "[[alFxPull]]"), [\_loadOutputBuffer](../progress/src/_loadOutputBuffer.c "[[_loadOutputBuffer]]"), … |
@@ -494,7 +495,6 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_applyTargetBindings_arg2` | 26 | 140 bytes | 0 | 5: [readRecordArray](../progress/src/readRecordArray.c "[[readRecordArray]]"), [parseEntryTable](../progress/src/parseEntryTable.c "[[parseEntryTable]]"), [readEntryDefs](../progress/src/readEntryDefs.c "[[readEntryDefs]]"), [applyTargetBindings](../progress/src/applyTargetBindings.c "[[applyTargetBindings]]"), [linkTrackObjects](../progress/src/linkTrackObjects.c "[[linkTrackObjects]]") |
 | `S_func_80103958_arg0` | 26 | 576 bytes | 0 | 5: [func\_80103958](../progress/src/func_80103958.c "[[func_80103958]]"), [func\_80119950](../progress/src/func_80119950.c "[[func_80119950]]"), [func\_80119A2C](../progress/src/func_80119A2C.c "[[func_80119A2C]]"), [func\_80119BE8](../progress/src/func_80119BE8.c "[[func_80119BE8]]"), [func\_80119DA4](../progress/src/func_80119DA4.c "[[func_80119DA4]]") |
 | `S_partKeyChanged_arg0` | 25 | 19,800 bytes | 0 | 5: [partKeyChanged](../progress/src/partKeyChanged.c "[[partKeyChanged]]"), [assignRandomPartName](../progress/src/assignRandomPartName.c "[[assignRandomPartName]]"), [syncObjectRecord](../progress/src/syncObjectRecord.c "[[syncObjectRecord]]"), [releaseCurrentSlot](../progress/src/releaseCurrentSlot.c "[[releaseCurrentSlot]]"), [handlePartSlotEvent](../progress/src/handlePartSlotEvent.c "[[handlePartSlotEvent]]") |
-| `S_initGlobalSubsystem_arg0` | 24 | 9,972 bytes | 0 | 5: [initRenderBuffers](../progress/src/initRenderBuffers.c "[[initRenderBuffers]]"), [func\_80100938](../progress/src/func_80100938.c "[[func_80100938]]"), [func\_80100A24](../progress/src/func_80100A24.c "[[func_80100A24]]"), [func\_80100AD0](../progress/src/func_80100AD0.c "[[func_80100AD0]]"), [func\_80100C34](../progress/src/func_80100C34.c "[[func_80100C34]]") |
 | `S_buildFrameDisplayList_arg0` | 23 | 6,656 bytes | 0 | 5: [buildFrameDisplayList](../progress/src/buildFrameDisplayList.c "[[buildFrameDisplayList]]"), [waitForQueuedMessage](../progress/src/waitForQueuedMessage.c "[[waitForQueuedMessage]]"), [startFrameRender](../progress/src/startFrameRender.c "[[startFrameRender]]"), [renderItemFrame](../progress/src/renderItemFrame.c "[[renderItemFrame]]"), [queueBlockRequest](../progress/src/queueBlockRequest.c "[[queueBlockRequest]]") |
 | `S_initSlotFromSource_arg0` | 22 | 840 bytes | 0 | 5: [initSlotFromSource](../progress/src/initSlotFromSource.c "[[initSlotFromSource]]"), [setObjectTarget](../progress/src/setObjectTarget.c "[[setObjectTarget]]"), [emitTireMarkSegment](../progress/src/emitTireMarkSegment.c "[[emitTireMarkSegment]]"), [copyFourBytesToField128](../progress/src/copyFourBytesToField128.c "[[copyFourBytesToField128]]"), [func\_8011475C](../progress/src/func_8011475C.c "[[func_8011475C]]") |
 | `S_clearVehicleFields_arg0` | 21 | 3,980 bytes | 0 | 5: [clearVehicleFields](../progress/src/clearVehicleFields.c "[[clearVehicleFields]]"), [initVehicleState](../progress/src/initVehicleState.c "[[initVehicleState]]"), [detachVehicleAndFreeBuffers](../progress/src/detachVehicleAndFreeBuffers.c "[[detachVehicleAndFreeBuffers]]"), [freeVehicleBuffers](../progress/src/freeVehicleBuffers.c "[[freeVehicleBuffers]]"), [shutdownVehicle](../progress/src/shutdownVehicle.c "[[shutdownVehicle]]") |
@@ -514,9 +514,11 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_submitEntryState_arg1` | 14 | 136 bytes | 0 | 5: [submitEntryState](../progress/src/submitEntryState.c "[[submitEntryState]]"), [setupLinkedObject](../progress/src/setupLinkedObject.c "[[setupLinkedObject]]"), [updateCameraView](../progress/src/updateCameraView.c "[[updateCameraView]]"), [bindPlacedEntry](../progress/src/bindPlacedEntry.c "[[bindPlacedEntry]]"), [placeEntry](../progress/src/placeEntry.c "[[placeEntry]]") |
 | `S_initOwnerObject_arg0` | 13 | 60 bytes | 0 | 5: [initOwnerObject](../progress/src/initOwnerObject.c "[[initOwnerObject]]"), [destroyOwnerEntry](../progress/src/destroyOwnerEntry.c "[[destroyOwnerEntry]]"), [zeroOwnerFields](../progress/src/zeroOwnerFields.c "[[zeroOwnerFields]]"), [freeOwnedArrays](../progress/src/freeOwnedArrays.c "[[freeOwnedArrays]]"), [releaseHeaderBuffer](../progress/src/releaseHeaderBuffer.c "[[releaseHeaderBuffer]]") |
 | `S_insertTopThreeEntry_arg0` | 13 | 172 bytes | 0 | 5: [insertTopThreeEntry](../progress/src/insertTopThreeEntry.c "[[insertTopThreeEntry]]"), [applyTargetBindings](../progress/src/applyTargetBindings.c "[[applyTargetBindings]]"), [linkTrackObjects](../progress/src/linkTrackObjects.c "[[linkTrackObjects]]"), [initObjectFromEntry](../progress/src/initObjectFromEntry.c "[[initObjectFromEntry]]"), [initPathEntry](../progress/src/initPathEntry.c "[[initPathEntry]]") |
+| `S_callObjectVectorHook_arg0` | 12 | 148 bytes | 0 | 5: [callObjectVectorHook](../progress/src/callObjectVectorHook.c "[[callObjectVectorHook]]"), [flipObjectMeshSigns](../progress/src/flipObjectMeshSigns.c "[[flipObjectMeshSigns]]"), [mirrorObjectY](../progress/src/mirrorObjectY.c "[[mirrorObjectY]]"), [setupNamedEntry](../progress/src/setupNamedEntry.c "[[setupNamedEntry]]"), [func\_801093FC](../progress/src/func_801093FC.c "[[func_801093FC]]") |
 | `S_initObjectPool_arg0` | 12 | 6,948 bytes | 0 | 5: [addObjectPoolToOwner](../progress/src/addObjectPoolToOwner.c "[[addObjectPoolToOwner]]"), [initObjectPool](../progress/src/initObjectPool.c "[[initObjectPool]]"), [destroyObjectPool](../progress/src/destroyObjectPool.c "[[destroyObjectPool]]"), [resetObjectPool](../progress/src/resetObjectPool.c "[[resetObjectPool]]"), [freeObjectPools](../progress/src/freeObjectPools.c "[[freeObjectPools]]") |
 | `S_compareSortKeys_arg0` | 12 | 32 bytes | 0 | 5: [compareSortKeys](../progress/src/compareSortKeys.c "[[compareSortKeys]]"), [rbRotateLeft](../progress/src/rbRotateLeft.c "[[rbRotateLeft]]"), [rbRotateRight](../progress/src/rbRotateRight.c "[[rbRotateRight]]"), [rbInsertFixup](../progress/src/rbInsertFixup.c "[[rbInsertFixup]]"), [rbTreeInsert](../progress/src/rbTreeInsert.c "[[rbTreeInsert]]") |
 | `S_initCountedBasicObject_arg0` | 11 | 52 bytes | 0 | 5: [initCountedBasicObject](../progress/src/initCountedBasicObject.c "[[initCountedBasicObject]]"), [destroyItemEntry](../progress/src/destroyItemEntry.c "[[destroyItemEntry]]"), [clearBasicObjectCounters](../progress/src/clearBasicObjectCounters.c "[[clearBasicObjectCounters]]"), [freeItemArrays](../progress/src/freeItemArrays.c "[[freeItemArrays]]"), [freeTableAndBuffer](../progress/src/freeTableAndBuffer.c "[[freeTableAndBuffer]]") |
+| `S_updateObjectByState_arg0` | 11 | 3,460 bytes | 0 | 5: [updateObjectByState](../progress/src/updateObjectByState.c "[[updateObjectByState]]"), [func\_8010DA80](../progress/src/func_8010DA80.c "[[func_8010DA80]]"), [func\_8010DAAC](../progress/src/func_8010DAAC.c "[[func_8010DAAC]]"), [func\_8010DB3C](../progress/src/func_8010DB3C.c "[[func_8010DB3C]]"), [func\_80111B80](../progress/src/func_80111B80.c "[[func_80111B80]]") |
 | `S_loadMaterialFile_arg0` | 10 | 72 bytes | 0 | 5: [loadMaterialFile](../progress/src/loadMaterialFile.c "[[loadMaterialFile]]"), [loadMaterialTable](../progress/src/loadMaterialTable.c "[[loadMaterialTable]]"), [loadModelFile](../progress/src/loadModelFile.c "[[loadModelFile]]"), [startTableEntry](../progress/src/startTableEntry.c "[[startTableEntry]]"), [loadModelObject](../progress/src/loadModelObject.c "[[loadModelObject]]") |
 | `S_initObjectArrayEntry_arg0` | 10 | 49 bytes | 0 | 5: [initObjectArrayEntry](../progress/src/initObjectArrayEntry.c "[[initObjectArrayEntry]]"), [destroyEmbeddedObjectDerived](../progress/src/destroyEmbeddedObjectDerived.c "[[destroyEmbeddedObjectDerived]]"), [clearRecordValues](../progress/src/clearRecordValues.c "[[clearRecordValues]]"), [loadLabelRecord](../progress/src/loadLabelRecord.c "[[loadLabelRecord]]"), [destroyRecordSubobjects](../progress/src/destroyRecordSubobjects.c "[[destroyRecordSubobjects]]") |
 | `S_initDerivedPlacedObject_arg0` | 10 | 45 bytes | 0 | 5: [initDerivedPlacedObject](../progress/src/initDerivedPlacedObject.c "[[initDerivedPlacedObject]]"), [destroyEmbeddedEntry](../progress/src/destroyEmbeddedEntry.c "[[destroyEmbeddedEntry]]"), [resetPlacedObjectSlots](../progress/src/resetPlacedObjectSlots.c "[[resetPlacedObjectSlots]]"), [loadEntrySlot](../progress/src/loadEntrySlot.c "[[loadEntrySlot]]"), [releaseEntrySlot](../progress/src/releaseEntrySlot.c "[[releaseEntrySlot]]") |
@@ -526,9 +528,9 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_initClearedLinkedObject_arg0` | 9 | 44 bytes | 0 | 5: [initClearedLinkedObject](../progress/src/initClearedLinkedObject.c "[[initClearedLinkedObject]]"), [destroyLinkedEmbeddedObject](../progress/src/destroyLinkedEmbeddedObject.c "[[destroyLinkedEmbeddedObject]]"), [clearObjectLinkSlots](../progress/src/clearObjectLinkSlots.c "[[clearObjectLinkSlots]]"), [initLinkedObject](../progress/src/initLinkedObject.c "[[initLinkedObject]]"), [resetLinkedObject](../progress/src/resetLinkedObject.c "[[resetLinkedObject]]") |
 | `S_initActorWithTable_arg0` | 9 | 192 bytes | 0 | 5: [initActorWithTable](../progress/src/initActorWithTable.c "[[initActorWithTable]]"), [resetActorStateFields](../progress/src/resetActorStateFields.c "[[resetActorStateFields]]"), [initActorMotionState](../progress/src/initActorMotionState.c "[[initActorMotionState]]"), [func\_80125764](../progress/src/func_80125764.c "[[func_80125764]]"), [func\_801257AC](../progress/src/func_801257AC.c "[[func_801257AC]]") |
 | `S_D_8003C558` | 8 | 64 bytes | 0 | 5: [vfunc1\_\_11GolFontBasePvT1](../progress/src/vfunc1__11GolFontBasePvT1.c "[[vfunc1__11GolFontBasePvT1]]"), [drawTileGrid](../progress/src/drawTileGrid.c "[[drawTileGrid]]"), [updateEntryList](../progress/src/updateEntryList.c "[[updateEntryList]]"), [createNamedEntry](../progress/src/createNamedEntry.c "[[createNamedEntry]]"), [createMissingSlotEntries](../progress/src/createMissingSlotEntries.c "[[createMissingSlotEntries]]") |
+| `S_func_8010134C_arg0` | 8 | 80 bytes | 0 | 5: [func\_8010134C](../progress/src/func_8010134C.c "[[func_8010134C]]"), [func\_801014B8](../progress/src/func_801014B8.c "[[func_801014B8]]"), [func\_801016E8](../progress/src/func_801016E8.c "[[func_801016E8]]"), [func\_8010EE98](../progress/src/func_8010EE98.c "[[func_8010EE98]]"), [func\_80111FAC](../progress/src/func_80111FAC.c "[[func_80111FAC]]") |
 | `S_D_800CD330` | 8 | 56 bytes | 0 | 5: [initEntryRecord](../progress/src/initEntryRecord.c "[[initEntryRecord]]"), [loadEntryRecord](../progress/src/loadEntryRecord.c "[[loadEntryRecord]]"), [releaseObjectBase](../progress/src/releaseObjectBase.c "[[releaseObjectBase]]"), [drainEventQueue](../progress/src/drainEventQueue.c "[[drainEventQueue]]"), [dispatchRequest](../progress/src/dispatchRequest.c "[[dispatchRequest]]") |
 | `S_initListHead_arg0` | 7 | 28 bytes | 0 | 5: [initListHead](../progress/src/initListHead.c "[[initListHead]]"), [destroyObjectAtRoot](../progress/src/destroyObjectAtRoot.c "[[destroyObjectAtRoot]]"), [initListBase](../progress/src/initListBase.c "[[initListBase]]"), [releaseAllocatedBuffer](../progress/src/releaseAllocatedBuffer.c "[[releaseAllocatedBuffer]]"), [clearObjectWords0C10](../progress/src/clearObjectWords0C10.c "[[clearObjectWords0C10]]") |
-| `S_setObjectWords24And28_arg0` | 7 | 48 bytes | 0 | 5: [setObjectWords24And28](../progress/src/setObjectWords24And28.c "[[setObjectWords24And28]]"), [clearObjectWords24And28](../progress/src/clearObjectWords24And28.c "[[clearObjectWords24And28]]"), [initObjectFromEntry](../progress/src/initObjectFromEntry.c "[[initObjectFromEntry]]"), [func\_80107568](../progress/src/func_80107568.c "[[func_80107568]]"), [func\_80109C20](../progress/src/func_80109C20.c "[[func_80109C20]]") |
 | `S_destroyHandleObject_arg0` | 7 | 676 bytes | 0 | 5: [destroyHandleObject](../progress/src/destroyHandleObject.c "[[destroyHandleObject]]"), [releaseEntryHandle](../progress/src/releaseEntryHandle.c "[[releaseEntryHandle]]"), [initEntryView](../progress/src/initEntryView.c "[[initEntryView]]"), [resetChildPartSlot](../progress/src/resetChildPartSlot.c "[[resetChildPartSlot]]"), [copyPhysicsParams](../progress/src/copyPhysicsParams.c "[[copyPhysicsParams]]") |
 | `S_copyVec3Alt_arg0` | 7 | 20 bytes | 0 | 5: [findSegmentTriangleHit](../progress/src/findSegmentTriangleHit.c "[[findSegmentTriangleHit]]"), [walkBspTree](../progress/src/walkBspTree.c "[[walkBspTree]]"), [copyVec3Alt](../progress/src/copyVec3Alt.c "[[copyVec3Alt]]"), [nodePlaneDistance](../progress/src/nodePlaneDistance.c "[[nodePlaneDistance]]"), [raycastMeshGroup](../progress/src/raycastMeshGroup.c "[[raycastMeshGroup]]") |
 | `S_buildSortedBatches_arg0` | 7 | 28 bytes | 0 | 5: [buildSortedBatches](../progress/src/buildSortedBatches.c "[[buildSortedBatches]]"), [allocBatchEntries](../progress/src/allocBatchEntries.c "[[allocBatchEntries]]"), [initRecordBatches](../progress/src/initRecordBatches.c "[[initRecordBatches]]"), [setBatchEntryItem](../progress/src/setBatchEntryItem.c "[[setBatchEntryItem]]"), [setupBatchFromRecord](../progress/src/setupBatchFromRecord.c "[[setupBatchFromRecord]]") |
@@ -583,7 +585,6 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_initObjectDefinition_arg0` | 12 | 53 bytes | 0 | 4: [initObjectDefinition](../progress/src/initObjectDefinition.c "[[initObjectDefinition]]"), [destroyUnlinkedEntry](../progress/src/destroyUnlinkedEntry.c "[[destroyUnlinkedEntry]]"), [clearObjectDefinitionValues](../progress/src/clearObjectDefinitionValues.c "[[clearObjectDefinitionValues]]"), [loadObjectEntry](../progress/src/loadObjectEntry.c "[[loadObjectEntry]]") |
 | `S_aimObjectPathStep_arg0` | 12 | 160 bytes | 0 | 4: [aimObjectPathStep](../progress/src/aimObjectPathStep.c "[[aimObjectPathStep]]"), [setMoverStepToTarget](../progress/src/setMoverStepToTarget.c "[[setMoverStepToTarget]]"), [retargetMover](../progress/src/retargetMover.c "[[retargetMover]]"), [setMoverTargetAndAim](../progress/src/setMoverTargetAndAim.c "[[setMoverTargetAndAim]]") |
 | `S_drawTileGrid_arg0` | 11 | 80 bytes | 0 | 4: [drawTileGrid](../progress/src/drawTileGrid.c "[[drawTileGrid]]"), [layoutTileGrid](../progress/src/layoutTileGrid.c "[[layoutTileGrid]]"), [layoutPackedGrid](../progress/src/layoutPackedGrid.c "[[layoutPackedGrid]]"), [layoutCellFlags](../progress/src/layoutCellFlags.c "[[layoutCellFlags]]") |
-| `S_callObjectVectorHook_arg0` | 11 | 148 bytes | 0 | 4: [callObjectVectorHook](../progress/src/callObjectVectorHook.c "[[callObjectVectorHook]]"), [flipObjectMeshSigns](../progress/src/flipObjectMeshSigns.c "[[flipObjectMeshSigns]]"), [mirrorObjectY](../progress/src/mirrorObjectY.c "[[mirrorObjectY]]"), [func\_801093FC](../progress/src/func_801093FC.c "[[func_801093FC]]") |
 | `S_spawnVoice_arg0` | 11 | 68 bytes | 0 | 4: [spawnVoice](../progress/src/spawnVoice.c "[[spawnVoice]]"), [addListItem](../progress/src/addListItem.c "[[addListItem]]"), [initDefaultSubobject](../progress/src/initDefaultSubobject.c "[[initDefaultSubobject]]"), [initVoice](../progress/src/initVoice.c "[[initVoice]]") |
 | `S_destroyGroupEntry_arg0` | 11 | 88 bytes | 0 | 4: [destroyGroupEntry](../progress/src/destroyGroupEntry.c "[[destroyGroupEntry]]"), [resetGroupEntryFields](../progress/src/resetGroupEntryFields.c "[[resetGroupEntryFields]]"), [destroyObjectWithBase](../progress/src/destroyObjectWithBase.c "[[destroyObjectWithBase]]"), [resetEntryLinkFields](../progress/src/resetEntryLinkFields.c "[[resetEntryLinkFields]]") |
 | `S_setupTrackCamera_arg1` | 11 | 48 bytes | 0 | 4: [setupTrackCamera](../progress/src/setupTrackCamera.c "[[setupTrackCamera]]"), [initPartFromRecord](../progress/src/initPartFromRecord.c "[[initPartFromRecord]]"), [setPartParams](../progress/src/setPartParams.c "[[setPartParams]]"), [storePartVector](../progress/src/storePartVector.c "[[storePartVector]]") |
@@ -610,13 +611,11 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_destroyResourceBase_arg0` | 8 | 60 bytes | 0 | 4: [destroyResourceBase](../progress/src/destroyResourceBase.c "[[destroyResourceBase]]"), [clearObjectHandles](../progress/src/clearObjectHandles.c "[[clearObjectHandles]]"), [destroyResourceObject](../progress/src/destroyResourceObject.c "[[destroyResourceObject]]"), [freeObjectResources](../progress/src/freeObjectResources.c "[[freeObjectResources]]") |
 | `S_setRectOrigin_arg0` | 8 | 48 bytes | 0 | 4: [setRectOrigin](../progress/src/setRectOrigin.c "[[setRectOrigin]]"), [clampPieceToBoard](../progress/src/clampPieceToBoard.c "[[clampPieceToBoard]]"), [rotatePieceOnBoard](../progress/src/rotatePieceOnBoard.c "[[rotatePieceOnBoard]]"), [rotatePieceCcw](../progress/src/rotatePieceCcw.c "[[rotatePieceCcw]]") |
 | `S_initEntry_arg0` | 8 | 36 bytes | 0 | 4: [initEntry](../progress/src/initEntry.c "[[initEntry]]"), [updateTimedEmitter](../progress/src/updateTimedEmitter.c "[[updateTimedEmitter]]"), [togglePulsePhase](../progress/src/togglePulsePhase.c "[[togglePulsePhase]]"), [fireTimedEmitter](../progress/src/fireTimedEmitter.c "[[fireTimedEmitter]]") |
-| `S_updateObjectByState_arg0` | 8 | 3,460 bytes | 0 | 4: [updateObjectByState](../progress/src/updateObjectByState.c "[[updateObjectByState]]"), [func\_8010DA80](../progress/src/func_8010DA80.c "[[func_8010DA80]]"), [func\_8010DAAC](../progress/src/func_8010DAAC.c "[[func_8010DAAC]]"), [func\_8010DB3C](../progress/src/func_8010DB3C.c "[[func_8010DB3C]]") |
 | `S_initBufferedObjectBase_arg0` | 7 | 32 bytes | 0 | 4: [initBufferedObjectBase](../progress/src/initBufferedObjectBase.c "[[initBufferedObjectBase]]"), [destroyBufferedObject](../progress/src/destroyBufferedObject.c "[[destroyBufferedObject]]"), [resetBufferObject](../progress/src/resetBufferObject.c "[[resetBufferObject]]"), [releaseBufferedObject](../progress/src/releaseBufferedObject.c "[[releaseBufferedObject]]") |
 | `S_reverbPool` | 7 | 40 bytes | 0 | 4: [initAudioSynthOnce](../progress/src/initAudioSynthOnce.c "[[initAudioSynthOnce]]"), [initReverbPool](../progress/src/initReverbPool.c "[[initReverbPool]]"), [setupReverbFx](../progress/src/setupReverbFx.c "[[setupReverbFx]]"), [applyReverbPreset](../progress/src/applyReverbPreset.c "[[applyReverbPreset]]") |
 | `S_parseParrotObject_arg0` | 7 | 100 bytes | 0 | 4: [parseParrotObject](../progress/src/parseParrotObject.c "[[parseParrotObject]]"), [loadSubObject](../progress/src/loadSubObject.c "[[loadSubObject]]"), [loadTreeNodes](../progress/src/loadTreeNodes.c "[[loadTreeNodes]]"), [getTreeDepth](../progress/src/getTreeDepth.c "[[getTreeDepth]]") |
 | `S_destroyActiveSceneObject_arg0` | 7 | 1,956 bytes | 0 | 4: [destroyActiveSceneObject](../progress/src/destroyActiveSceneObject.c "[[destroyActiveSceneObject]]"), [unloadActiveScene](../progress/src/unloadActiveScene.c "[[unloadActiveScene]]"), [releaseSceneSubsystems](../progress/src/releaseSceneSubsystems.c "[[releaseSceneSubsystems]]"), [freeSceneArrays](../progress/src/freeSceneArrays.c "[[freeSceneArrays]]") |
 | `S_func_80101330_arg0` | 7 | 80 bytes | 0 | 4: [func\_80101330](../progress/src/func_80101330.c "[[func_80101330]]"), [func\_801016B0](../progress/src/func_801016B0.c "[[func_801016B0]]"), [func\_8010EE60](../progress/src/func_8010EE60.c "[[func_8010EE60]]"), [func\_80111F70](../progress/src/func_80111F70.c "[[func_80111F70]]") |
-| `S_func_801014B8_arg0` | 7 | 80 bytes | 0 | 4: [func\_801014B8](../progress/src/func_801014B8.c "[[func_801014B8]]"), [func\_801016E8](../progress/src/func_801016E8.c "[[func_801016E8]]"), [func\_8010EE98](../progress/src/func_8010EE98.c "[[func_8010EE98]]"), [func\_80111FAC](../progress/src/func_80111FAC.c "[[func_80111FAC]]") |
 | `S_beginPanelTransition_arg1` | 7 | 17,964 bytes | 0 | 4: [beginPanelTransition](../progress/src/beginPanelTransition.c "[[beginPanelTransition]]"), [runSlotMode](../progress/src/runSlotMode.c "[[runSlotMode]]"), [updateModeTarget](../progress/src/updateModeTarget.c "[[updateModeTarget]]"), [menuWidgetEvent](../progress/src/menuWidgetEvent.c "[[menuWidgetEvent]]") |
 | `S_bindPanelLayoutItems_arg1_8C` | 7 | 60 bytes | 0 | 4: [setClonedLinkValue](../progress/src/setClonedLinkValue.c "[[setClonedLinkValue]]"), [initEntryFromTemplate](../progress/src/initEntryFromTemplate.c "[[initEntryFromTemplate]]"), [runClonedTemplate](../progress/src/runClonedTemplate.c "[[runClonedTemplate]]"), [bindEntryToObject](../progress/src/bindEntryToObject.c "[[bindEntryToObject]]") |
 | `S_func_8012044C_arg0` | 7 | 220 bytes | 0 | 4: [func\_8012044C](../progress/src/func_8012044C.c "[[func_8012044C]]"), [func\_801204A0](../progress/src/func_801204A0.c "[[func_801204A0]]"), [func\_80120518](../progress/src/func_80120518.c "[[func_80120518]]"), [func\_801299C0](../progress/src/func_801299C0.c "[[func_801299C0]]") |
@@ -672,14 +671,14 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_initMotionActor_arg0` | 21 | 220 bytes | 0 | 3: [initMotionActor](../progress/src/initMotionActor.c "[[initMotionActor]]"), [resetActorMotionState](../progress/src/resetActorMotionState.c "[[resetActorMotionState]]"), [initActorWithSubobject](../progress/src/initActorWithSubobject.c "[[initActorWithSubobject]]") |
 | `S_destroyPlacedObject_arg0` | 19 | 92 bytes | 0 | 3: [destroyPlacedObject](../progress/src/destroyPlacedObject.c "[[destroyPlacedObject]]"), [initPlacedObject](../progress/src/initPlacedObject.c "[[initPlacedObject]]"), [resetPlacedObject](../progress/src/resetPlacedObject.c "[[resetPlacedObject]]") |
 | `S_initObjectDef_arg0` | 18 | 68 bytes | 0 | 3: [freeEntryBlockAndReset](../progress/src/freeEntryBlockAndReset.c "[[freeEntryBlockAndReset]]"), [resetStateDefaults](../progress/src/resetStateDefaults.c "[[resetStateDefaults]]"), [parseObjectDef](../progress/src/parseObjectDef.c "[[parseObjectDef]]") |
-| `S_func_80105664_arg0` | 18 | 10,168 bytes | 0 | 3: [func\_80105664](../progress/src/func_80105664.c "[[func_80105664]]"), [func\_8010916C](../progress/src/func_8010916C.c "[[func_8010916C]]"), [func\_801093FC](../progress/src/func_801093FC.c "[[func_801093FC]]") |
 | `S_resetEffectPool_arg0` | 17 | 404 bytes | 0 | 3: [resetEffectPool](../progress/src/resetEffectPool.c "[[resetEffectPool]]"), [stepTrailEmitter](../progress/src/stepTrailEmitter.c "[[stepTrailEmitter]]"), [updateActiveTrails](../progress/src/updateActiveTrails.c "[[updateActiveTrails]]") |
 | `S_resetSourceHolderFields_arg0` | 17 | 160 bytes | 0 | 3: [resetSourceHolderFields](../progress/src/resetSourceHolderFields.c "[[resetSourceHolderFields]]"), [constructGolFileSources](../progress/src/constructGolFileSources.c "[[constructGolFileSources]]"), [destroyArrayObject](../progress/src/destroyArrayObject.c "[[destroyArrayObject]]") |
+| `S_startImpactEffect_arg1` | 17 | 72 bytes | 0 | 3: [func\_800FF910](../progress/src/func_800FF910.c "[[func_800FF910]]"), [func\_800FFA68](../progress/src/func_800FFA68.c "[[func_800FFA68]]"), [func\_80130F74](../progress/src/func_80130F74.c "[[func_80130F74]]") |
 | `S_initTaggedBodyShape_arg0` | 16 | 312 bytes | 0 | 3: [initTaggedBodyShape](../progress/src/initTaggedBodyShape.c "[[initTaggedBodyShape]]"), [initSimpleBodyShape](../progress/src/initSimpleBodyShape.c "[[initSimpleBodyShape]]"), [initBodyShape](../progress/src/initBodyShape.c "[[initBodyShape]]") |
 | `S_updateSoundEmitter_arg0` | 16 | 92 bytes | 0 | 3: [updateSoundEmitter](../progress/src/updateSoundEmitter.c "[[updateSoundEmitter]]"), [emitterUpdate](../progress/src/emitterUpdate.c "[[emitterUpdate]]"), [updateEmitterPosition](../progress/src/updateEmitterPosition.c "[[updateEmitterPosition]]") |
 | `S_initRangeSetObject_arg0` | 16 | 152 bytes | 0 | 3: [initRangeSetObject](../progress/src/initRangeSetObject.c "[[initRangeSetObject]]"), [clearEntryObjectFields](../progress/src/clearEntryObjectFields.c "[[clearEntryObjectFields]]"), [releaseObjectSlotsState](../progress/src/releaseObjectSlotsState.c "[[releaseObjectSlotsState]]") |
 | `S_buildRotationFromDirUp_arg0` | 16 | 96 bytes | 0 | 3: [buildRotationFromDirUp](../progress/src/buildRotationFromDirUp.c "[[buildRotationFromDirUp]]"), [func\_80125C7C](../progress/src/func_80125C7C.c "[[func_80125C7C]]"), [func\_801264D4](../progress/src/func_801264D4.c "[[func_801264D4]]") |
-| `S_initObjectLists_arg0` | 15 | 240 bytes | 0 | 3: [initObjectLists](../progress/src/initObjectLists.c "[[initObjectLists]]"), [func\_80105664](../progress/src/func_80105664.c "[[func_80105664]]"), [func\_801093FC](../progress/src/func_801093FC.c "[[func_801093FC]]") |
+| `S_func_80128F00_arg0` | 16 | 6,552 bytes | 0 | 3: [func\_801291FC](../progress/src/func_801291FC.c "[[func_801291FC]]"), [func\_8012D4A8](../progress/src/func_8012D4A8.c "[[func_8012D4A8]]"), [func\_8012D524](../progress/src/func_8012D524.c "[[func_8012D524]]") |
 | `S_stepSubObjectRecord_arg0` | 15 | 716 bytes | 0 | 3: [stepSubObjectRecord](../progress/src/stepSubObjectRecord.c "[[stepSubObjectRecord]]"), [updateChainBounds](../progress/src/updateChainBounds.c "[[updateChainBounds]]"), [initSubObjectFromRecord](../progress/src/initSubObjectFromRecord.c "[[initSubObjectFromRecord]]") |
 | `S_nnscPerfBuf` | 14 | 248 bytes | 0 | 3: [nnscSchedulerLoop](../progress/src/nnscSchedulerLoop.c "[[nnscSchedulerLoop]]"), [audioTaskLoop](../progress/src/audioTaskLoop.c "[[audioTaskLoop]]"), [graphicsTaskLoop](../progress/src/graphicsTaskLoop.c "[[graphicsTaskLoop]]") |
 | `S_initPanelLists_arg0` | 14 | 60 bytes | 0 | 3: [initPanelLists](../progress/src/initPanelLists.c "[[initPanelLists]]"), [initPanelEntry](../progress/src/initPanelEntry.c "[[initPanelEntry]]"), [initPanelEntryColors](../progress/src/initPanelEntryColors.c "[[initPanelEntryColors]]") |
@@ -706,6 +705,9 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_D_8003E650` | 10 | 168 bytes | 0 | 3: [loadKeyframeSet](../progress/src/loadKeyframeSet.c "[[loadKeyframeSet]]"), [readNameValueArray](../progress/src/readNameValueArray.c "[[readNameValueArray]]"), [loadKeyframeList](../progress/src/loadKeyframeList.c "[[loadKeyframeList]]") |
 | `S_initDerivedRecord_arg0` | 10 | 68 bytes | 0 | 3: [initDerivedRecord](../progress/src/initDerivedRecord.c "[[initDerivedRecord]]"), [destroyDerivedEmbeddedObject](../progress/src/destroyDerivedEmbeddedObject.c "[[destroyDerivedEmbeddedObject]]"), [resetRecordValues](../progress/src/resetRecordValues.c "[[resetRecordValues]]") |
 | `S_initStandingsHeader_arg0_72C` | 10 | 56 bytes | 0 | 3: [func\_800FDD2C](../progress/src/func_800FDD2C.c "[[func_800FDD2C]]"), [func\_801005C8](../progress/src/func_801005C8.c "[[func_801005C8]]"), [func\_801006B8](../progress/src/func_801006B8.c "[[func_801006B8]]") |
+| `S_dispatchEntryEvent_arg2_D98` | 10 | 56 bytes | 0 | 3: [func\_8010AB60](../progress/src/func_8010AB60.c "[[func_8010AB60]]"), [func\_8010B464](../progress/src/func_8010B464.c "[[func_8010B464]]"), [func\_8010BD78](../progress/src/func_8010BD78.c "[[func_8010BD78]]") |
+| `S_dispatchEntryEvent_arg2_D9C` | 10 | 56 bytes | 0 | 3: [func\_8010AB60](../progress/src/func_8010AB60.c "[[func_8010AB60]]"), [func\_8010B464](../progress/src/func_8010B464.c "[[func_8010B464]]"), [func\_8010BD78](../progress/src/func_8010BD78.c "[[func_8010BD78]]") |
+| `S_dispatchEntryEvent_arg2_D94` | 10 | 56 bytes | 0 | 3: [func\_8010AB60](../progress/src/func_8010AB60.c "[[func_8010AB60]]"), [func\_8010B464](../progress/src/func_8010B464.c "[[func_8010B464]]"), [func\_8010BD78](../progress/src/func_8010BD78.c "[[func_8010BD78]]") |
 | `S_bindItemState_arg0` | 10 | 548 bytes | 0 | 3: [bindItemState](../progress/src/bindItemState.c "[[bindItemState]]"), [bindLayoutItem](../progress/src/bindLayoutItem.c "[[bindLayoutItem]]"), [bindTemplateItem](../progress/src/bindTemplateItem.c "[[bindTemplateItem]]") |
 | `S_initTableVtblObject_arg0` | 10 | 720 bytes | 0 | 3: [initTableVtblObject](../progress/src/initTableVtblObject.c "[[initTableVtblObject]]"), [destroyEffectObject](../progress/src/destroyEffectObject.c "[[destroyEffectObject]]"), [resetActorSlots](../progress/src/resetActorSlots.c "[[resetActorSlots]]") |
 | `S_initResourceEntry_arg0` | 9 | 36 bytes | 0 | 3: [addResourceEntry](../progress/src/addResourceEntry.c "[[addResourceEntry]]"), [initResourceEntry](../progress/src/initResourceEntry.c "[[initResourceEntry]]"), [loadNamedResource](../progress/src/loadNamedResource.c "[[loadNamedResource]]") |
@@ -731,15 +733,425 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_initRecordBase_arg0` | 7 | 32 bytes | 0 | 3: [initRecordBase](../progress/src/initRecordBase.c "[[initRecordBase]]"), [destroyEmbeddedObjectB](../progress/src/destroyEmbeddedObjectB.c "[[destroyEmbeddedObjectB]]"), [clearRecordFields](../progress/src/clearRecordFields.c "[[clearRecordFields]]") |
 | `S_releaseDerivedEntry_arg0` | 7 | 40 bytes | 0 | 3: [releaseDerivedEntry](../progress/src/releaseDerivedEntry.c "[[releaseDerivedEntry]]"), [loadObjectRefs](../progress/src/loadObjectRefs.c "[[loadObjectRefs]]"), [releasePieceObject](../progress/src/releasePieceObject.c "[[releasePieceObject]]") |
 | `S_releaseBoundEntry_arg0` | 7 | 32 bytes | 0 | 3: [releaseBoundEntry](../progress/src/releaseBoundEntry.c "[[releaseBoundEntry]]"), [setupEntry](../progress/src/setupEntry.c "[[setupEntry]]"), [unbindEntry](../progress/src/unbindEntry.c "[[unbindEntry]]") |
-| `S_findDirFolder_arg0` | 6 | 36 bytes | 0 | 3: [findDirFolder](../progress/src/findDirFolder.c "[[findDirFolder]]"), [findDirFile](../progress/src/findDirFile.c "[[findDirFile]]"), [loadDirEntries](../progress/src/loadDirEntries.c "[[loadDirEntries]]") |
-| `S_audioVoiceSetup_arg2` | 6 | 140 bytes | 0 | 3: [audioFillBuffer](../progress/src/audioFillBuffer.c "[[audioFillBuffer]]"), [emitVoiceBlockCommands](../progress/src/emitVoiceBlockCommands.c "[[emitVoiceBlockCommands]]"), [audioVoiceSetup](../progress/src/audioVoiceSetup.c "[[audioVoiceSetup]]") |
-| `S_releaseMeshObject_arg0` | 6 | 24 bytes | 0 | 3: [loadMeshArrays](../progress/src/loadMeshArrays.c "[[loadMeshArrays]]"), [parseMeshArrays](../progress/src/parseMeshArrays.c "[[parseMeshArrays]]"), [freeMeshArrays](../progress/src/freeMeshArrays.c "[[freeMeshArrays]]") |
+| `S_dispatchEntryEvents_arg3` | 7 | 3,348 bytes | 0 | 3: [routeEventToChildren](../progress/src/routeEventToChildren.c "[[routeEventToChildren]]"), [func\_800FFBBC](../progress/src/func_800FFBBC.c "[[func_800FFBBC]]"), [func\_8010DFF8](../progress/src/func_8010DFF8.c "[[func_8010DFF8]]") |
 
-The 400 most used of 3,163 layouts.
+The 400 most used of 3,201 layouts.
+
+```c
+typedef struct S_initRecordEntryPool_arg1 {
+    /* 0x00 */ struct S_dispatchEntryEvent_arg2 *unk_00; /* 57 functions */
+    /* 0x04 */ struct S_func_80104E4C_arg1 *unk_04; /* 37 functions */
+    /* 0x08 */ struct S_initRecordEntryPool_arg1 *unk_08; /* 15 functions; 1 read it as f32 */
+    /* 0x0C */ struct S_initRecordEntryPool_arg1 *unk_0C; /* 14 functions; 3 read it as f32 */
+    /* 0x10 */ struct S_initRecordEntryPool_arg1 *unk_10; /* 21 functions; 1 read it as f32 */
+    /* 0x14 */ struct S_initLayoutElement_arg1 *unk_14; /* 18 functions; 5 read it as f32 */
+    /* 0x18 */ struct S_func_80115E78_arg0 *unk_18; /* 18 functions; 1 read it as f32 */
+    /* 0x1C */ struct S_initRecordEntryPool_arg1_1C *unk_1C; /* 8 functions; 1 read it as f32 */
+    /* 0x20 */ struct S_initRecordEntryPool_arg1_20 *unk_20; /* 8 functions; 2 read it as f32 */
+    /* 0x24 */ f32 unk_24; /* 2 functions */
+    /* 0x28 */ f32 unk_28; /* 2 functions */
+    /* 0x2C */ struct S_initRecordEntryPool_arg1_2C *unk_2C; /* 2 functions; 1 read it as f32 */
+    /* 0x30 */ f32 unk_30; /* 4 functions */
+    /* 0x34 */ f32 unk_34; /* 4 functions */
+    /* 0x38 */ f32 unk_38; /* 4 functions; also s8 at 0x3B */
+    /* 0x3C */ f32 unk_3C; /* 3 functions */
+    /* 0x40 */ f32 unk_40; /* 3 functions */
+    /* 0x44 */ f32 unk_44; /* 3 functions */
+    /* 0x48 */ u8 unk_48[0x8];
+    /* 0x50 */ struct S_func_8012DCA0_arg0 *unk_50; /* 1 function */
+    /* 0x54 */ struct S_initRecordEntryPool_arg1_54 *unk_54; /* 5 functions */
+    /* 0x58 */ struct S_setupMenuSlot_arg2 *unk_58; /* 2 functions */
+    /* 0x5C */ struct S_initRecordEntryPool_arg1_5C *unk_5C; /* 14 functions */
+    /* 0x60 */ s32 unk_60; /* 16 functions */
+    /* 0x64 */ s32 unk_64; /* 7 functions */
+    /* 0x68 */ s32 unk_68; /* 7 functions */
+    /* 0x6C */ struct S_initRecordEntryPool_arg1 *unk_6C; /* 6 functions; 1 read it as f32 */
+    /* 0x70 */ struct S_func_800FC960_arg1_4 *unk_70; /* 7 functions */
+    /* 0x74 */ f32 unk_74; /* 3 functions */
+    /* 0x78 */ struct S_initLayoutElement_arg1 *unk_78; /* 3 functions */
+    /* 0x7C */ struct S_doubleObjectBoundingRadius_arg1 *unk_7C; /* 10 functions */
+    /* 0x80 */ struct S_setCameraLookAt_arg0 *unk_80; /* 4 functions */
+    /* 0x84 */ s32 unk_84; /* 2 functions */
+    /* 0x88 */ struct S_doubleObjectBoundingRadius_arg1 *unk_88; /* 1 function */
+    /* 0x8C */ s32 unk_8C; /* 1 function */
+    /* 0x90 */ s32 unk_90; /* 5 functions */
+    /* 0x94 */ u8 unk_94[0x4];
+    /* 0x98 */ struct S_doubleObjectBoundingRadius_arg1 *unk_98; /* 2 functions */
+    /* 0x9C */ struct S_initRecordEntryPool_arg1_9C *unk_9C; /* 6 functions */
+    /* 0xA0 */ u8 unk_A0[0xC];
+    /* 0xAC */ struct S_initRecordEntryPool_arg1 *unk_AC; /* 1 function */
+    /* 0xB0 */ f32 unk_B0; /* 1 function; 1 read it as s32 */
+    /* 0xB4 */ f32 unk_B4; /* 3 functions */
+    /* 0xB8 */ s32 unk_B8; /* 3 functions */
+    /* 0xBC */ f32 unk_BC; /* 1 function */
+    /* 0xC0 */ struct S_splitAlignedQuads_arg0 *unk_C0; /* 3 functions */
+    /* 0xC4 */ struct S_getPartNameValue_arg0 *unk_C4; /* 5 functions */
+    /* 0xC8 */ struct S_splitAlignedQuads_arg0 *unk_C8; /* 3 functions */
+    /* 0xCC */ struct S_splitAlignedQuads_arg0 *unk_CC; /* 4 functions */
+    /* 0xD0 */ struct S_getTableEntryKeys_arg0 *unk_D0; /* 2 functions */
+    /* 0xD4 */ struct S_dispatchEntryEvent_arg2 *unk_D4; /* 2 functions */
+    /* 0xD8 */ f32 unk_D8; /* 1 function */
+    /* 0xDC */ f32 unk_DC; /* 1 function */
+    /* 0xE0 */ f32 unk_E0; /* 1 function */
+    /* 0xE4 */ u8 unk_E4[0x34];
+    /* 0x118 */ s32 unk_118; /* 1 function */
+    /* 0x11C */ s32 unk_11C; /* 2 functions */
+    /* 0x120 */ f32 unk_120; /* 2 functions */
+    /* 0x124 */ f32 unk_124; /* 1 function */
+    /* 0x128 */ f32 unk_128; /* 1 function */
+    /* 0x12C */ u8 unk_12C[0x8];
+    /* 0x134 */ f32 unk_134; /* 1 function */
+    /* 0x138 */ u8 unk_138[0xC];
+    /* 0x144 */ s32 unk_144; /* 1 function */
+    /* 0x148 */ struct S_setCameraLookAt_arg0 *unk_148; /* 1 function */
+    /* 0x14C */ u8 unk_14C[0x62];
+    /* 0x1AE */ u8 unk_1AE; /* 1 function */
+    /* 0x1AF */ u8 unk_1AF[0x19];
+    /* 0x1C8 */ u8 unk_1C8; /* 1 function */
+    /* 0x1C9 */ u8 unk_1C9[0xC];
+    /* 0x1D5 */ u8 unk_1D5; /* 1 function */
+    /* 0x1D6 */ u8 unk_1D6[0xC];
+    /* 0x1E2 */ u8 unk_1E2; /* 1 function */
+    /* 0x1E3 */ u8 unk_1E3[0xC];
+    /* 0x1EF */ u8 unk_1EF; /* 1 function */
+    /* 0x1F0 */ u8 unk_1F0[0x8];
+    /* 0x1F8 */ f32 unk_1F8; /* 1 function */
+    /* 0x1FC */ f32 unk_1FC; /* 1 function */
+    /* 0x200 */ f32 unk_200; /* 1 function */
+    /* 0x204 */ f32 unk_204; /* 1 function */
+    /* 0x208 */ f32 unk_208; /* 1 function */
+    /* 0x20C */ f32 unk_20C; /* 1 function */
+    /* 0x210 */ f32 unk_210; /* 1 function */
+    /* 0x214 */ f32 unk_214; /* 1 function */
+    /* 0x218 */ f32 unk_218; /* 1 function */
+    /* 0x21C */ struct S_isTableEntryValid_arg0 *unk_21C; /* 5 functions */
+    /* 0x220 */ u8 unk_220[0x18];
+    /* 0x238 */ s32 unk_238; /* 1 function */
+    /* 0x23C */ s32 unk_23C; /* 3 functions */
+    /* 0x240 */ u8 unk_240[0x3C];
+    /* 0x27C */ s32 unk_27C; /* 1 function */
+    /* 0x280 */ u8 unk_280[0x14];
+    /* 0x294 */ s32 unk_294; /* 2 functions */
+    /* 0x298 */ u8 unk_298[0xCC];
+    /* 0x364 */ struct S_initObjectLists_arg0 *unk_364; /* 4 functions */
+    /* 0x368 */ s32 unk_368; /* 2 functions */
+    /* 0x36C */ struct S_initObjectLists_arg0 *unk_36C; /* 4 functions */
+    /* 0x370 */ struct S_initObjectLists_arg0 *unk_370; /* 3 functions */
+    /* 0x374 */ struct S_initObjectLists_arg0 *unk_374; /* 4 functions */
+    /* 0x378 */ struct S_initObjectLists_arg0 *unk_378; /* 4 functions */
+    /* 0x37C */ s32 unk_37C; /* 2 functions */
+    /* 0x380 */ struct S_initRecordEntryPool_arg1_380 *unk_380; /* 4 functions */
+    /* 0x384 */ s32 unk_384; /* 3 functions */
+    /* 0x388 */ s32 unk_388; /* 3 functions */
+    /* 0x38C */ struct S_initRecordEntryPool_arg1_38C *unk_38C; /* 4 functions */
+    /* 0x390 */ u8 unk_390[0x140];
+    /* 0x4D0 */ struct S_dispatchEntryEvent_arg2 *unk_4D0; /* 3 functions */
+    /* 0x4D4 */ u8 unk_4D4[0x2C];
+    /* 0x500 */ struct S_dispatchEntryEvent_arg2 *unk_500; /* 1 function */
+    /* 0x504 */ u8 unk_504[0x11C];
+    /* 0x620 */ f32 unk_620; /* 1 function */
+    /* 0x624 */ u8 unk_624[0x84];
+    /* 0x6A8 */ struct S_dispatchEntryEvent_arg2 *unk_6A8; /* 10 functions */
+    /* 0x6AC */ struct S_dispatchEntryEvent_arg2 *unk_6AC; /* 3 functions */
+    /* 0x6B0 */ u8 unk_6B0[0x11CC];
+    /* 0x187C */ s32 unk_187C; /* 2 functions */
+    /* 0x1880 */ struct S_doubleObjectBoundingRadius_arg1 *unk_1880; /* 3 functions */
+    /* 0x1884 */ u8 unk_1884[0x114];
+    /* 0x1998 */ s32 unk_1998; /* 4 functions */
+    /* 0x199C */ u8 unk_199C[0xE18];
+    /* 0x27B4 */ s32 unk_27B4; /* 2 functions */
+    /* 0x27B8 */ u8 unk_27B8[0x194];
+    /* 0x294C */ s32 unk_294C; /* 2 functions */
+    /* 0x2950 */ u8 unk_2950[0x140];
+    /* 0x2A90 */ f32 unk_2A90; /* 2 functions */
+    /* 0x2A94 */ f32 unk_2A94; /* 2 functions */
+    /* 0x2A98 */ f32 unk_2A98; /* 2 functions */
+    /* 0x2A9C */ f32 unk_2A9C; /* 2 functions */
+    /* 0x2AA0 */ struct S_setCameraLookAt_arg0 *unk_2AA0; /* 5 functions */
+    /* 0x2AA4 */ u8 unk_2AA4[0x4];
+    /* 0x2AA8 */ s8 unk_2AA8; /* 2 functions */
+    /* 0x2AA9 */ u8 unk_2AA9[0xD3];
+    /* 0x2B7C */ s32 unk_2B7C; /* 1 function */
+    /* 0x2B80 */ u8 unk_2B80[0x5C];
+    /* 0x2BDC */ f32 unk_2BDC; /* 1 function */
+    /* 0x2BE0 */ u8 unk_2BE0[0x8];
+    /* 0x2BE8 */ s32 unk_2BE8; /* 1 function */
+    /* 0x2BEC */ u8 unk_2BEC[0x8];
+    /* 0x2BF4 */ s32 unk_2BF4; /* 1 function */
+    /* 0x2BF8 */ u8 unk_2BF8[0x150];
+    /* 0x2D48 */ struct S_initLayoutElement_arg2 *unk_2D48; /* 3 functions */
+    /* 0x2D4C */ s32 unk_2D4C; /* 1 function */
+    /* 0x2D50 */ s32 unk_2D50; /* 4 functions */
+    /* 0x2D54 */ s32 unk_2D54; /* 1 function */
+    /* 0x2D58 */ s16 unk_2D58; /* 1 function */
+    /* 0x2D5A */ s16 unk_2D5A; /* 1 function */
+    /* 0x2D5C */ s16 unk_2D5C; /* 1 function */
+    /* 0x2D5E */ u8 unk_2D5E[0x202];
+    /* 0x2F60 */ s32 unk_2F60; /* 3 functions */
+    /* 0x2F64 */ u8 unk_2F64[0x110];
+    /* 0x3074 */ s32 unk_3074; /* 1 function */
+    /* 0x3078 */ u8 unk_3078[0x4];
+    /* 0x307C */ s32 unk_307C; /* 1 function */
+    /* 0x3080 */ u8 unk_3080[0x14];
+    /* 0x3094 */ struct S_initRecordEntryPool_arg1_3094 *unk_3094; /* 2 functions */
+    /* 0x3098 */ s32 unk_3098; /* 6 functions */
+    /* 0x309C */ u8 unk_309C[0x44];
+    /* 0x30E0 */ s32 unk_30E0; /* 2 functions */
+    /* 0x30E4 */ u8 unk_30E4[0x208];
+    /* 0x32EC */ struct S_initRecordEntryPool_arg1_32EC *unk_32EC; /* 4 functions */
+    /* 0x32F0 */ s32 unk_32F0; /* 1 function */
+    /* 0x32F4 */ u8 unk_32F4[0x4];
+    /* 0x32F8 */ struct S_initRecordEntryPool_arg1_32F8 *unk_32F8; /* 5 functions */
+    /* 0x32FC */ s32 unk_32FC; /* 3 functions */
+    /* 0x3300 */ s32 unk_3300; /* 8 functions */
+    /* 0x3304 */ s32 unk_3304; /* 8 functions */
+    /* 0x3308 */ s32 unk_3308; /* 3 functions */
+    /* 0x330C */ s32 unk_330C; /* 4 functions */
+    /* 0x3310 */ u8 unk_3310; /* 1 function */
+    /* 0x3311 */ u8 unk_3311[0x3];
+    /* 0x3314 */ s32 unk_3314; /* 1 function */
+    /* 0x3318 */ s32 unk_3318; /* 1 function */
+    /* 0x331C */ f32 unk_331C; /* 1 function */
+    /* 0x3320 */ u8 unk_3320; /* 4 functions */
+    /* 0x3321 */ u8 unk_3321[0x3];
+    /* 0x3324 */ s32 unk_3324; /* 1 function */
+    /* 0x3328 */ s32 unk_3328; /* 8 functions */
+    /* 0x332C */ s32 unk_332C; /* 6 functions */
+    /* 0x3330 */ u8 unk_3330[0x4];
+    /* 0x3334 */ s32 unk_3334; /* 6 functions */
+    /* 0x3338 */ s32 unk_3338; /* 1 function */
+    /* 0x333C */ struct S_updateRacerFrame_arg0 *unk_333C; /* 10 functions */
+    /* 0x3340 */ u8 unk_3340[0x14];
+    /* 0x3354 */ s32 unk_3354; /* 1 function */
+} S_initRecordEntryPool_arg1; /* at least 0x3358 bytes */
+```
+
+```c
+typedef struct S_dispatchEntryEvent_arg2 {
+    /* 0x00 */ s32 unk_00; /* 1 function */
+    /* 0x04 */ struct S_initRecordEntryPool_arg1 *unk_04; /* 10 functions */
+    /* 0x08 */ struct S_initRecordEntryPool_arg1 *unk_08; /* 7 functions */
+    /* 0x0C */ struct S_func_80111DF8_arg0 *unk_0C; /* 4 functions */
+    /* 0x10 */ s32 unk_10; /* 3 functions; 3 read it as s16 */
+    /* 0x14 */ struct S_initRecordEntryPool_arg1 *unk_14; /* 9 functions */
+    /* 0x18 */ s32 unk_18; /* 4 functions; 4 read it as s16 */
+    /* 0x1C */ s32 unk_1C; /* 4 functions */
+    /* 0x20 */ s16 unk_20; /* 2 functions */
+    /* 0x22 */ u8 unk_22[0x2];
+    /* 0x24 */ s32 unk_24; /* 2 functions */
+    /* 0x28 */ s16 unk_28; /* 1 function */
+    /* 0x2A */ u8 unk_2A[0x2];
+    /* 0x2C */ s32 unk_2C; /* 1 function */
+    /* 0x30 */ s16 unk_30; /* 4 functions */
+    /* 0x32 */ u8 unk_32[0x2];
+    /* 0x34 */ s32 unk_34; /* 4 functions */
+    /* 0x38 */ u8 unk_38[0x10];
+    /* 0x48 */ s16 unk_48; /* 2 functions */
+    /* 0x4A */ u8 unk_4A[0x2];
+    /* 0x4C */ s32 unk_4C; /* 2 functions */
+    /* 0x50 */ s16 unk_50; /* 1 function */
+    /* 0x52 */ u8 unk_52[0x2];
+    /* 0x54 */ struct S_dispatchEntryEvent_arg2_54 *unk_54; /* 3 functions */
+    /* 0x58 */ struct S_dispatchEntryEvent_arg2_58 *unk_58; /* 3 functions */
+    /* 0x5C */ struct S_func_8013083C_arg1 *unk_5C; /* 25 functions */
+    /* 0x60 */ struct S_dispatchEntryEvent_arg2_60 *unk_60; /* 1 function */
+    /* 0x64 */ s32 unk_64; /* 1 function */
+    /* 0x68 */ s16 unk_68; /* 2 functions; 1 read it as s32 */
+    /* 0x6A */ u8 unk_6A[0x2];
+    /* 0x6C */ s32 unk_6C; /* 3 functions */
+    /* 0x70 */ s16 unk_70; /* 3 functions */
+    /* 0x72 */ u8 unk_72[0x2];
+    /* 0x74 */ s32 unk_74; /* 3 functions */
+    /* 0x78 */ s16 unk_78; /* 2 functions */
+    /* 0x7A */ u8 unk_7A[0x2];
+    /* 0x7C */ s32 unk_7C; /* 2 functions */
+    /* 0x80 */ s16 unk_80; /* 2 functions */
+    /* 0x82 */ u8 unk_82[0x2];
+    /* 0x84 */ s32 unk_84; /* 2 functions */
+    /* 0x88 */ s16 unk_88; /* 1 function */
+    /* 0x8A */ u8 unk_8A[0x2];
+    /* 0x8C */ s32 unk_8C; /* 1 function */
+    /* 0x90 */ s16 unk_90; /* 2 functions */
+    /* 0x92 */ u8 unk_92[0x2];
+    /* 0x94 */ s32 unk_94; /* 2 functions */
+    /* 0x98 */ struct S_dispatchEntryEvent_arg2_98 *unk_98; /* 5 functions; 3 read it as s16 */
+    /* 0x9C */ s32 unk_9C; /* 3 functions */
+    /* 0xA0 */ u8 unk_A0[0x10];
+    /* 0xB0 */ s16 unk_B0; /* 1 function */
+    /* 0xB2 */ u8 unk_B2[0x2];
+    /* 0xB4 */ s32 unk_B4; /* 1 function */
+    /* 0xB8 */ s16 unk_B8; /* 1 function */
+    /* 0xBA */ u8 unk_BA[0x2];
+    /* 0xBC */ s32 unk_BC; /* 1 function */
+    /* 0xC0 */ u8 unk_C0[0x18];
+    /* 0xD8 */ s16 unk_D8; /* 2 functions */
+    /* 0xDA */ u8 unk_DA[0x2];
+    /* 0xDC */ s32 unk_DC; /* 2 functions */
+    /* 0xE0 */ s16 unk_E0; /* 2 functions */
+    /* 0xE2 */ u8 unk_E2[0x2];
+    /* 0xE4 */ s32 unk_E4; /* 2 functions */
+    /* 0xE8 */ u8 unk_E8[0xE0];
+    /* 0x1C8 */ f32 unk_1C8; /* 1 function */
+    /* 0x1CC */ f32 unk_1CC; /* 1 function */
+    /* 0x1D0 */ u8 unk_1D0[0x108];
+    /* 0x2D8 */ struct S_dispatchEntryEvent_arg2_2D8 *unk_2D8; /* 1 function */
+    /* 0x2DC */ u8 unk_2DC[0x124];
+    /* 0x400 */ f32 unk_400; /* 5 functions */
+    /* 0x404 */ f32 unk_404; /* 5 functions */
+    /* 0x408 */ f32 unk_408; /* 5 functions */
+    /* 0x40C */ s32 unk_40C; /* 1 function */
+    /* 0x410 */ s32 unk_410; /* 1 function */
+    /* 0x414 */ s32 unk_414; /* 1 function */
+    /* 0x418 */ u8 unk_418[0xB0];
+    /* 0x4C8 */ struct S_dispatchEntryEvent_arg2_4C8 *unk_4C8; /* 4 functions */
+    /* 0x4CC */ u8 unk_4CC[0xC];
+    /* 0x4D8 */ f32 unk_4D8; /* 1 function */
+    /* 0x4DC */ struct S_dispatchEntryEvent_arg2 *unk_4DC; /* 1 function */
+    /* 0x4E0 */ u8 unk_4E0[0xC];
+    /* 0x4EC */ f32 unk_4EC; /* 1 function */
+    /* 0x4F0 */ u8 unk_4F0[0x18];
+    /* 0x508 */ f32 unk_508; /* 1 function */
+    /* 0x50C */ f32 unk_50C; /* 1 function */
+    /* 0x510 */ f32 unk_510; /* 1 function */
+    /* 0x514 */ f32 unk_514; /* 1 function */
+    /* 0x518 */ f32 unk_518; /* 1 function */
+    /* 0x51C */ f32 unk_51C; /* 1 function */
+    /* 0x520 */ f32 unk_520; /* 1 function */
+    /* 0x524 */ f32 unk_524; /* 1 function */
+    /* 0x528 */ f32 unk_528; /* 1 function */
+    /* 0x52C */ s32 unk_52C; /* 1 function */
+    /* 0x530 */ s32 unk_530; /* 1 function */
+    /* 0x534 */ s32 unk_534; /* 1 function */
+    /* 0x538 */ u8 unk_538[0x4];
+    /* 0x53C */ s32 unk_53C; /* 1 function */
+    /* 0x540 */ u8 unk_540[0x28];
+    /* 0x568 */ s32 unk_568; /* 2 functions */
+    /* 0x56C */ s32 unk_56C; /* 2 functions */
+    /* 0x570 */ s32 unk_570; /* 2 functions */
+    /* 0x574 */ u8 unk_574[0x1E4];
+    /* 0x758 */ s32 unk_758; /* 1 function */
+    /* 0x75C */ s32 unk_75C; /* 1 function */
+    /* 0x760 */ s32 unk_760; /* 1 function */
+    /* 0x764 */ u8 unk_764[0x8];
+    /* 0x76C */ s32 unk_76C; /* 1 function */
+    /* 0x770 */ u8 unk_770[0x7C];
+    /* 0x7EC */ s32 unk_7EC; /* 1 function */
+    /* 0x7F0 */ u8 unk_7F0[0x214];
+    /* 0xA04 */ f32 unk_A04; /* 3 functions */
+    /* 0xA08 */ u8 unk_A08[0x10];
+    /* 0xA18 */ f32 unk_A18; /* 3 functions */
+    /* 0xA1C */ u8 unk_A1C[0xC];
+    /* 0xA28 */ f32 unk_A28; /* 1 function */
+    /* 0xA2C */ u8 unk_A2C[0x7C];
+    /* 0xAA8 */ s32 unk_AA8; /* 7 functions */
+    /* 0xAAC */ u8 unk_AAC[0x28];
+    /* 0xAD4 */ s32 unk_AD4; /* 1 function */
+    /* 0xAD8 */ u8 unk_AD8[0x4];
+    /* 0xADC */ struct S_dispatchEntryEvent_arg0 *unk_ADC; /* 2 functions */
+    /* 0xAE0 */ s32 unk_AE0; /* 1 function */
+    /* 0xAE4 */ s32 unk_AE4; /* 1 function */
+    /* 0xAE8 */ u8 unk_AE8[0x44];
+    /* 0xB2C */ s32 unk_B2C; /* 5 functions */
+    /* 0xB30 */ s32 unk_B30; /* 1 function */
+    /* 0xB34 */ u8 unk_B34[0x9C];
+    /* 0xBD0 */ f32 unk_BD0; /* 2 functions */
+    /* 0xBD4 */ f32 unk_BD4; /* 2 functions */
+    /* 0xBD8 */ u8 unk_BD8[0xAC];
+    /* 0xC84 */ s32 unk_C84; /* 11 functions */
+    /* 0xC88 */ u8 unk_C88[0x18];
+    /* 0xCA0 */ s32 unk_CA0; /* 2 functions */
+    /* 0xCA4 */ u8 unk_CA4[0x1C];
+    /* 0xCC0 */ s32 unk_CC0; /* 2 functions */
+    /* 0xCC4 */ struct S_func_8010E0B8_ret *unk_CC4; /* 4 functions */
+    /* 0xCC8 */ s32 unk_CC8; /* 1 function */
+    /* 0xCCC */ s32 unk_CCC; /* 3 functions */
+    /* 0xCD0 */ s32 unk_CD0; /* 2 functions */
+    /* 0xCD4 */ s32 unk_CD4; /* 2 functions */
+    /* 0xCD8 */ s32 unk_CD8; /* 1 function */
+    /* 0xCDC */ s32 unk_CDC; /* 2 functions */
+    /* 0xCE0 */ u8 unk_CE0; /* 3 functions */
+    /* 0xCE1 */ u8 unk_CE1[0x3];
+    /* 0xCE4 */ s32 unk_CE4; /* 6 functions */
+    /* 0xCE8 */ s32 unk_CE8; /* 1 function */
+    /* 0xCEC */ s32 unk_CEC; /* 4 functions */
+    /* 0xCF0 */ u8 unk_CF0[0x10];
+    /* 0xD00 */ s32 unk_D00; /* 4 functions */
+    /* 0xD04 */ s32 unk_D04; /* 42 functions */
+    /* 0xD08 */ s32 unk_D08; /* 17 functions */
+    /* 0xD0C */ s32 unk_D0C; /* 1 function */
+    /* 0xD10 */ f32 unk_D10; /* 2 functions */
+    /* 0xD14 */ u8 unk_D14; /* 2 functions */
+    /* 0xD15 */ u8 unk_D15; /* 2 functions */
+    /* 0xD16 */ u8 unk_D16; /* 2 functions */
+    /* 0xD17 */ u8 unk_D17; /* 2 functions */
+    /* 0xD18 */ s8 unk_D18; /* 1 function */
+    /* 0xD19 */ s8 unk_D19; /* 1 function */
+    /* 0xD1A */ s8 unk_D1A; /* 1 function */
+    /* 0xD1B */ u8 unk_D1B; /* 2 functions */
+    /* 0xD1C */ s32 unk_D1C; /* 2 functions */
+    /* 0xD20 */ f32 unk_D20; /* 2 functions */
+    /* 0xD24 */ f32 unk_D24; /* 2 functions */
+    /* 0xD28 */ f32 unk_D28; /* 2 functions */
+    /* 0xD2C */ s32 unk_D2C; /* 2 functions */
+    /* 0xD30 */ u8 unk_D30[0x8];
+    /* 0xD38 */ s32 unk_D38; /* 1 function */
+    /* 0xD3C */ s32 unk_D3C; /* 2 functions */
+    /* 0xD40 */ s32 unk_D40; /* 1 function */
+    /* 0xD44 */ s32 unk_D44; /* 1 function */
+    /* 0xD48 */ s32 unk_D48; /* 3 functions */
+    /* 0xD4C */ f32 unk_D4C; /* 3 functions */
+    /* 0xD50 */ s32 unk_D50; /* 2 functions */
+    /* 0xD54 */ u8 unk_D54[0xC];
+    /* 0xD60 */ s32 unk_D60; /* 2 functions */
+    /* 0xD64 */ s32 unk_D64; /* 1 function */
+    /* 0xD68 */ u8 unk_D68[0x4];
+    /* 0xD6C */ s32 unk_D6C; /* 1 function */
+    /* 0xD70 */ s32 unk_D70; /* 3 functions */
+    /* 0xD74 */ s32 unk_D74; /* 1 function */
+    /* 0xD78 */ u8 unk_D78[0x4];
+    /* 0xD7C */ s32 unk_D7C; /* 1 function */
+    /* 0xD80 */ u8 unk_D80[0x4];
+    /* 0xD84 */ struct S_dispatchEntryEvent_arg2_D84 *unk_D84; /* 3 functions */
+    /* 0xD88 */ struct S_dispatchEntryEvent_arg2_D88 *unk_D88; /* 3 functions */
+    /* 0xD8C */ struct S_dispatchEntryEvent_arg2_D8C *unk_D8C; /* 3 functions */
+    /* 0xD90 */ struct S_dispatchEntryEvent_arg2_D90 *unk_D90; /* 3 functions */
+    /* 0xD94 */ struct S_dispatchEntryEvent_arg2_D94 *unk_D94; /* 4 functions */
+    /* 0xD98 */ struct S_dispatchEntryEvent_arg2_D98 *unk_D98; /* 4 functions */
+    /* 0xD9C */ struct S_dispatchEntryEvent_arg2_D9C *unk_D9C; /* 4 functions */
+    /* 0xDA0 */ struct S_dispatchEntryEvent_arg2_DA0 *unk_DA0; /* 2 functions */
+    /* 0xDA4 */ struct S_func_8010B25C_ret *unk_DA4; /* 2 functions */
+    /* 0xDA8 */ u8 unk_DA8[0x4];
+    /* 0xDAC */ struct S_func_8010AB60_arg1 *unk_DAC; /* 11 functions */
+    /* 0xDB0 */ s32 unk_DB0; /* 7 functions */
+    /* 0xDB4 */ u8 unk_DB4[0x30];
+    /* 0xDE4 */ s32 unk_DE4; /* 1 function */
+    /* 0xDE8 */ s16 unk_DE8; /* 1 function */
+    /* 0xDEA */ s16 unk_DEA; /* 1 function */
+    /* 0xDEC */ s16 unk_DEC; /* 1 function */
+    /* 0xDEE */ u8 unk_DEE[0x2];
+    /* 0xDF0 */ f32 unk_DF0; /* 1 function */
+    /* 0xDF4 */ f32 unk_DF4; /* 1 function */
+    /* 0xDF8 */ f32 unk_DF8; /* 1 function */
+    /* 0xDFC */ s32 unk_DFC; /* 4 functions */
+    /* 0xE00 */ u8 unk_E00[0xC];
+    /* 0xE0C */ s32 unk_E0C; /* 1 function */
+    /* 0xE10 */ s32 unk_E10; /* 1 function */
+    /* 0xE14 */ s32 unk_E14; /* 1 function */
+    /* 0xE18 */ f32 unk_E18; /* 1 function */
+    /* 0xE1C */ f32 unk_E1C; /* 1 function */
+    /* 0xE20 */ f32 unk_E20; /* 1 function */
+    /* 0xE24 */ struct S_startImpactEffect_arg1 *unk_E24; /* 4 functions */
+    /* 0xE28 */ struct S_linkOwnerAndChild_arg0 *unk_E28; /* 2 functions */
+    /* 0xE2C */ u8 unk_E2C[0xD08];
+    /* 0x1B34 */ s32 unk_1B34; /* 1 function */
+    /* 0x1B38 */ u8 unk_1B38[0x10D8];
+    /* 0x2C10 */ f32 unk_2C10; /* 1 function */
+} S_dispatchEntryEvent_arg2; /* at least 0x2C14 bytes */
+```
 
 ```c
 typedef struct S_destroyIndexedObject_arg0 {
-    /* 0x00 */ struct S_D_800CCA50 *unk_00; /* 16 functions */
+    /* 0x00 */ struct S_D_800CCA50 *unk_00; /* 14 functions */
     /* 0x04 */ struct S_buildListPage_ret *unk_04; /* 4 functions */
     /* 0x08 */ u8 unk_08[0x4];
     /* 0x0C */ f32 unk_0C; /* 3 functions */
@@ -767,7 +1179,7 @@ typedef struct S_destroyIndexedObject_arg0 {
     /* 0x88 */ u8 unk_88[0x20];
     /* 0xA8 */ struct S_destroyIndexedObject_arg0_A8 *unk_A8; /* 2 functions */
     /* 0xAC */ u8 unk_AC[0x8];
-    /* 0xB4 */ struct S_destroyIndexedObject_arg0_B4 *unk_B4; /* 4 functions; 2 read it as f32 */
+    /* 0xB4 */ f32 unk_B4; /* 3 functions; 2 read it as s32 */
     /* 0xB8 */ f32 unk_B8; /* 2 functions; 2 read it as s32 */
     /* 0xBC */ u16 unk_BC; /* 5 functions */
     /* 0xBE */ u8 unk_BE[0x2];
@@ -786,7 +1198,7 @@ typedef struct S_destroyIndexedObject_arg0 {
     /* 0xEC */ s32 unk_EC; /* 1 function */
     /* 0xF0 */ f32 unk_F0; /* 1 function */
     /* 0xF4 */ u8 unk_F4[0x190];
-    /* 0x284 */ struct S_destroyIndexedObject_arg0_284 *unk_284; /* 2 functions */
+    /* 0x284 */ s32 unk_284; /* 1 function */
     /* 0x288 */ u8 unk_288[0x4];
     /* 0x28C */ u16 unk_28C; /* 5 functions */
     /* 0x28E */ u8 unk_28E[0x6];
@@ -797,12 +1209,12 @@ typedef struct S_destroyIndexedObject_arg0 {
     /* 0x2A4 */ u8 unk_2A4[0x38];
     /* 0x2DC */ s32 unk_2DC; /* 1 function */
     /* 0x2E0 */ u8 unk_2E0[0x74];
-    /* 0x354 */ struct S_resetPairedChildren_arg0 *unk_354; /* 35 functions */
+    /* 0x354 */ struct S_resetPairedChildren_arg0 *unk_354; /* 25 functions */
     /* 0x358 */ u8 unk_358[0x4];
-    /* 0x35C */ struct S_enterState_arg1 *unk_35C; /* 4 functions */
-    /* 0x360 */ u16 unk_360; /* 7 functions */
+    /* 0x35C */ struct S_handleMenuSelection_arg1 *unk_35C; /* 3 functions */
+    /* 0x360 */ u16 unk_360; /* 6 functions */
     /* 0x362 */ s16 unk_362; /* 1 function */
-    /* 0x364 */ s32 unk_364; /* 8 functions */
+    /* 0x364 */ s32 unk_364; /* 7 functions */
     /* 0x368 */ struct S_activateNodeAt_arg0 *unk_368; /* 3 functions */
     /* 0x36C */ u8 unk_36C[0x10];
     /* 0x37C */ s32 unk_37C; /* 3 functions */
@@ -899,9 +1311,7 @@ typedef struct S_destroyIndexedObject_arg0 {
     /* 0x1FBC */ s32 unk_1FBC; /* 1 function */
     /* 0x1FC0 */ u8 unk_1FC0[0x250];
     /* 0x2210 */ s32 unk_2210; /* 1 function */
-    /* 0x2214 */ u8 unk_2214[0x1E8];
-    /* 0x23FC */ s32 unk_23FC; /* 1 function */
-    /* 0x2400 */ u8 unk_2400[0x58];
+    /* 0x2214 */ u8 unk_2214[0x244];
     /* 0x2458 */ struct S_destroyIndexedObject_arg0_2458 *unk_2458; /* 1 function */
     /* 0x245C */ u8 unk_245C[0x38];
     /* 0x2494 */ struct S_destroyIndexedObject_arg0_2494 *unk_2494; /* 1 function */
@@ -913,19 +1323,9 @@ typedef struct S_destroyIndexedObject_arg0 {
     /* 0x3100 */ s32 unk_3100; /* 2 functions */
     /* 0x3104 */ u8 unk_3104[0x2EC];
     /* 0x33F0 */ s32 unk_33F0; /* 2 functions */
-    /* 0x33F4 */ u8 unk_33F4[0x228];
-    /* 0x361C */ struct S_findRecordIndexByName_arg0 *unk_361C; /* 1 function */
-    /* 0x3620 */ struct S_destroyIndexedObject_arg0_3620 *unk_3620; /* 1 function */
-    /* 0x3624 */ s32 unk_3624; /* 1 function */
-    /* 0x3628 */ u8 unk_3628[0xB8];
+    /* 0x33F4 */ u8 unk_33F4[0x2EC];
     /* 0x36E0 */ s32 unk_36E0; /* 2 functions */
-    /* 0x36E4 */ u8 unk_36E4[0x14];
-    /* 0x36F8 */ struct S_isEntryUnlocked_arg0 *unk_36F8; /* 6 functions */
-    /* 0x36FC */ u8 unk_36FC[0xC];
-    /* 0x3708 */ s32 unk_3708; /* 1 function */
-    /* 0x370C */ u8 unk_370C[0x34];
-    /* 0x3740 */ s32 unk_3740; /* 1 function */
-    /* 0x3744 */ u8 unk_3744[0x28C];
+    /* 0x36E4 */ u8 unk_36E4[0x2EC];
     /* 0x39D0 */ s32 unk_39D0; /* 2 functions */
     /* 0x39D4 */ u8 unk_39D4[0x2EC];
     /* 0x3CC0 */ s32 unk_3CC0; /* 2 functions */
@@ -965,21 +1365,21 @@ typedef struct S_initStandingsHeader_arg0 {
     /* 0x4C */ u8 unk_4C[0x8];
     /* 0x54 */ struct S_initStandingsHeader_arg0_54 *unk_54; /* 1 function */
     /* 0x58 */ u8 unk_58[0x18];
-    /* 0x70 */ f32 unk_70; /* 2 functions */
-    /* 0x74 */ f32 unk_74; /* 1 function */
-    /* 0x78 */ f32 unk_78; /* 1 function */
-    /* 0x7C */ f32 unk_7C; /* 1 function */
-    /* 0x80 */ f32 unk_80; /* 1 function */
-    /* 0x84 */ f32 unk_84; /* 1 function */
-    /* 0x88 */ f32 unk_88; /* 1 function */
-    /* 0x8C */ f32 unk_8C; /* 1 function */
-    /* 0x90 */ f32 unk_90; /* 1 function */
-    /* 0x94 */ f32 unk_94; /* 5 functions */
-    /* 0x98 */ f32 unk_98; /* 5 functions */
-    /* 0x9C */ f32 unk_9C; /* 5 functions */
-    /* 0xA0 */ f32 unk_A0; /* 6 functions */
-    /* 0xA4 */ f32 unk_A4; /* 6 functions */
-    /* 0xA8 */ f32 unk_A8; /* 6 functions */
+    /* 0x70 */ f32 unk_70; /* 3 functions */
+    /* 0x74 */ f32 unk_74; /* 2 functions */
+    /* 0x78 */ f32 unk_78; /* 2 functions */
+    /* 0x7C */ f32 unk_7C; /* 2 functions */
+    /* 0x80 */ f32 unk_80; /* 2 functions */
+    /* 0x84 */ f32 unk_84; /* 2 functions */
+    /* 0x88 */ f32 unk_88; /* 2 functions */
+    /* 0x8C */ f32 unk_8C; /* 2 functions */
+    /* 0x90 */ f32 unk_90; /* 2 functions */
+    /* 0x94 */ f32 unk_94; /* 6 functions */
+    /* 0x98 */ f32 unk_98; /* 6 functions */
+    /* 0x9C */ f32 unk_9C; /* 6 functions */
+    /* 0xA0 */ f32 unk_A0; /* 7 functions */
+    /* 0xA4 */ f32 unk_A4; /* 7 functions */
+    /* 0xA8 */ f32 unk_A8; /* 7 functions */
     /* 0xAC */ f32 unk_AC; /* 3 functions */
     /* 0xB0 */ f32 unk_B0; /* 3 functions */
     /* 0xB4 */ f32 unk_B4; /* 4 functions */
@@ -1146,11 +1546,11 @@ typedef struct S_initStandingsHeader_arg0 {
     /* 0x650 */ f32 unk_650; /* 5 functions */
     /* 0x654 */ f32 unk_654; /* 2 functions */
     /* 0x658 */ u8 unk_658[0x4];
-    /* 0x65C */ f32 unk_65C; /* 7 functions */
-    /* 0x660 */ f32 unk_660; /* 1 function */
-    /* 0x664 */ f32 unk_664; /* 1 function */
-    /* 0x668 */ f32 unk_668; /* 4 functions */
-    /* 0x66C */ f32 unk_66C; /* 6 functions */
+    /* 0x65C */ f32 unk_65C; /* 8 functions */
+    /* 0x660 */ f32 unk_660; /* 2 functions */
+    /* 0x664 */ f32 unk_664; /* 2 functions */
+    /* 0x668 */ f32 unk_668; /* 5 functions */
+    /* 0x66C */ f32 unk_66C; /* 7 functions */
     /* 0x670 */ s32 unk_670; /* 1 function */
     /* 0x674 */ s32 unk_674; /* 1 function */
     /* 0x678 */ s32 unk_678; /* 1 function */
@@ -1226,102 +1626,9 @@ typedef struct S_initStandingsHeader_arg0 {
 ```
 
 ```c
-typedef struct S_updateTimedPulse_arg0 {
-    /* 0x00 */ struct S_func_80101D04_arg1 *unk_00; /* 19 functions; also u8 at 0x2 */
-    /* 0x04 */ struct S_updateTimedPulse_arg0_4 *unk_04; /* 17 functions */
-    /* 0x08 */ struct S_updateTimedPulse_arg0_8 *unk_08; /* 7 functions */
-    /* 0x0C */ struct S_updateTimedPulse_arg0_C *unk_0C; /* 9 functions; 2 read it as f32 */
-    /* 0x10 */ struct S_updateTimedPulse_arg0_8 *unk_10; /* 7 functions */
-    /* 0x14 */ f32 unk_14; /* 4 functions */
-    /* 0x18 */ struct S_func_80115E78_arg0 *unk_18; /* 13 functions */
-    /* 0x1C */ s32 unk_1C; /* 4 functions */
-    /* 0x20 */ s32 unk_20; /* 2 functions */
-    /* 0x24 */ u8 unk_24[0x8];
-    /* 0x2C */ struct S_updateTimedPulse_arg0_2C *unk_2C; /* 1 function */
-    /* 0x30 */ u8 unk_30[0x4];
-    /* 0x34 */ s32 unk_34; /* 1 function */
-    /* 0x38 */ u8 unk_38[0x24];
-    /* 0x5C */ s32 unk_5C; /* 11 functions */
-    /* 0x60 */ s32 unk_60; /* 7 functions */
-    /* 0x64 */ s32 unk_64; /* 4 functions */
-    /* 0x68 */ s32 unk_68; /* 4 functions */
-    /* 0x6C */ f32 unk_6C; /* 3 functions */
-    /* 0x70 */ s32 unk_70; /* 3 functions */
-    /* 0x74 */ s32 unk_74; /* 1 function */
-    /* 0x78 */ u8 unk_78[0x14];
-    /* 0x8C */ s32 unk_8C; /* 1 function */
-    /* 0x90 */ u8 unk_90[0x1C];
-    /* 0xAC */ s32 unk_AC; /* 1 function */
-    /* 0xB0 */ s32 unk_B0; /* 1 function */
-    /* 0xB4 */ s32 unk_B4; /* 1 function */
-    /* 0xB8 */ u8 unk_B8[0x10];
-    /* 0xC8 */ s32 unk_C8; /* 1 function */
-    /* 0xCC */ u8 unk_CC[0x150];
-    /* 0x21C */ struct S_isTableEntryValid_arg0 *unk_21C; /* 1 function */
-    /* 0x220 */ u8 unk_220[0x1C];
-    /* 0x23C */ s32 unk_23C; /* 3 functions */
-    /* 0x240 */ u8 unk_240[0x54];
-    /* 0x294 */ s32 unk_294; /* 2 functions */
-    /* 0x298 */ u8 unk_298[0xCC];
-    /* 0x364 */ s32 unk_364; /* 1 function */
-    /* 0x368 */ u8 unk_368[0x4];
-    /* 0x36C */ s32 unk_36C; /* 1 function */
-    /* 0x370 */ u8 unk_370[0x8];
-    /* 0x378 */ s32 unk_378; /* 1 function */
-    /* 0x37C */ u8 unk_37C[0x4];
-    /* 0x380 */ struct S_updateTimedPulse_arg0_380 *unk_380; /* 2 functions */
-    /* 0x384 */ u8 unk_384[0x14C];
-    /* 0x4D0 */ struct S_dispatchEntryEvent_arg2 *unk_4D0; /* 2 functions */
-    /* 0x4D4 */ u8 unk_4D4[0x1D4];
-    /* 0x6A8 */ struct S_setupViewSlots_arg1 *unk_6A8; /* 6 functions */
-    /* 0x6AC */ u8 unk_6AC[0x22A0];
-    /* 0x294C */ s32 unk_294C; /* 2 functions */
-    /* 0x2950 */ u8 unk_2950[0x150];
-    /* 0x2AA0 */ struct S_setObjectWords24And28_arg0 *unk_2AA0; /* 4 functions */
-    /* 0x2AA4 */ u8 unk_2AA4[0x4];
-    /* 0x2AA8 */ s8 unk_2AA8; /* 1 function */
-    /* 0x2AA9 */ u8 unk_2AA9[0xD3];
-    /* 0x2B7C */ s32 unk_2B7C; /* 1 function */
-    /* 0x2B80 */ u8 unk_2B80[0x5C];
-    /* 0x2BDC */ f32 unk_2BDC; /* 1 function */
-    /* 0x2BE0 */ u8 unk_2BE0[0x8];
-    /* 0x2BE8 */ s32 unk_2BE8; /* 1 function */
-    /* 0x2BEC */ u8 unk_2BEC[0x164];
-    /* 0x2D50 */ s32 unk_2D50; /* 1 function */
-    /* 0x2D54 */ u8 unk_2D54[0x320];
-    /* 0x3074 */ s32 unk_3074; /* 1 function */
-    /* 0x3078 */ u8 unk_3078[0x4];
-    /* 0x307C */ s32 unk_307C; /* 1 function */
-    /* 0x3080 */ u8 unk_3080[0x14];
-    /* 0x3094 */ struct S_updateTimedPulse_arg0_3094 *unk_3094; /* 2 functions */
-    /* 0x3098 */ s32 unk_3098; /* 5 functions */
-    /* 0x309C */ u8 unk_309C[0x250];
-    /* 0x32EC */ struct S_updateTimedPulse_arg0_32EC *unk_32EC; /* 3 functions */
-    /* 0x32F0 */ u8 unk_32F0[0x8];
-    /* 0x32F8 */ struct S_updateTimedPulse_arg0_32F8 *unk_32F8; /* 5 functions */
-    /* 0x32FC */ s32 unk_32FC; /* 3 functions */
-    /* 0x3300 */ s32 unk_3300; /* 6 functions */
-    /* 0x3304 */ s32 unk_3304; /* 6 functions */
-    /* 0x3308 */ s32 unk_3308; /* 3 functions */
-    /* 0x330C */ s32 unk_330C; /* 3 functions */
-    /* 0x3310 */ u8 unk_3310; /* 1 function */
-    /* 0x3311 */ u8 unk_3311[0xF];
-    /* 0x3320 */ u8 unk_3320; /* 2 functions */
-    /* 0x3321 */ u8 unk_3321[0x3];
-    /* 0x3324 */ s32 unk_3324; /* 1 function */
-    /* 0x3328 */ s32 unk_3328; /* 3 functions */
-    /* 0x332C */ s32 unk_332C; /* 3 functions */
-    /* 0x3330 */ u8 unk_3330[0x4];
-    /* 0x3334 */ s32 unk_3334; /* 4 functions */
-    /* 0x3338 */ s32 unk_3338; /* 1 function */
-    /* 0x333C */ struct S_updateRacerFrame_arg0 *unk_333C; /* 6 functions */
-} S_updateTimedPulse_arg0; /* at least 0x3340 bytes */
-```
-
-```c
 typedef struct S_resetEntryTableHeaderAndReturn_arg0 {
     /* 0x00 */ struct S_gAttachedObjectVtable *unk_00; /* 8 functions */
-    /* 0x04 */ struct S_allocEntryTable_arg3 *unk_04; /* 9 functions */
+    /* 0x04 */ struct S_allocEntryTable_arg3 *unk_04; /* 8 functions */
     /* 0x08 */ s32 unk_08; /* 10 functions */
     /* 0x0C */ struct S_allocEntryTable_arg3 *unk_0C; /* 8 functions */
     /* 0x10 */ struct S_rebindEntry_arg3 *unk_10; /* 5 functions */
@@ -1341,21 +1648,14 @@ typedef struct S_resetEntryTableHeaderAndReturn_arg0 {
     /* 0x50 */ s32 unk_50; /* 1 function */
     /* 0x54 */ s32 unk_54; /* 1 function */
     /* 0x58 */ s32 unk_58; /* 2 functions */
-    /* 0x5C */ u8 unk_5C[0x1C0];
-    /* 0x21C */ struct S_isTableEntryValid_arg0 *unk_21C; /* 1 function */
-    /* 0x220 */ u8 unk_220[0x5C];
-    /* 0x27C */ s32 unk_27C; /* 1 function */
-    /* 0x280 */ u8 unk_280[0x224];
+    /* 0x5C */ u8 unk_5C[0x448];
     /* 0x4A4 */ s32 unk_4A4; /* 3 functions */
     /* 0x4A8 */ s32 unk_4A8; /* 4 functions */
     /* 0x4AC */ u8 unk_4AC[0x4];
     /* 0x4B0 */ s32 unk_4B0; /* 3 functions */
     /* 0x4B4 */ u8 unk_4B4[0x20];
     /* 0x4D4 */ s32 unk_4D4; /* 1 function */
-    /* 0x4D8 */ u8 unk_4D8[0x1D0];
-    /* 0x6A8 */ struct S_func_80101D04_arg1 *unk_6A8; /* 1 function */
-    /* 0x6AC */ struct S_resetEntryTableHeaderAndReturn_arg0_6AC *unk_6AC; /* 1 function */
-    /* 0x6B0 */ u8 unk_6B0[0x2A0];
+    /* 0x4D8 */ u8 unk_4D8[0x478];
     /* 0x950 */ s32 unk_950; /* 1 function */
     /* 0x954 */ u8 unk_954[0x1F0];
     /* 0xB44 */ s32 unk_B44; /* 1 function */
@@ -1370,271 +1670,7 @@ typedef struct S_resetEntryTableHeaderAndReturn_arg0 {
     /* 0x2380 */ s32 unk_2380; /* 1 function */
     /* 0x2384 */ s32 unk_2384; /* 4 functions */
     /* 0x2388 */ struct S_resetEntryTableHeaderAndReturn_arg0_2388 *unk_2388; /* 1 function */
-    /* 0x238C */ u8 unk_238C[0xF9C];
-    /* 0x3328 */ s32 unk_3328; /* 1 function */
-} S_resetEntryTableHeaderAndReturn_arg0; /* at least 0x332C bytes */
-```
-
-```c
-typedef struct S_dispatchEntryEvent_arg2 {
-    /* 0x00 */ s32 unk_00; /* 1 function */
-    /* 0x04 */ s32 unk_04; /* 3 functions */
-    /* 0x08 */ s32 unk_08; /* 1 function */
-    /* 0x0C */ s32 unk_0C; /* 1 function */
-    /* 0x10 */ s32 unk_10; /* 2 functions */
-    /* 0x14 */ struct S_updateTimedPulse_arg0 *unk_14; /* 4 functions */
-    /* 0x18 */ s32 unk_18; /* 3 functions */
-    /* 0x1C */ u8 unk_1C[0x38];
-    /* 0x54 */ struct S_dispatchEntryEvent_arg2_54 *unk_54; /* 1 function */
-    /* 0x58 */ struct S_dispatchEntryEvent_arg2_58 *unk_58; /* 1 function */
-    /* 0x5C */ struct S_func_8013083C_arg1 *unk_5C; /* 9 functions */
-    /* 0x60 */ u8 unk_60[0x168];
-    /* 0x1C8 */ f32 unk_1C8; /* 1 function */
-    /* 0x1CC */ f32 unk_1CC; /* 1 function */
-    /* 0x1D0 */ u8 unk_1D0[0x230];
-    /* 0x400 */ f32 unk_400; /* 1 function */
-    /* 0x404 */ f32 unk_404; /* 1 function */
-    /* 0x408 */ f32 unk_408; /* 1 function */
-    /* 0x40C */ s32 unk_40C; /* 1 function */
-    /* 0x410 */ s32 unk_410; /* 1 function */
-    /* 0x414 */ s32 unk_414; /* 1 function */
-    /* 0x418 */ u8 unk_418[0xB0];
-    /* 0x4C8 */ struct S_dispatchEntryEvent_arg2_4C8 *unk_4C8; /* 2 functions */
-    /* 0x4CC */ u8 unk_4CC[0x10];
-    /* 0x4DC */ struct S_dispatchEntryEvent_arg2 *unk_4DC; /* 1 function */
-    /* 0x4E0 */ u8 unk_4E0[0xC];
-    /* 0x4EC */ f32 unk_4EC; /* 1 function */
-    /* 0x4F0 */ u8 unk_4F0[0x18];
-    /* 0x508 */ f32 unk_508; /* 1 function */
-    /* 0x50C */ f32 unk_50C; /* 1 function */
-    /* 0x510 */ f32 unk_510; /* 1 function */
-    /* 0x514 */ f32 unk_514; /* 1 function */
-    /* 0x518 */ f32 unk_518; /* 1 function */
-    /* 0x51C */ f32 unk_51C; /* 1 function */
-    /* 0x520 */ f32 unk_520; /* 1 function */
-    /* 0x524 */ f32 unk_524; /* 1 function */
-    /* 0x528 */ f32 unk_528; /* 1 function */
-    /* 0x52C */ s32 unk_52C; /* 1 function */
-    /* 0x530 */ s32 unk_530; /* 1 function */
-    /* 0x534 */ s32 unk_534; /* 1 function */
-    /* 0x538 */ u8 unk_538[0x4];
-    /* 0x53C */ s32 unk_53C; /* 1 function */
-    /* 0x540 */ u8 unk_540[0x218];
-    /* 0x758 */ s32 unk_758; /* 1 function */
-    /* 0x75C */ s32 unk_75C; /* 1 function */
-    /* 0x760 */ s32 unk_760; /* 1 function */
-    /* 0x764 */ u8 unk_764[0x2A0];
-    /* 0xA04 */ f32 unk_A04; /* 1 function */
-    /* 0xA08 */ u8 unk_A08[0xA0];
-    /* 0xAA8 */ s32 unk_AA8; /* 2 functions */
-    /* 0xAAC */ u8 unk_AAC[0x28];
-    /* 0xAD4 */ s32 unk_AD4; /* 1 function */
-    /* 0xAD8 */ u8 unk_AD8[0x4];
-    /* 0xADC */ struct S_dispatchEntryEvent_arg0 *unk_ADC; /* 1 function */
-    /* 0xAE0 */ s32 unk_AE0; /* 1 function */
-    /* 0xAE4 */ s32 unk_AE4; /* 1 function */
-    /* 0xAE8 */ u8 unk_AE8[0x44];
-    /* 0xB2C */ s32 unk_B2C; /* 4 functions */
-    /* 0xB30 */ s32 unk_B30; /* 1 function */
-    /* 0xB34 */ u8 unk_B34[0x9C];
-    /* 0xBD0 */ f32 unk_BD0; /* 1 function */
-    /* 0xBD4 */ f32 unk_BD4; /* 1 function */
-    /* 0xBD8 */ u8 unk_BD8[0xAC];
-    /* 0xC84 */ s32 unk_C84; /* 5 functions */
-    /* 0xC88 */ u8 unk_C88[0x38];
-    /* 0xCC0 */ s32 unk_CC0; /* 2 functions */
-    /* 0xCC4 */ struct S_dispatchEntryEvent_arg2_CC4 *unk_CC4; /* 2 functions */
-    /* 0xCC8 */ s32 unk_CC8; /* 1 function */
-    /* 0xCCC */ u8 unk_CCC[0x4];
-    /* 0xCD0 */ s32 unk_CD0; /* 1 function */
-    /* 0xCD4 */ s32 unk_CD4; /* 1 function */
-    /* 0xCD8 */ u8 unk_CD8[0x8];
-    /* 0xCE0 */ u8 unk_CE0; /* 2 functions */
-    /* 0xCE1 */ u8 unk_CE1[0x3];
-    /* 0xCE4 */ s32 unk_CE4; /* 5 functions */
-    /* 0xCE8 */ s32 unk_CE8; /* 1 function */
-    /* 0xCEC */ s32 unk_CEC; /* 2 functions */
-    /* 0xCF0 */ u8 unk_CF0[0x10];
-    /* 0xD00 */ s32 unk_D00; /* 4 functions */
-    /* 0xD04 */ s32 unk_D04; /* 22 functions */
-    /* 0xD08 */ s32 unk_D08; /* 11 functions */
-    /* 0xD0C */ s32 unk_D0C; /* 1 function */
-    /* 0xD10 */ s32 unk_D10; /* 1 function */
-    /* 0xD14 */ u8 unk_D14; /* 1 function */
-    /* 0xD15 */ u8 unk_D15; /* 1 function */
-    /* 0xD16 */ u8 unk_D16; /* 1 function */
-    /* 0xD17 */ u8 unk_D17; /* 1 function */
-    /* 0xD18 */ s8 unk_D18; /* 1 function */
-    /* 0xD19 */ s8 unk_D19; /* 1 function */
-    /* 0xD1A */ s8 unk_D1A; /* 1 function */
-    /* 0xD1B */ s8 unk_D1B; /* 1 function */
-    /* 0xD1C */ u8 unk_D1C[0x10];
-    /* 0xD2C */ s32 unk_D2C; /* 1 function */
-    /* 0xD30 */ u8 unk_D30[0x8];
-    /* 0xD38 */ s32 unk_D38; /* 1 function */
-    /* 0xD3C */ s32 unk_D3C; /* 1 function */
-    /* 0xD40 */ u8 unk_D40[0xC];
-    /* 0xD4C */ f32 unk_D4C; /* 1 function */
-    /* 0xD50 */ u8 unk_D50[0x10];
-    /* 0xD60 */ s32 unk_D60; /* 1 function */
-    /* 0xD64 */ u8 unk_D64[0xC];
-    /* 0xD70 */ s32 unk_D70; /* 1 function */
-    /* 0xD74 */ u8 unk_D74[0x10];
-    /* 0xD84 */ s32 unk_D84; /* 1 function */
-    /* 0xD88 */ s32 unk_D88; /* 1 function */
-    /* 0xD8C */ s32 unk_D8C; /* 1 function */
-    /* 0xD90 */ s32 unk_D90; /* 1 function */
-    /* 0xD94 */ struct S_dispatchEntryEvent_arg2_D94 *unk_D94; /* 2 functions */
-    /* 0xD98 */ struct S_dispatchEntryEvent_arg2_D98 *unk_D98; /* 2 functions */
-    /* 0xD9C */ struct S_dispatchEntryEvent_arg2_D9C *unk_D9C; /* 2 functions */
-    /* 0xDA0 */ s32 unk_DA0; /* 1 function */
-    /* 0xDA4 */ s32 unk_DA4; /* 1 function */
-    /* 0xDA8 */ u8 unk_DA8[0x4];
-    /* 0xDAC */ struct S_dispatchEntryEvent_arg2_DAC *unk_DAC; /* 5 functions */
-    /* 0xDB0 */ s32 unk_DB0; /* 2 functions */
-    /* 0xDB4 */ u8 unk_DB4[0x30];
-    /* 0xDE4 */ s32 unk_DE4; /* 1 function */
-    /* 0xDE8 */ s16 unk_DE8; /* 1 function */
-    /* 0xDEA */ s16 unk_DEA; /* 1 function */
-    /* 0xDEC */ s16 unk_DEC; /* 1 function */
-    /* 0xDEE */ u8 unk_DEE[0xE];
-    /* 0xDFC */ s32 unk_DFC; /* 4 functions */
-    /* 0xE00 */ u8 unk_E00[0x24];
-    /* 0xE24 */ struct S_func_800FF910_arg1 *unk_E24; /* 3 functions */
-} S_dispatchEntryEvent_arg2; /* at least 0xE28 bytes */
-```
-
-```c
-typedef struct S_func_80101D04_arg1 {
-    /* 0x00 */ u8 unk_00[0x4];
-    /* 0x04 */ s32 unk_04; /* 4 functions */
-    /* 0x08 */ struct S_func_8012BC24_arg0 *unk_08; /* 5 functions */
-    /* 0x0C */ struct S_func_80111DF8_arg0 *unk_0C; /* 3 functions */
-    /* 0x10 */ s32 unk_10; /* 1 function */
-    /* 0x14 */ struct S_updateTimedPulse_arg0 *unk_14; /* 1 function */
-    /* 0x18 */ s32 unk_18; /* 1 function */
-    /* 0x1C */ u8 unk_1C[0x10];
-    /* 0x2C */ f32 unk_2C; /* 1 function */
-    /* 0x30 */ f32 unk_30; /* 1 function */
-    /* 0x34 */ struct S_func_80101D04_arg1_34 *unk_34; /* 1 function */
-    /* 0x38 */ u8 unk_38[0x20];
-    /* 0x58 */ struct S_func_80101D04_arg1_58 *unk_58; /* 1 function */
-    /* 0x5C */ struct S_func_80101D04_arg1_5C *unk_5C; /* 12 functions */
-    /* 0x60 */ u8 unk_60[0x38];
-    /* 0x98 */ struct S_func_80101D04_arg1_98 *unk_98; /* 4 functions */
-    /* 0x9C */ u8 unk_9C[0x23C];
-    /* 0x2D8 */ struct S_func_80101D04_arg1_2D8 *unk_2D8; /* 1 function */
-    /* 0x2DC */ u8 unk_2DC[0x124];
-    /* 0x400 */ s32 unk_400; /* 4 functions */
-    /* 0x404 */ s32 unk_404; /* 4 functions */
-    /* 0x408 */ s32 unk_408; /* 4 functions */
-    /* 0x40C */ u8 unk_40C[0xBC];
-    /* 0x4C8 */ struct S_func_80101D04_arg1_4C8 *unk_4C8; /* 2 functions */
-    /* 0x4CC */ u8 unk_4CC[0xC];
-    /* 0x4D8 */ f32 unk_4D8; /* 1 function */
-    /* 0x4DC */ u8 unk_4DC[0x8C];
-    /* 0x568 */ s32 unk_568; /* 2 functions */
-    /* 0x56C */ s32 unk_56C; /* 2 functions */
-    /* 0x570 */ s32 unk_570; /* 2 functions */
-    /* 0x574 */ u8 unk_574[0x1F8];
-    /* 0x76C */ s32 unk_76C; /* 1 function */
-    /* 0x770 */ u8 unk_770[0x7C];
-    /* 0x7EC */ s32 unk_7EC; /* 1 function */
-    /* 0x7F0 */ u8 unk_7F0[0x214];
-    /* 0xA04 */ f32 unk_A04; /* 2 functions */
-    /* 0xA08 */ u8 unk_A08[0x10];
-    /* 0xA18 */ f32 unk_A18; /* 2 functions */
-    /* 0xA1C */ u8 unk_A1C[0xC];
-    /* 0xA28 */ f32 unk_A28; /* 1 function */
-    /* 0xA2C */ u8 unk_A2C[0x7C];
-    /* 0xAA8 */ s32 unk_AA8; /* 5 functions */
-    /* 0xAAC */ u8 unk_AAC[0x30];
-    /* 0xADC */ s32 unk_ADC; /* 1 function */
-    /* 0xAE0 */ u8 unk_AE0[0x4C];
-    /* 0xB2C */ s32 unk_B2C; /* 1 function */
-    /* 0xB30 */ u8 unk_B30[0xA0];
-    /* 0xBD0 */ f32 unk_BD0; /* 1 function */
-    /* 0xBD4 */ f32 unk_BD4; /* 1 function */
-    /* 0xBD8 */ u8 unk_BD8[0xAC];
-    /* 0xC84 */ s32 unk_C84; /* 5 functions */
-    /* 0xC88 */ u8 unk_C88[0x18];
-    /* 0xCA0 */ s32 unk_CA0; /* 2 functions */
-    /* 0xCA4 */ u8 unk_CA4[0x20];
-    /* 0xCC4 */ struct S_func_8010E0B8_ret *unk_CC4; /* 2 functions */
-    /* 0xCC8 */ u8 unk_CC8[0x4];
-    /* 0xCCC */ s32 unk_CCC; /* 3 functions */
-    /* 0xCD0 */ s32 unk_CD0; /* 1 function */
-    /* 0xCD4 */ s32 unk_CD4; /* 1 function */
-    /* 0xCD8 */ s32 unk_CD8; /* 1 function */
-    /* 0xCDC */ s32 unk_CDC; /* 2 functions */
-    /* 0xCE0 */ u8 unk_CE0; /* 1 function */
-    /* 0xCE1 */ u8 unk_CE1[0x3];
-    /* 0xCE4 */ s32 unk_CE4; /* 1 function */
-    /* 0xCE8 */ u8 unk_CE8[0x4];
-    /* 0xCEC */ s32 unk_CEC; /* 1 function */
-    /* 0xCF0 */ u8 unk_CF0[0x14];
-    /* 0xD04 */ s32 unk_D04; /* 16 functions */
-    /* 0xD08 */ s32 unk_D08; /* 5 functions */
-    /* 0xD0C */ u8 unk_D0C[0x4];
-    /* 0xD10 */ f32 unk_D10; /* 1 function */
-    /* 0xD14 */ u8 unk_D14; /* 1 function */
-    /* 0xD15 */ u8 unk_D15; /* 1 function */
-    /* 0xD16 */ u8 unk_D16; /* 1 function */
-    /* 0xD17 */ u8 unk_D17; /* 1 function */
-    /* 0xD18 */ u8 unk_D18[0x3];
-    /* 0xD1B */ u8 unk_D1B; /* 1 function */
-    /* 0xD1C */ s32 unk_D1C; /* 1 function */
-    /* 0xD20 */ f32 unk_D20; /* 1 function */
-    /* 0xD24 */ f32 unk_D24; /* 1 function */
-    /* 0xD28 */ f32 unk_D28; /* 1 function */
-    /* 0xD2C */ s32 unk_D2C; /* 1 function */
-    /* 0xD30 */ u8 unk_D30[0xC];
-    /* 0xD3C */ s32 unk_D3C; /* 1 function */
-    /* 0xD40 */ s32 unk_D40; /* 1 function */
-    /* 0xD44 */ s32 unk_D44; /* 1 function */
-    /* 0xD48 */ s32 unk_D48; /* 3 functions */
-    /* 0xD4C */ f32 unk_D4C; /* 2 functions */
-    /* 0xD50 */ s32 unk_D50; /* 2 functions */
-    /* 0xD54 */ u8 unk_D54[0xC];
-    /* 0xD60 */ s32 unk_D60; /* 1 function */
-    /* 0xD64 */ s32 unk_D64; /* 1 function */
-    /* 0xD68 */ u8 unk_D68[0x4];
-    /* 0xD6C */ s32 unk_D6C; /* 1 function */
-    /* 0xD70 */ s32 unk_D70; /* 2 functions */
-    /* 0xD74 */ s32 unk_D74; /* 1 function */
-    /* 0xD78 */ u8 unk_D78[0x4];
-    /* 0xD7C */ s32 unk_D7C; /* 1 function */
-    /* 0xD80 */ u8 unk_D80[0x4];
-    /* 0xD84 */ s32 unk_D84; /* 1 function */
-    /* 0xD88 */ s32 unk_D88; /* 1 function */
-    /* 0xD8C */ s32 unk_D8C; /* 1 function */
-    /* 0xD90 */ struct S_func_80101D04_arg1_D90 *unk_D90; /* 1 function */
-    /* 0xD94 */ struct S_func_80101D04_arg1_D94 *unk_D94; /* 1 function */
-    /* 0xD98 */ struct S_func_80101D04_arg1_D98 *unk_D98; /* 1 function */
-    /* 0xD9C */ struct S_func_80101D04_arg1_D9C *unk_D9C; /* 1 function */
-    /* 0xDA0 */ struct S_func_80101D04_arg1_DA0 *unk_DA0; /* 1 function */
-    /* 0xDA4 */ struct S_func_8010B25C_ret *unk_DA4; /* 1 function */
-    /* 0xDA8 */ u8 unk_DA8[0x4];
-    /* 0xDAC */ struct S_func_8010E5C4_ret *unk_DAC; /* 3 functions */
-    /* 0xDB0 */ s32 unk_DB0; /* 1 function */
-    /* 0xDB4 */ u8 unk_DB4[0x3C];
-    /* 0xDF0 */ f32 unk_DF0; /* 1 function */
-    /* 0xDF4 */ f32 unk_DF4; /* 1 function */
-    /* 0xDF8 */ f32 unk_DF8; /* 1 function */
-    /* 0xDFC */ u8 unk_DFC[0x10];
-    /* 0xE0C */ s32 unk_E0C; /* 1 function */
-    /* 0xE10 */ s32 unk_E10; /* 1 function */
-    /* 0xE14 */ s32 unk_E14; /* 1 function */
-    /* 0xE18 */ f32 unk_E18; /* 1 function */
-    /* 0xE1C */ f32 unk_E1C; /* 1 function */
-    /* 0xE20 */ f32 unk_E20; /* 1 function */
-    /* 0xE24 */ struct S_startImpactEffect_arg1 *unk_E24; /* 1 function */
-    /* 0xE28 */ struct S_func_80101D04_arg1_E28 *unk_E28; /* 1 function */
-    /* 0xE2C */ u8 unk_E2C[0xD08];
-    /* 0x1B34 */ s32 unk_1B34; /* 1 function */
-    /* 0x1B38 */ u8 unk_1B38[0x10D8];
-    /* 0x2C10 */ f32 unk_2C10; /* 1 function */
-} S_func_80101D04_arg1; /* at least 0x2C14 bytes */
+} S_resetEntryTableHeaderAndReturn_arg0; /* at least 0x238C bytes */
 ```
 
 ```c
@@ -1735,83 +1771,6 @@ typedef struct S_resetChannel_arg0 {
 ```
 
 ```c
-typedef struct S_splitAlignedQuads_arg0 {
-    /* 0x00 */ struct S_setupSceneModel_arg1 *unk_00; /* 1 function */
-    /* 0x04 */ s32 unk_04; /* 2 functions */
-    /* 0x08 */ struct S_setupEntryObject_arg1 *unk_08; /* 3 functions */
-    /* 0x0C */ u8 unk_0C[0x6C];
-    /* 0x78 */ s32 unk_78; /* 1 function */
-    /* 0x7C */ u8 unk_7C[0x20];
-    /* 0x9C */ struct S_getSlotDataIfActive_arg0 *unk_9C; /* 6 functions */
-    /* 0xA0 */ s32 unk_A0; /* 1 function */
-    /* 0xA4 */ u8 unk_A4[0xC];
-    /* 0xB0 */ struct S_splitAlignedQuads_arg0_B0 *unk_B0; /* 2 functions */
-    /* 0xB4 */ u8 unk_B4[0xC];
-    /* 0xC0 */ s32 unk_C0; /* 2 functions */
-    /* 0xC4 */ struct S_splitAlignedQuads_arg0_C4 *unk_C4; /* 2 functions */
-    /* 0xC8 */ u8 unk_C8[0xC];
-    /* 0xD4 */ s32 unk_D4; /* 3 functions */
-    /* 0xD8 */ u8 unk_D8; /* 2 functions */
-    /* 0xD9 */ u8 unk_D9; /* 3 functions */
-    /* 0xDA */ u8 unk_DA; /* 2 functions */
-    /* 0xDB */ u8 unk_DB; /* 3 functions */
-    /* 0xDC */ u8 unk_DC; /* 7 functions */
-    /* 0xDD */ u8 unk_DD[0x1];
-    /* 0xDE */ s16 unk_DE; /* 2 functions */
-    /* 0xE0 */ struct S_tryPlacePieceRandomized_arg1 *unk_E0; /* 1 function */
-    /* 0xE4 */ s8 unk_E4; /* 1 function */
-    /* 0xE5 */ u8 unk_E5[0xCE3];
-    /* 0xDC8 */ struct S_blendVertexAttrs_arg1 *unk_DC8; /* 9 functions */
-    /* 0xDCC */ struct S_splitAlignedQuads_arg0_DCC *unk_DCC; /* 3 functions */
-    /* 0xDD0 */ struct S_splitAlignedQuads_arg0_DD0 *unk_DD0; /* 7 functions */
-    /* 0xDD4 */ u16 unk_DD4; /* 2 functions */
-    /* 0xDD6 */ u8 unk_DD6[0x3E];
-    /* 0xE14 */ s32 unk_E14; /* 6 functions */
-    /* 0xE18 */ struct S_splitAlignedQuads_arg0_E18 *unk_E18; /* 4 functions; also u16 at 0xE1A */
-    /* 0xE1C */ struct S_blendVertexAttrs_arg1 *unk_E1C; /* 1 function */
-    /* 0xE20 */ s16 unk_E20; /* 1 function */
-    /* 0xE22 */ u8 unk_E22[0x2];
-    /* 0xE24 */ s32 unk_E24; /* 3 functions */
-    /* 0xE28 */ s32 unk_E28; /* 6 functions */
-    /* 0xE2C */ s32 unk_E2C; /* 5 functions */
-    /* 0xE30 */ s32 unk_E30; /* 5 functions */
-    /* 0xE34 */ s32 unk_E34; /* 2 functions */
-    /* 0xE38 */ s32 unk_E38; /* 2 functions */
-    /* 0xE3C */ s32 unk_E3C; /* 6 functions; also u8 at 0xE3F */
-    /* 0xE40 */ s32 unk_E40; /* 5 functions */
-    /* 0xE44 */ s32 unk_E44; /* 1 function */
-    /* 0xE48 */ s32 unk_E48; /* 1 function */
-    /* 0xE4C */ s32 unk_E4C; /* 1 function */
-    /* 0xE50 */ s32 unk_E50; /* 1 function */
-    /* 0xE54 */ s32 unk_E54; /* 1 function */
-    /* 0xE58 */ struct S_splitAlignedQuads_arg0_E58 *unk_E58; /* 3 functions */
-    /* 0xE5C */ struct S_splitAlignedQuads_arg0_E5C *unk_E5C; /* 4 functions */
-    /* 0xE60 */ f32 unk_E60; /* 7 functions */
-    /* 0xE64 */ f32 unk_E64; /* 7 functions */
-    /* 0xE68 */ f32 unk_E68; /* 7 functions */
-    /* 0xE6C */ f32 unk_E6C; /* 1 function */
-    /* 0xE70 */ f32 unk_E70; /* 1 function */
-    /* 0xE74 */ f32 unk_E74; /* 1 function */
-    /* 0xE78 */ f32 unk_E78; /* 3 functions */
-    /* 0xE7C */ f32 unk_E7C; /* 3 functions */
-    /* 0xE80 */ f32 unk_E80; /* 3 functions */
-    /* 0xE84 */ f32 unk_E84; /* 3 functions */
-    /* 0xE88 */ f32 unk_E88; /* 3 functions */
-    /* 0xE8C */ f32 unk_E8C; /* 2 functions */
-    /* 0xE90 */ u8 unk_E90[0x6C];
-    /* 0xEFC */ struct S_setupEntryObject_arg1 *unk_EFC; /* 1 function */
-    /* 0xF00 */ u8 unk_F00[0x20];
-    /* 0xF20 */ struct S_setupEntryObject_arg1 *unk_F20; /* 3 functions */
-    /* 0xF24 */ u8 unk_F24; /* 2 functions */
-    /* 0xF25 */ u8 unk_F25[0x5F];
-    /* 0xF84 */ s32 unk_F84; /* 2 functions */
-    /* 0xF88 */ s32 unk_F88; /* 1 function */
-    /* 0xF8C */ u8 unk_F8C[0x1D18];
-    /* 0x2CA4 */ s32 unk_2CA4; /* 3 functions */
-} S_splitAlignedQuads_arg0; /* at least 0x2CA8 bytes */
-```
-
-```c
 typedef struct S_parseResourceEntry_arg2 {
     /* 0x00 */ s32 unk_00; /* 2 functions */
     /* 0x04 */ struct S_initRecordEntryPool_arg1 *unk_04; /* 6 functions */
@@ -1898,51 +1857,6 @@ typedef struct S_parseResourceEntry_arg2 {
 ```
 
 ```c
-typedef struct S_addMenuSlot_arg1 {
-    /* 0x00 */ struct S_addNodeAndClipViewport_arg1 *unk_00; /* 1 function */
-    /* 0x04 */ u8 unk_04[0x8];
-    /* 0x0C */ struct S_addMenuSlot_arg1 *unk_0C; /* 1 function */
-    /* 0x10 */ struct S_addMenuSlot_arg1 *unk_10; /* 1 function */
-    /* 0x14 */ u8 unk_14[0x4];
-    /* 0x18 */ s32 unk_18; /* 3 functions */
-    /* 0x1C */ struct S_addMenuSlot_arg1_1C *unk_1C; /* 3 functions */
-    /* 0x20 */ struct S_addMenuSlot_arg1_20 *unk_20; /* 6 functions */
-    /* 0x24 */ u8 unk_24[0xC];
-    /* 0x30 */ s32 unk_30; /* 2 functions */
-    /* 0x34 */ s32 unk_34; /* 1 function */
-    /* 0x38 */ s32 unk_38; /* 2 functions */
-    /* 0x3C */ s32 unk_3C; /* 1 function */
-    /* 0x40 */ f32 unk_40; /* 1 function */
-    /* 0x44 */ f32 unk_44; /* 1 function */
-    /* 0x48 */ u8 unk_48[0xC];
-    /* 0x54 */ struct S_addMenuSlot_arg1_54 *unk_54; /* 5 functions */
-    /* 0x58 */ struct S_setupMenuSlot_arg2 *unk_58; /* 2 functions */
-    /* 0x5C */ s32 unk_5C; /* 1 function */
-    /* 0x60 */ s32 unk_60; /* 8 functions */
-    /* 0x64 */ s32 unk_64; /* 2 functions */
-    /* 0x68 */ s32 unk_68; /* 5 functions */
-    /* 0x6C */ s32 unk_6C; /* 2 functions */
-    /* 0x70 */ s32 unk_70; /* 2 functions */
-    /* 0x74 */ f32 unk_74; /* 1 function */
-    /* 0x78 */ s32 unk_78; /* 2 functions */
-    /* 0x7C */ struct S_doubleObjectBoundingRadius_arg1 *unk_7C; /* 9 functions */
-    /* 0x80 */ struct S_setCameraLookAt_arg0 *unk_80; /* 4 functions */
-    /* 0x84 */ s32 unk_84; /* 2 functions */
-    /* 0x88 */ u8 unk_88[0x28];
-    /* 0xB0 */ f32 unk_B0; /* 1 function */
-    /* 0xB4 */ f32 unk_B4; /* 2 functions */
-    /* 0xB8 */ s32 unk_B8; /* 3 functions */
-    /* 0xBC */ f32 unk_BC; /* 1 function */
-    /* 0xC0 */ struct S_splitAlignedQuads_arg0 *unk_C0; /* 3 functions */
-    /* 0xC4 */ struct S_getPartNameValue_arg0 *unk_C4; /* 5 functions */
-    /* 0xC8 */ struct S_splitAlignedQuads_arg0 *unk_C8; /* 7 functions */
-    /* 0xCC */ struct S_splitAlignedQuads_arg0 *unk_CC; /* 5 functions */
-    /* 0xD0 */ struct S_getTableEntryKeys_arg0 *unk_D0; /* 5 functions */
-    /* 0xD4 */ s32 unk_D4; /* 1 function */
-} S_addMenuSlot_arg1; /* at least 0xD8 bytes */
-```
-
-```c
 typedef struct S_initRunStateObject_arg0 {
     /* 0x00 */ u8 unk_00[0x18];
     /* 0x18 */ s32 unk_18; /* 3 functions */
@@ -1993,6 +1907,81 @@ typedef struct S_displayNameBuffer {
 ```
 
 ```c
+typedef struct S_splitAlignedQuads_arg0 {
+    /* 0x00 */ struct S_setupSceneModel_arg1 *unk_00; /* 1 function */
+    /* 0x04 */ s32 unk_04; /* 2 functions */
+    /* 0x08 */ struct S_setupEntryObject_arg1 *unk_08; /* 3 functions */
+    /* 0x0C */ u8 unk_0C[0x6C];
+    /* 0x78 */ s32 unk_78; /* 1 function */
+    /* 0x7C */ u8 unk_7C[0x20];
+    /* 0x9C */ struct S_getSlotDataIfActive_arg0 *unk_9C; /* 6 functions */
+    /* 0xA0 */ s32 unk_A0; /* 1 function */
+    /* 0xA4 */ u8 unk_A4[0xC];
+    /* 0xB0 */ struct S_splitAlignedQuads_arg0_B0 *unk_B0; /* 2 functions */
+    /* 0xB4 */ u8 unk_B4[0xC];
+    /* 0xC0 */ s32 unk_C0; /* 2 functions */
+    /* 0xC4 */ struct S_splitAlignedQuads_arg0_C4 *unk_C4; /* 2 functions */
+    /* 0xC8 */ u8 unk_C8[0xC];
+    /* 0xD4 */ s32 unk_D4; /* 3 functions */
+    /* 0xD8 */ u8 unk_D8; /* 2 functions */
+    /* 0xD9 */ u8 unk_D9; /* 3 functions */
+    /* 0xDA */ u8 unk_DA; /* 2 functions */
+    /* 0xDB */ u8 unk_DB; /* 3 functions */
+    /* 0xDC */ u8 unk_DC; /* 7 functions */
+    /* 0xDD */ u8 unk_DD[0x1];
+    /* 0xDE */ s16 unk_DE; /* 2 functions */
+    /* 0xE0 */ struct S_tryPlacePieceRandomized_arg1 *unk_E0; /* 1 function */
+    /* 0xE4 */ s8 unk_E4; /* 1 function */
+    /* 0xE5 */ u8 unk_E5[0xCE3];
+    /* 0xDC8 */ struct S_blendVertexAttrs_arg1 *unk_DC8; /* 9 functions */
+    /* 0xDCC */ struct S_splitAlignedQuads_arg0_DCC *unk_DCC; /* 3 functions */
+    /* 0xDD0 */ struct S_splitAlignedQuads_arg0_DD0 *unk_DD0; /* 7 functions */
+    /* 0xDD4 */ u16 unk_DD4; /* 2 functions */
+    /* 0xDD6 */ u8 unk_DD6[0x3E];
+    /* 0xE14 */ s32 unk_E14; /* 6 functions */
+    /* 0xE18 */ struct S_splitAlignedQuads_arg0_E18 *unk_E18; /* 4 functions; also u16 at 0xE1A */
+    /* 0xE1C */ struct S_blendVertexAttrs_arg1 *unk_E1C; /* 1 function */
+    /* 0xE20 */ s16 unk_E20; /* 1 function */
+    /* 0xE22 */ u8 unk_E22[0x2];
+    /* 0xE24 */ s32 unk_E24; /* 3 functions */
+    /* 0xE28 */ s32 unk_E28; /* 6 functions */
+    /* 0xE2C */ s32 unk_E2C; /* 5 functions */
+    /* 0xE30 */ s32 unk_E30; /* 5 functions */
+    /* 0xE34 */ s32 unk_E34; /* 2 functions */
+    /* 0xE38 */ s32 unk_E38; /* 2 functions */
+    /* 0xE3C */ s32 unk_E3C; /* 6 functions; also u8 at 0xE3F */
+    /* 0xE40 */ s32 unk_E40; /* 5 functions */
+    /* 0xE44 */ s32 unk_E44; /* 1 function */
+    /* 0xE48 */ s32 unk_E48; /* 1 function */
+    /* 0xE4C */ s32 unk_E4C; /* 1 function */
+    /* 0xE50 */ s32 unk_E50; /* 1 function */
+    /* 0xE54 */ s32 unk_E54; /* 1 function */
+    /* 0xE58 */ struct S_splitAlignedQuads_arg0_E58 *unk_E58; /* 3 functions */
+    /* 0xE5C */ struct S_splitAlignedQuads_arg0_E5C *unk_E5C; /* 4 functions */
+    /* 0xE60 */ f32 unk_E60; /* 7 functions */
+    /* 0xE64 */ f32 unk_E64; /* 7 functions */
+    /* 0xE68 */ f32 unk_E68; /* 7 functions */
+    /* 0xE6C */ f32 unk_E6C; /* 1 function */
+    /* 0xE70 */ f32 unk_E70; /* 1 function */
+    /* 0xE74 */ f32 unk_E74; /* 1 function */
+    /* 0xE78 */ f32 unk_E78; /* 3 functions */
+    /* 0xE7C */ f32 unk_E7C; /* 3 functions */
+    /* 0xE80 */ f32 unk_E80; /* 3 functions */
+    /* 0xE84 */ f32 unk_E84; /* 3 functions */
+    /* 0xE88 */ f32 unk_E88; /* 3 functions */
+    /* 0xE8C */ f32 unk_E8C; /* 2 functions */
+    /* 0xE90 */ u8 unk_E90[0x6C];
+    /* 0xEFC */ struct S_setupEntryObject_arg1 *unk_EFC; /* 1 function */
+    /* 0xF00 */ u8 unk_F00[0x20];
+    /* 0xF20 */ struct S_setupEntryObject_arg1 *unk_F20; /* 3 functions */
+    /* 0xF24 */ u8 unk_F24; /* 2 functions */
+    /* 0xF25 */ u8 unk_F25[0x5F];
+    /* 0xF84 */ s32 unk_F84; /* 2 functions */
+    /* 0xF88 */ s32 unk_F88; /* 1 function */
+} S_splitAlignedQuads_arg0; /* at least 0xF8C bytes */
+```
+
+```c
 typedef struct S_setupRacerObjectBase_arg0 {
     /* 0x00 */ s32 unk_00; /* 6 functions */
     /* 0x04 */ u8 unk_04[0x4];
@@ -2034,58 +2023,60 @@ typedef struct S_setupRacerObjectBase_arg0 {
 ```
 
 ```c
-typedef struct S_resetPairedChildren_arg0 {
-    /* 0x00 */ struct S_resetPairedChildren_arg0_0 *unk_00; /* 11 functions */
-    /* 0x04 */ s32 unk_04; /* 1 function */
-    /* 0x08 */ s32 unk_08; /* 1 function */
-    /* 0x0C */ u8 unk_0C[0xC];
+typedef struct S_func_80104E4C_arg1 {
+    /* 0x00 */ s32 unk_00; /* 2 functions */
+    /* 0x04 */ struct S_initRecordEntryPool_arg1 *unk_04; /* 3 functions */
+    /* 0x08 */ struct S_initRecordEntryPool_arg1 *unk_08; /* 1 function */
+    /* 0x0C */ u8 unk_0C[0x4];
+    /* 0x10 */ f32 unk_10; /* 3 functions */
+    /* 0x14 */ s32 unk_14; /* 1 function */
     /* 0x18 */ s32 unk_18; /* 1 function */
-    /* 0x1C */ struct S_resetPairedChildren_arg0_1C *unk_1C; /* 1 function */
-    /* 0x20 */ struct S_resetPairedChildren_arg0_20 *unk_20; /* 1 function */
-    /* 0x24 */ u8 unk_24[0x27C];
-    /* 0x2A0 */ s32 unk_2A0; /* 1 function */
-    /* 0x2A4 */ u8 unk_2A4[0x1ED4];
-    /* 0x2178 */ s32 unk_2178; /* 1 function */
-    /* 0x217C */ u8 unk_217C[0x4A8];
-    /* 0x2624 */ s32 unk_2624; /* 1 function */
-    /* 0x2628 */ u8 unk_2628[0x364];
-    /* 0x298C */ s8 unk_298C; /* 1 function */
-    /* 0x298D */ s8 unk_298D; /* 1 function */
-    /* 0x298E */ s8 unk_298E; /* 1 function */
-    /* 0x298F */ u8 unk_298F; /* 2 functions */
-    /* 0x2990 */ u8 unk_2990[0x3];
-    /* 0x2993 */ u8 unk_2993; /* 1 function */
-    /* 0x2994 */ u8 unk_2994; /* 1 function */
-    /* 0x2995 */ u8 unk_2995[0x1];
-    /* 0x2996 */ u8 unk_2996; /* 1 function */
-    /* 0x2997 */ u8 unk_2997[0x309];
-    /* 0x2CA0 */ s32 unk_2CA0; /* 2 functions; also u16 at 0x2CA2 */
-    /* 0x2CA4 */ struct S_resetPairedChildren_arg0_2CA4 *unk_2CA4; /* 8 functions */
-    /* 0x2CA8 */ u8 unk_2CA8[0x10];
-    /* 0x2CB8 */ struct S_fillCarouselIndices_arg0 *unk_2CB8; /* 1 function */
-    /* 0x2CBC */ struct S_fillCarouselIndices_arg0 *unk_2CBC; /* 2 functions */
-    /* 0x2CC0 */ u8 unk_2CC0[0xBC];
-    /* 0x2D7C */ struct S_setupEntryObject_arg1 *unk_2D7C; /* 1 function */
-    /* 0x2D80 */ u8 unk_2D80[0x4C];
-    /* 0x2DCC */ s32 unk_2DCC; /* 5 functions */
-    /* 0x2DD0 */ u8 unk_2DD0[0xF14];
-    /* 0x3CE4 */ s32 unk_3CE4; /* 1 function */
-    /* 0x3CE8 */ u8 unk_3CE8[0x68];
-    /* 0x3D50 */ s32 unk_3D50; /* 1 function */
-    /* 0x3D54 */ u8 unk_3D54[0x38];
-    /* 0x3D8C */ s32 unk_3D8C; /* 1 function */
-    /* 0x3D90 */ u8 unk_3D90[0x80C];
-    /* 0x459C */ s32 unk_459C; /* 1 function */
-    /* 0x45A0 */ u8 unk_45A0[0xC];
-    /* 0x45AC */ s32 unk_45AC; /* 3 functions */
-    /* 0x45B0 */ u8 unk_45B0[0x24];
-    /* 0x45D4 */ struct S_resetPairedChildren_arg0_45D4 *unk_45D4; /* 1 function */
-    /* 0x45D8 */ u8 unk_45D8[0x3C];
-    /* 0x4614 */ s32 unk_4614; /* 5 functions */
-    /* 0x4618 */ u8 unk_4618[0xC];
-    /* 0x4624 */ s32 unk_4624; /* 1 function */
-    /* 0x4628 */ s32 unk_4628; /* 1 function */
-} S_resetPairedChildren_arg0; /* at least 0x462C bytes */
+    /* 0x1C */ s32 unk_1C; /* 6 functions */
+    /* 0x20 */ u8 unk_20[0x2];
+    /* 0x22 */ u16 unk_22; /* 4 functions */
+    /* 0x24 */ s32 unk_24; /* 2 functions */
+    /* 0x28 */ u8 unk_28[0x4];
+    /* 0x2C */ s32 unk_2C; /* 1 function */
+    /* 0x30 */ u8 unk_30; /* 1 function */
+    /* 0x31 */ u8 unk_31[0x6B];
+    /* 0x9C */ s32 unk_9C; /* 1 function */
+    /* 0xA0 */ u8 unk_A0[0xC];
+    /* 0xAC */ s32 unk_AC; /* 1 function */
+    /* 0xB0 */ u8 unk_B0[0xC];
+    /* 0xBC */ s32 unk_BC; /* 1 function */
+    /* 0xC0 */ u8 unk_C0[0xC];
+    /* 0xCC */ s32 unk_CC; /* 1 function */
+    /* 0xD0 */ u8 unk_D0[0xC];
+    /* 0xDC */ s32 unk_DC; /* 1 function */
+    /* 0xE0 */ u8 unk_E0[0x24];
+    /* 0x104 */ s32 unk_104; /* 5 functions */
+    /* 0x108 */ u8 unk_108[0x10];
+    /* 0x118 */ s32 unk_118; /* 6 functions */
+    /* 0x11C */ u8 unk_11C[0x45];
+    /* 0x161 */ u8 unk_161; /* 1 function */
+    /* 0x162 */ s8 unk_162; /* 1 function */
+    /* 0x163 */ u8 unk_163[0x1CD];
+    /* 0x330 */ s32 unk_330; /* 15 functions */
+    /* 0x334 */ u8 unk_334[0x18];
+    /* 0x34C */ u8 unk_34C; /* 1 function */
+    /* 0x34D */ u8 unk_34D; /* 1 function */
+    /* 0x34E */ u8 unk_34E; /* 2 functions */
+    /* 0x34F */ u8 unk_34F[0x1];
+    /* 0x350 */ s32 unk_350; /* 1 function */
+    /* 0x354 */ s32 unk_354; /* 1 function */
+    /* 0x358 */ s32 unk_358; /* 2 functions */
+    /* 0x35C */ s32 unk_35C; /* 1 function */
+    /* 0x360 */ s32 unk_360; /* 1 function */
+    /* 0x364 */ s32 unk_364; /* 1 function */
+    /* 0x368 */ s32 unk_368; /* 1 function */
+    /* 0x36C */ s32 unk_36C; /* 1 function */
+    /* 0x370 */ s32 unk_370; /* 1 function */
+    /* 0x374 */ u8 unk_374[0x28];
+    /* 0x39C */ s32 unk_39C; /* 3 functions */
+    /* 0x3A0 */ u8 unk_3A0[0xF14];
+    /* 0x12B4 */ s32 unk_12B4; /* 2 functions */
+    /* 0x12B8 */ s32 unk_12B8; /* 2 functions */
+} S_func_80104E4C_arg1; /* at least 0x12BC bytes */
 ```
 
 ```c
@@ -2111,6 +2102,36 @@ typedef struct S_D_80039120 {
     /* 0x48 */ s32 unk_48; /* 4 functions */
     /* 0x4C */ s32 unk_4C; /* 2 functions */
 } S_D_80039120; /* at least 0x50 bytes */
+```
+
+```c
+typedef struct S_func_8013083C_arg1 {
+    /* 0x00 */ u8 unk_00[0x24];
+    /* 0x24 */ struct S_func_8013083C_arg1_24 *unk_24; /* 23 functions */
+    /* 0x28 */ f32 unk_28; /* 6 functions */
+    /* 0x2C */ f32 unk_2C; /* 6 functions */
+    /* 0x30 */ f32 unk_30; /* 6 functions */
+    /* 0x34 */ f32 unk_34; /* 2 functions */
+    /* 0x38 */ f32 unk_38; /* 2 functions */
+    /* 0x3C */ f32 unk_3C; /* 2 functions */
+    /* 0x40 */ f32 unk_40; /* 2 functions */
+    /* 0x44 */ f32 unk_44; /* 2 functions */
+    /* 0x48 */ f32 unk_48; /* 2 functions */
+    /* 0x4C */ s32 unk_4C; /* 2 functions */
+    /* 0x50 */ s32 unk_50; /* 2 functions */
+    /* 0x54 */ s32 unk_54; /* 2 functions */
+    /* 0x58 */ u8 unk_58[0x20];
+    /* 0x78 */ s32 unk_78; /* 1 function */
+    /* 0x7C */ s32 unk_7C; /* 1 function */
+    /* 0x80 */ u8 unk_80[0x4];
+    /* 0x84 */ f32 unk_84; /* 1 function */
+    /* 0x88 */ f32 unk_88; /* 1 function */
+    /* 0x8C */ u8 unk_8C[0x1C];
+    /* 0xA8 */ s32 unk_A8; /* 1 function */
+    /* 0xAC */ s32 unk_AC; /* 1 function */
+    /* 0xB0 */ u8 unk_B0[0x8];
+    /* 0xB8 */ f32 unk_B8; /* 2 functions */
+} S_func_8013083C_arg1; /* at least 0xBC bytes */
 ```
 
 ```c
@@ -2279,7 +2300,7 @@ typedef struct S_loadTrackDataFile_arg0 {
 
 ```c
 typedef struct S_initEntitySubObject_arg0 {
-    /* 0x00 */ struct S_addNodeAndClipViewport_arg1 *unk_00; /* 2 functions */
+    /* 0x00 */ struct S_dispatchEntryEvent_arg2 *unk_00; /* 2 functions */
     /* 0x04 */ u8 unk_04[0x1C];
     /* 0x20 */ struct S_drawWrappedText_arg2 *unk_20; /* 1 function */
     /* 0x24 */ u8 unk_24[0xC];
@@ -2335,6 +2356,120 @@ typedef struct S_initEntitySubObject_arg0 {
     /* 0x258 */ u8 unk_258[0x84];
     /* 0x2DC */ s32 unk_2DC; /* 2 functions */
 } S_initEntitySubObject_arg0; /* at least 0x2E0 bytes */
+```
+
+```c
+typedef struct S_resetPairedChildren_arg0 {
+    /* 0x00 */ struct S_resetPairedChildren_arg0_0 *unk_00; /* 11 functions */
+    /* 0x04 */ s32 unk_04; /* 1 function */
+    /* 0x08 */ s32 unk_08; /* 1 function */
+    /* 0x0C */ u8 unk_0C[0xC];
+    /* 0x18 */ s32 unk_18; /* 1 function */
+    /* 0x1C */ struct S_resetPairedChildren_arg0_1C *unk_1C; /* 1 function */
+    /* 0x20 */ struct S_resetPairedChildren_arg0_20 *unk_20; /* 1 function */
+    /* 0x24 */ u8 unk_24[0x27C];
+    /* 0x2A0 */ s32 unk_2A0; /* 1 function */
+    /* 0x2A4 */ u8 unk_2A4[0x1ED4];
+    /* 0x2178 */ s32 unk_2178; /* 1 function */
+    /* 0x217C */ u8 unk_217C[0x813];
+    /* 0x298F */ u8 unk_298F; /* 2 functions */
+    /* 0x2990 */ u8 unk_2990[0x3];
+    /* 0x2993 */ u8 unk_2993; /* 1 function */
+    /* 0x2994 */ u8 unk_2994; /* 1 function */
+    /* 0x2995 */ u8 unk_2995[0x1];
+    /* 0x2996 */ u8 unk_2996; /* 1 function */
+    /* 0x2997 */ u8 unk_2997[0x309];
+    /* 0x2CA0 */ s32 unk_2CA0; /* 2 functions; also u16 at 0x2CA2 */
+    /* 0x2CA4 */ s32 unk_2CA4; /* 6 functions */
+    /* 0x2CA8 */ u8 unk_2CA8[0xD4];
+    /* 0x2D7C */ struct S_setupEntryObject_arg1 *unk_2D7C; /* 1 function */
+    /* 0x2D80 */ u8 unk_2D80[0x4C];
+    /* 0x2DCC */ s32 unk_2DCC; /* 1 function */
+    /* 0x2DD0 */ u8 unk_2DD0[0xF14];
+    /* 0x3CE4 */ s32 unk_3CE4; /* 1 function */
+    /* 0x3CE8 */ u8 unk_3CE8[0x68];
+    /* 0x3D50 */ s32 unk_3D50; /* 1 function */
+    /* 0x3D54 */ u8 unk_3D54[0x38];
+    /* 0x3D8C */ s32 unk_3D8C; /* 1 function */
+    /* 0x3D90 */ u8 unk_3D90[0x80C];
+    /* 0x459C */ s32 unk_459C; /* 1 function */
+    /* 0x45A0 */ u8 unk_45A0[0xC];
+    /* 0x45AC */ s32 unk_45AC; /* 2 functions */
+    /* 0x45B0 */ u8 unk_45B0[0x24];
+    /* 0x45D4 */ struct S_resetPairedChildren_arg0_45D4 *unk_45D4; /* 1 function */
+    /* 0x45D8 */ u8 unk_45D8[0x3C];
+    /* 0x4614 */ s32 unk_4614; /* 4 functions */
+    /* 0x4618 */ u8 unk_4618[0xC];
+    /* 0x4624 */ s32 unk_4624; /* 1 function */
+    /* 0x4628 */ s32 unk_4628; /* 1 function */
+} S_resetPairedChildren_arg0; /* at least 0x462C bytes */
+```
+
+```c
+typedef struct S_doubleObjectBoundingRadius_arg1 {
+    /* 0x00 */ f32 unk_00; /* 1 function */
+    /* 0x04 */ f32 unk_04; /* 4 functions */
+    /* 0x08 */ f32 unk_08; /* 4 functions */
+    /* 0x0C */ struct S_doubleObjectBoundingRadius_arg1 *unk_0C; /* 4 functions */
+    /* 0x10 */ s32 unk_10; /* 3 functions */
+    /* 0x14 */ s32 unk_14; /* 6 functions */
+    /* 0x18 */ struct S_func_8012C634_ret *unk_18; /* 3 functions */
+    /* 0x1C */ struct S_doubleObjectBoundingRadius_arg1_1C *unk_1C; /* 4 functions */
+    /* 0x20 */ f32 unk_20; /* 2 functions; 1 read it as s32 */
+    /* 0x24 */ struct S_func_8012CEC0_arg0 *unk_24; /* 3 functions; 1 read it as f32 */
+    /* 0x28 */ struct S_func_80127A98_arg1 *unk_28; /* 3 functions; 2 read it as f32 */
+    /* 0x2C */ s32 unk_2C; /* 7 functions */
+    /* 0x30 */ f32 unk_30; /* 3 functions */
+    /* 0x34 */ u8 unk_34[0xC];
+    /* 0x40 */ f32 unk_40; /* 1 function */
+    /* 0x44 */ u8 unk_44[0x8];
+    /* 0x4C */ f32 unk_4C; /* 2 functions */
+    /* 0x50 */ f32 unk_50; /* 2 functions */
+    /* 0x54 */ f32 unk_54; /* 2 functions */
+    /* 0x58 */ u8 unk_58[0x4];
+    /* 0x5C */ f32 unk_5C; /* 1 function */
+    /* 0x60 */ f32 unk_60; /* 1 function */
+    /* 0x64 */ f32 unk_64; /* 1 function */
+    /* 0x68 */ f32 unk_68; /* 1 function */
+    /* 0x6C */ f32 unk_6C; /* 1 function */
+    /* 0x70 */ f32 unk_70; /* 1 function */
+    /* 0x74 */ f32 unk_74; /* 1 function */
+    /* 0x78 */ f32 unk_78; /* 1 function */
+    /* 0x7C */ f32 unk_7C; /* 1 function */
+    /* 0x80 */ s32 unk_80; /* 1 function */
+    /* 0x84 */ s32 unk_84; /* 1 function */
+    /* 0x88 */ s32 unk_88; /* 1 function */
+    /* 0x8C */ u8 unk_8C[0x4];
+    /* 0x90 */ s32 unk_90; /* 3 functions */
+    /* 0x94 */ u8 unk_94[0xC];
+    /* 0xA0 */ s32 unk_A0; /* 1 function */
+    /* 0xA4 */ u8 unk_A4[0x8];
+    /* 0xAC */ s32 unk_AC; /* 1 function */
+    /* 0xB0 */ u8 unk_B0[0x28];
+    /* 0xD8 */ struct S_doubleObjectBoundingRadius_arg1_D8 *unk_D8; /* 1 function */
+    /* 0xDC */ u8 unk_DC[0x4];
+    /* 0xE0 */ s32 unk_E0; /* 1 function */
+    /* 0xE4 */ u8 unk_E4[0x18];
+    /* 0xFC */ s32 unk_FC; /* 1 function */
+    /* 0x100 */ f32 unk_100; /* 1 function */
+    /* 0x104 */ u8 unk_104[0x28];
+    /* 0x12C */ f32 unk_12C; /* 1 function */
+    /* 0x130 */ f32 unk_130; /* 1 function */
+    /* 0x134 */ f32 unk_134; /* 1 function */
+    /* 0x138 */ f32 unk_138; /* 1 function */
+    /* 0x13C */ f32 unk_13C; /* 1 function */
+    /* 0x140 */ f32 unk_140; /* 1 function */
+    /* 0x144 */ f32 unk_144; /* 1 function */
+    /* 0x148 */ f32 unk_148; /* 1 function */
+    /* 0x14C */ f32 unk_14C; /* 1 function */
+    /* 0x150 */ s32 unk_150; /* 1 function */
+    /* 0x154 */ s32 unk_154; /* 1 function */
+    /* 0x158 */ s32 unk_158; /* 1 function */
+    /* 0x15C */ u8 unk_15C[0x4];
+    /* 0x160 */ s32 unk_160; /* 1 function */
+    /* 0x164 */ u8 unk_164[0xC];
+    /* 0x170 */ s32 unk_170; /* 1 function */
+} S_doubleObjectBoundingRadius_arg1; /* at least 0x174 bytes */
 ```
 
 ```c
@@ -2405,6 +2540,28 @@ typedef struct S_updateTrackPoint_arg1 {
     /* 0x24C */ struct S_updateTrackPoint_arg1_24C *unk_24C; /* 2 functions */
     /* 0x250 */ struct S_updateTrackPoint_arg1_250 *unk_250; /* 2 functions */
 } S_updateTrackPoint_arg1; /* at least 0x254 bytes */
+```
+
+```c
+typedef struct S_setCameraLookAt_arg0 {
+    /* 0x00 */ struct S_setCameraLookAt_arg0_0 *unk_00; /* 5 functions */
+    /* 0x04 */ f32 unk_04; /* 5 functions */
+    /* 0x08 */ f32 unk_08; /* 1 function */
+    /* 0x0C */ f32 unk_0C; /* 4 functions */
+    /* 0x10 */ f32 unk_10; /* 4 functions */
+    /* 0x14 */ f32 unk_14; /* 1 function */
+    /* 0x18 */ f32 unk_18; /* 1 function */
+    /* 0x1C */ u8 unk_1C[0x8];
+    /* 0x24 */ s32 unk_24; /* 3 functions */
+    /* 0x28 */ s32 unk_28; /* 2 functions */
+    /* 0x2C */ s32 unk_2C; /* 7 functions */
+    /* 0x30 */ u8 unk_30[0xDC];
+    /* 0x10C */ s32 unk_10C; /* 1 function */
+    /* 0x110 */ s32 unk_110; /* 1 function */
+    /* 0x114 */ s32 unk_114; /* 1 function */
+    /* 0x118 */ s32 unk_118; /* 1 function */
+    /* 0x11C */ struct S_setCameraLookAt_arg0_11C *unk_11C; /* 4 functions */
+} S_setCameraLookAt_arg0; /* at least 0x120 bytes */
 ```
 
 ```c
@@ -2637,6 +2794,39 @@ typedef struct S_runCodeEntryScreen_arg0 {
 ```
 
 ```c
+typedef struct S_initLayoutElement_arg1 {
+    /* 0x00 */ u8 unk_00[0x20];
+    /* 0x20 */ s16 unk_20; /* 1 function */
+    /* 0x22 */ u8 unk_22[0x2];
+    /* 0x24 */ s32 unk_24; /* 1 function */
+    /* 0x28 */ s16 unk_28; /* 1 function */
+    /* 0x2A */ u8 unk_2A[0x2];
+    /* 0x2C */ s32 unk_2C; /* 1 function */
+    /* 0x30 */ s16 unk_30; /* 1 function */
+    /* 0x32 */ u8 unk_32[0x2];
+    /* 0x34 */ s32 unk_34; /* 1 function */
+    /* 0x38 */ u8 unk_38[0x8];
+    /* 0x40 */ s16 unk_40; /* 1 function */
+    /* 0x42 */ u8 unk_42[0x2];
+    /* 0x44 */ s32 unk_44; /* 1 function */
+    /* 0x48 */ u8 unk_48[0x8];
+    /* 0x50 */ s16 unk_50; /* 1 function */
+    /* 0x52 */ u8 unk_52[0x2];
+    /* 0x54 */ s32 unk_54; /* 1 function */
+    /* 0x58 */ u8 unk_58[0x8];
+    /* 0x60 */ s16 unk_60; /* 1 function */
+    /* 0x62 */ u8 unk_62[0x2];
+    /* 0x64 */ s32 unk_64; /* 1 function */
+    /* 0x68 */ u8 unk_68[0x8];
+    /* 0x70 */ s16 unk_70; /* 1 function */
+    /* 0x72 */ u8 unk_72[0x2];
+    /* 0x74 */ s32 unk_74; /* 1 function */
+    /* 0x78 */ u8 unk_78[0xB4];
+    /* 0x12C */ struct S_initLayoutElement_arg1_12C *unk_12C; /* 9 functions */
+} S_initLayoutElement_arg1; /* at least 0x130 bytes */
+```
+
+```c
 typedef struct S_OBJECT_READER_VTABLE {
     /* 0x00 */ u8 unk_00[0x38];
     /* 0x38 */ s16 unk_38; /* 1 function */
@@ -2814,6 +3004,45 @@ typedef struct S_buildMeshDisplayList_arg1 {
     /* 0x19F8 */ s32 unk_19F8; /* 5 functions */
     /* 0x19FC */ s32 unk_19FC; /* 2 functions */
 } S_buildMeshDisplayList_arg1; /* at least 0x1A00 bytes */
+```
+
+```c
+typedef struct S_func_801084A4_arg0 {
+    /* 0x00 */ struct S_func_801084A4_arg0_0 *unk_00; /* 9 functions */
+    /* 0x04 */ struct S_func_801084A4_arg0_4 *unk_04; /* 2 functions */
+    /* 0x08 */ struct S_func_801084A4_arg0_8 *unk_08; /* 1 function */
+    /* 0x0C */ u8 unk_0C[0x8];
+    /* 0x14 */ struct S_func_801084A4_arg0_14 *unk_14; /* 12 functions */
+    /* 0x18 */ s32 unk_18; /* 2 functions */
+    /* 0x1C */ u8 unk_1C[0x4B4];
+    /* 0x4D0 */ struct S_func_801084A4_arg0_4D0 *unk_4D0; /* 1 function */
+    /* 0x4D4 */ s32 unk_4D4; /* 1 function */
+    /* 0x4D8 */ u8 unk_4D8[0x1D0];
+    /* 0x6A8 */ struct S_func_801084A4_arg0_6A8 *unk_6A8; /* 1 function */
+    /* 0x6AC */ struct S_func_801084A4_arg0_6AC *unk_6AC; /* 1 function */
+    /* 0x6B0 */ s32 unk_6B0; /* 1 function */
+    /* 0x6B4 */ s32 unk_6B4; /* 1 function */
+    /* 0x6B8 */ s32 unk_6B8; /* 1 function */
+    /* 0x6BC */ s32 unk_6BC; /* 1 function */
+    /* 0x6C0 */ s32 unk_6C0; /* 1 function */
+    /* 0x6C4 */ u8 unk_6C4[0x198C];
+    /* 0x2050 */ s32 unk_2050; /* 1 function */
+    /* 0x2054 */ u8 unk_2054[0x82C];
+    /* 0x2880 */ s32 unk_2880; /* 1 function */
+    /* 0x2884 */ u8 unk_2884[0x21C];
+    /* 0x2AA0 */ struct S_func_80110FD0_arg1 *unk_2AA0; /* 2 functions */
+    /* 0x2AA4 */ struct S_func_80110FD0_arg1 *unk_2AA4; /* 1 function */
+    /* 0x2AA8 */ struct S_func_801084A4_arg0_2AA8 *unk_2AA8; /* 1 function */
+    /* 0x2AAC */ u8 unk_2AAC[0x854];
+    /* 0x3300 */ s32 unk_3300; /* 1 function */
+    /* 0x3304 */ s32 unk_3304; /* 1 function */
+    /* 0x3308 */ u8 unk_3308[0x4];
+    /* 0x330C */ s32 unk_330C; /* 2 functions */
+    /* 0x3310 */ u8 unk_3310[0x1C];
+    /* 0x332C */ s32 unk_332C; /* 1 function */
+    /* 0x3330 */ u8 unk_3330[0x24];
+    /* 0x3354 */ s32 unk_3354; /* 1 function */
+} S_func_801084A4_arg0; /* at least 0x3358 bytes */
 ```
 
 ```c
@@ -3006,126 +3235,6 @@ typedef struct S_func_801204A0_arg1 {
 ```
 
 ```c
-typedef struct S_doubleObjectBoundingRadius_arg1 {
-    /* 0x00 */ f32 unk_00; /* 1 function */
-    /* 0x04 */ f32 unk_04; /* 1 function */
-    /* 0x08 */ f32 unk_08; /* 1 function */
-    /* 0x0C */ s32 unk_0C; /* 1 function */
-    /* 0x10 */ s32 unk_10; /* 2 functions */
-    /* 0x14 */ s32 unk_14; /* 2 functions */
-    /* 0x18 */ s32 unk_18; /* 2 functions */
-    /* 0x1C */ s32 unk_1C; /* 2 functions */
-    /* 0x20 */ f32 unk_20; /* 2 functions */
-    /* 0x24 */ f32 unk_24; /* 2 functions */
-    /* 0x28 */ f32 unk_28; /* 2 functions */
-    /* 0x2C */ s32 unk_2C; /* 6 functions */
-    /* 0x30 */ f32 unk_30; /* 3 functions */
-    /* 0x34 */ u8 unk_34[0xC];
-    /* 0x40 */ f32 unk_40; /* 1 function */
-    /* 0x44 */ u8 unk_44[0x8];
-    /* 0x4C */ f32 unk_4C; /* 2 functions */
-    /* 0x50 */ f32 unk_50; /* 2 functions */
-    /* 0x54 */ f32 unk_54; /* 2 functions */
-    /* 0x58 */ u8 unk_58[0x4];
-    /* 0x5C */ f32 unk_5C; /* 1 function */
-    /* 0x60 */ f32 unk_60; /* 1 function */
-    /* 0x64 */ f32 unk_64; /* 1 function */
-    /* 0x68 */ f32 unk_68; /* 1 function */
-    /* 0x6C */ f32 unk_6C; /* 1 function */
-    /* 0x70 */ f32 unk_70; /* 1 function */
-    /* 0x74 */ f32 unk_74; /* 1 function */
-    /* 0x78 */ f32 unk_78; /* 1 function */
-    /* 0x7C */ f32 unk_7C; /* 1 function */
-    /* 0x80 */ s32 unk_80; /* 1 function */
-    /* 0x84 */ s32 unk_84; /* 1 function */
-    /* 0x88 */ s32 unk_88; /* 1 function */
-    /* 0x8C */ u8 unk_8C[0x4];
-    /* 0x90 */ s32 unk_90; /* 3 functions */
-    /* 0x94 */ u8 unk_94[0xC];
-    /* 0xA0 */ s32 unk_A0; /* 1 function */
-    /* 0xA4 */ u8 unk_A4[0x8];
-    /* 0xAC */ s32 unk_AC; /* 1 function */
-    /* 0xB0 */ u8 unk_B0[0x4C];
-    /* 0xFC */ s32 unk_FC; /* 1 function */
-    /* 0x100 */ f32 unk_100; /* 1 function */
-    /* 0x104 */ u8 unk_104[0x28];
-    /* 0x12C */ f32 unk_12C; /* 1 function */
-    /* 0x130 */ f32 unk_130; /* 1 function */
-    /* 0x134 */ f32 unk_134; /* 1 function */
-    /* 0x138 */ f32 unk_138; /* 1 function */
-    /* 0x13C */ f32 unk_13C; /* 1 function */
-    /* 0x140 */ f32 unk_140; /* 1 function */
-    /* 0x144 */ f32 unk_144; /* 1 function */
-    /* 0x148 */ f32 unk_148; /* 1 function */
-    /* 0x14C */ f32 unk_14C; /* 1 function */
-    /* 0x150 */ s32 unk_150; /* 1 function */
-    /* 0x154 */ s32 unk_154; /* 1 function */
-    /* 0x158 */ s32 unk_158; /* 1 function */
-    /* 0x15C */ u8 unk_15C[0x4];
-    /* 0x160 */ s32 unk_160; /* 1 function */
-    /* 0x164 */ u8 unk_164[0xC];
-    /* 0x170 */ s32 unk_170; /* 1 function */
-} S_doubleObjectBoundingRadius_arg1; /* at least 0x174 bytes */
-```
-
-```c
-typedef struct S_destroyObjectSlot_arg0 {
-    /* 0x00 */ struct S_destroyObjectSlot_arg0_0 *unk_00; /* 4 functions */
-    /* 0x04 */ struct S_destroyObjectSlot_arg0_4 *unk_04; /* 4 functions */
-    /* 0x08 */ s32 unk_08; /* 2 functions */
-    /* 0x0C */ s32 unk_0C; /* 2 functions */
-    /* 0x10 */ struct S_destroyObjectSlot_arg0_10 *unk_10; /* 6 functions */
-    /* 0x14 */ s32 unk_14; /* 2 functions */
-    /* 0x18 */ s32 unk_18; /* 2 functions */
-    /* 0x1C */ s32 unk_1C; /* 1 function */
-    /* 0x20 */ f32 unk_20; /* 1 function */
-    /* 0x24 */ s32 unk_24; /* 1 function */
-    /* 0x28 */ s32 unk_28; /* 1 function */
-    /* 0x2C */ s32 unk_2C; /* 1 function */
-    /* 0x30 */ s32 unk_30; /* 1 function */
-    /* 0x34 */ s32 unk_34; /* 1 function */
-    /* 0x38 */ s32 unk_38; /* 1 function */
-    /* 0x3C */ f32 unk_3C; /* 1 function */
-    /* 0x40 */ s32 unk_40; /* 1 function */
-    /* 0x44 */ s32 unk_44; /* 1 function */
-    /* 0x48 */ u8 unk_48[0x14];
-    /* 0x5C */ s32 unk_5C; /* 1 function */
-    /* 0x60 */ s32 unk_60; /* 1 function */
-    /* 0x64 */ s32 unk_64; /* 1 function */
-    /* 0x68 */ s32 unk_68; /* 1 function */
-    /* 0x6C */ s32 unk_6C; /* 1 function */
-    /* 0x70 */ u8 unk_70[0x1AC];
-    /* 0x21C */ s32 unk_21C; /* 2 functions */
-    /* 0x220 */ u8 unk_220[0x144];
-    /* 0x364 */ s32 unk_364; /* 1 function */
-    /* 0x368 */ u8 unk_368[0x4];
-    /* 0x36C */ s32 unk_36C; /* 1 function */
-    /* 0x370 */ s32 unk_370; /* 1 function */
-    /* 0x374 */ s32 unk_374; /* 1 function */
-    /* 0x378 */ s32 unk_378; /* 1 function */
-    /* 0x37C */ s32 unk_37C; /* 1 function */
-    /* 0x380 */ s32 unk_380; /* 1 function */
-    /* 0x384 */ s32 unk_384; /* 1 function */
-    /* 0x388 */ s32 unk_388; /* 1 function */
-    /* 0x38C */ s32 unk_38C; /* 1 function */
-    /* 0x390 */ u8 unk_390[0x318];
-    /* 0x6A8 */ s32 unk_6A8; /* 1 function */
-    /* 0x6AC */ s32 unk_6AC; /* 1 function */
-    /* 0x6B0 */ u8 unk_6B0[0x2698];
-    /* 0x2D48 */ s32 unk_2D48; /* 1 function */
-    /* 0x2D4C */ u8 unk_2D4C[0x8];
-    /* 0x2D54 */ s32 unk_2D54; /* 1 function */
-    /* 0x2D58 */ s16 unk_2D58; /* 1 function */
-    /* 0x2D5A */ s16 unk_2D5A; /* 1 function */
-    /* 0x2D5C */ s16 unk_2D5C; /* 1 function */
-    /* 0x2D5E */ u8 unk_2D5E[0x202];
-    /* 0x2F60 */ s32 unk_2F60; /* 1 function */
-    /* 0x2F64 */ u8 unk_2F64[0x3F0];
-    /* 0x3354 */ s32 unk_3354; /* 1 function */
-} S_destroyObjectSlot_arg0; /* at least 0x3358 bytes */
-```
-
-```c
 typedef struct S_func_80112D40_arg0 {
     /* 0x00 */ s32 unk_00; /* 5 functions */
     /* 0x04 */ u8 unk_04[0x38];
@@ -3183,45 +3292,25 @@ typedef struct S_func_80112D40_arg0 {
 ```
 
 ```c
-typedef struct S_D_800CCA50 {
-    /* 0x00 */ s32 unk_00; /* 2 functions */
-    /* 0x04 */ s32 unk_04; /* 1 function */
-    /* 0x08 */ s16 unk_08; /* 1 function */
-    /* 0x0A */ u8 unk_0A[0x6E];
-    /* 0x78 */ s16 unk_78; /* 1 function */
-    /* 0x7A */ u8 unk_7A[0x2];
-    /* 0x7C */ s32 unk_7C; /* 1 function */
-    /* 0x80 */ u8 unk_80[0x10];
-    /* 0x90 */ s16 unk_90; /* 5 functions */
-    /* 0x92 */ u8 unk_92[0x2];
-    /* 0x94 */ s32 unk_94; /* 5 functions */
-    /* 0x98 */ u8 unk_98[0x60];
-    /* 0xF8 */ s16 unk_F8; /* 1 function */
-    /* 0xFA */ u8 unk_FA[0x2];
-    /* 0xFC */ s32 unk_FC; /* 1 function */
-    /* 0x100 */ u8 unk_100[0x8];
-    /* 0x108 */ s16 unk_108; /* 2 functions */
-    /* 0x10A */ u8 unk_10A[0x2];
-    /* 0x10C */ s32 unk_10C; /* 2 functions */
-    /* 0x110 */ s16 unk_110; /* 1 function */
-    /* 0x112 */ u8 unk_112[0x2];
-    /* 0x114 */ s32 unk_114; /* 1 function */
-    /* 0x118 */ s16 unk_118; /* 1 function */
-    /* 0x11A */ u8 unk_11A[0x2];
-    /* 0x11C */ s32 unk_11C; /* 1 function */
-    /* 0x120 */ u8 unk_120[0x20];
-    /* 0x140 */ s16 unk_140; /* 1 function */
-    /* 0x142 */ u8 unk_142[0x2];
-    /* 0x144 */ s32 unk_144; /* 1 function */
-    /* 0x148 */ u8 unk_148[0x360];
-    /* 0x4A8 */ struct S_D_800CCA50_4A8 *unk_4A8; /* 1 function */
-    /* 0x4AC */ u8 unk_4AC[0x4];
-    /* 0x4B0 */ s32 unk_4B0; /* 1 function */
-    /* 0x4B4 */ u8 unk_4B4[0x1A20];
-    /* 0x1ED4 */ s32 unk_1ED4; /* 1 function */
-    /* 0x1ED8 */ u8 unk_1ED8[0x4A4];
-    /* 0x237C */ s32 unk_237C; /* 1 function */
-} S_D_800CCA50; /* at least 0x2380 bytes */
+typedef struct S_func_801227D0_arg0 {
+    /* 0x00 */ s32 unk_00; /* 5 functions */
+    /* 0x04 */ s32 unk_04; /* 2 functions */
+    /* 0x08 */ u8 unk_08[0x28];
+    /* 0x30 */ f32 unk_30; /* 1 function */
+    /* 0x34 */ s32 unk_34; /* 2 functions */
+    /* 0x38 */ s32 unk_38; /* 2 functions */
+    /* 0x3C */ s32 unk_3C; /* 3 functions */
+    /* 0x40 */ s32 unk_40; /* 1 function */
+    /* 0x44 */ s32 unk_44; /* 2 functions */
+    /* 0x48 */ s32 unk_48; /* 2 functions */
+    /* 0x4C */ s32 unk_4C; /* 2 functions */
+    /* 0x50 */ s32 unk_50; /* 1 function */
+    /* 0x54 */ s32 unk_54; /* 1 function */
+    /* 0x58 */ s32 unk_58; /* 1 function */
+    /* 0x5C */ s32 unk_5C; /* 1 function */
+    /* 0x60 */ s32 unk_60; /* 4 functions */
+    /* 0x64 */ s8 unk_64; /* 3 functions */
+} S_func_801227D0_arg0; /* at least 0x65 bytes */
 ```
 
 ```c
@@ -3433,8 +3522,8 @@ typedef struct S_initVtblObject_arg0 {
     /* 0x140 */ struct S_dispatchEntryEvent_arg2 *unk_140; /* 3 functions */
     /* 0x144 */ s32 unk_144; /* 2 functions */
     /* 0x148 */ s32 unk_148; /* 1 function */
-    /* 0x14C */ s32 unk_14C; /* 2 functions */
-    /* 0x150 */ s32 unk_150; /* 1 function */
+    /* 0x14C */ struct S_initRecordEntryPool_arg1 *unk_14C; /* 2 functions */
+    /* 0x150 */ struct S_initRecordEntryPool_arg1 *unk_150; /* 1 function */
     /* 0x154 */ struct S_func_8010FB54_ret *unk_154; /* 2 functions */
     /* 0x158 */ s32 unk_158; /* 1 function */
     /* 0x15C */ u8 unk_15C[0x10];
@@ -3530,26 +3619,6 @@ typedef struct S_D_8009C070 {
     /* 0x34 */ s16 unk_34; /* 1 function */
     /* 0x36 */ u16 unk_36; /* 2 functions */
 } S_D_8009C070; /* at least 0x38 bytes */
-```
-
-```c
-typedef struct S_setCameraLookAt_arg0 {
-    /* 0x00 */ struct S_setCameraLookAt_arg0_0 *unk_00; /* 3 functions */
-    /* 0x04 */ f32 unk_04; /* 3 functions */
-    /* 0x08 */ f32 unk_08; /* 1 function */
-    /* 0x0C */ f32 unk_0C; /* 3 functions */
-    /* 0x10 */ f32 unk_10; /* 3 functions */
-    /* 0x14 */ f32 unk_14; /* 1 function */
-    /* 0x18 */ f32 unk_18; /* 1 function */
-    /* 0x1C */ u8 unk_1C[0x10];
-    /* 0x2C */ s32 unk_2C; /* 5 functions */
-    /* 0x30 */ u8 unk_30[0xDC];
-    /* 0x10C */ s32 unk_10C; /* 1 function */
-    /* 0x110 */ s32 unk_110; /* 1 function */
-    /* 0x114 */ s32 unk_114; /* 1 function */
-    /* 0x118 */ s32 unk_118; /* 1 function */
-    /* 0x11C */ struct S_setCameraLookAt_arg0_11C *unk_11C; /* 4 functions */
-} S_setCameraLookAt_arg0; /* at least 0x120 bytes */
 ```
 
 ```c
@@ -3769,6 +3838,44 @@ typedef struct S_fileParserIoError_arg0 {
 ```
 
 ```c
+typedef struct S_D_800CCA50 {
+    /* 0x00 */ s32 unk_00; /* 2 functions */
+    /* 0x04 */ s32 unk_04; /* 1 function */
+    /* 0x08 */ s16 unk_08; /* 1 function */
+    /* 0x0A */ u8 unk_0A[0x86];
+    /* 0x90 */ s16 unk_90; /* 3 functions */
+    /* 0x92 */ u8 unk_92[0x2];
+    /* 0x94 */ s32 unk_94; /* 3 functions */
+    /* 0x98 */ u8 unk_98[0x60];
+    /* 0xF8 */ s16 unk_F8; /* 1 function */
+    /* 0xFA */ u8 unk_FA[0x2];
+    /* 0xFC */ s32 unk_FC; /* 1 function */
+    /* 0x100 */ u8 unk_100[0x8];
+    /* 0x108 */ s16 unk_108; /* 2 functions */
+    /* 0x10A */ u8 unk_10A[0x2];
+    /* 0x10C */ s32 unk_10C; /* 2 functions */
+    /* 0x110 */ s16 unk_110; /* 1 function */
+    /* 0x112 */ u8 unk_112[0x2];
+    /* 0x114 */ s32 unk_114; /* 1 function */
+    /* 0x118 */ s16 unk_118; /* 1 function */
+    /* 0x11A */ u8 unk_11A[0x2];
+    /* 0x11C */ s32 unk_11C; /* 1 function */
+    /* 0x120 */ u8 unk_120[0x20];
+    /* 0x140 */ s16 unk_140; /* 1 function */
+    /* 0x142 */ u8 unk_142[0x2];
+    /* 0x144 */ s32 unk_144; /* 1 function */
+    /* 0x148 */ u8 unk_148[0x360];
+    /* 0x4A8 */ struct S_D_800CCA50_4A8 *unk_4A8; /* 1 function */
+    /* 0x4AC */ u8 unk_4AC[0x4];
+    /* 0x4B0 */ s32 unk_4B0; /* 1 function */
+    /* 0x4B4 */ u8 unk_4B4[0x1A20];
+    /* 0x1ED4 */ s32 unk_1ED4; /* 1 function */
+    /* 0x1ED8 */ u8 unk_1ED8[0x4A4];
+    /* 0x237C */ s32 unk_237C; /* 1 function */
+} S_D_800CCA50; /* at least 0x2380 bytes */
+```
+
+```c
 typedef struct S_spawnListRow_arg0 {
     /* 0x00 */ u8 unk_00[0x4];
     /* 0x04 */ struct S_appendMenuEntry_arg1 *unk_04; /* 4 functions */
@@ -3809,28 +3916,6 @@ typedef struct S_D_800310D0 {
     /* 0x2A */ u8 unk_2A[0x2];
     /* 0x2C */ s32 unk_2C; /* 1 function */
 } S_D_800310D0; /* at least 0x30 bytes */
-```
-
-```c
-typedef struct S_updateTimedPulse_arg0_4 {
-    /* 0x00 */ s32 unk_00; /* 1 function */
-    /* 0x04 */ struct S_type19742 *unk_04; /* 1 function */
-    /* 0x08 */ u8 unk_08[0x8];
-    /* 0x10 */ f32 unk_10; /* 1 function */
-    /* 0x14 */ u8 unk_14[0xE];
-    /* 0x22 */ u16 unk_22; /* 2 functions */
-    /* 0x24 */ s32 unk_24; /* 1 function */
-    /* 0x28 */ u8 unk_28[0xDC];
-    /* 0x104 */ s32 unk_104; /* 2 functions */
-    /* 0x108 */ u8 unk_108[0x5A];
-    /* 0x162 */ s8 unk_162; /* 1 function */
-    /* 0x163 */ u8 unk_163[0x1CD];
-    /* 0x330 */ s32 unk_330; /* 9 functions */
-    /* 0x334 */ u8 unk_334[0x1A];
-    /* 0x34E */ u8 unk_34E; /* 1 function */
-    /* 0x34F */ u8 unk_34F[0x4D];
-    /* 0x39C */ s32 unk_39C; /* 1 function */
-} S_updateTimedPulse_arg0_4; /* at least 0x3A0 bytes */
 ```
 
 ```c
@@ -4054,47 +4139,6 @@ typedef struct S_copyObjectRotation_arg0 {
 ```
 
 ```c
-typedef struct S_func_8013083C_arg1 {
-    /* 0x00 */ u8 unk_00[0x24];
-    /* 0x24 */ struct S_func_8013083C_arg1_24 *unk_24; /* 9 functions */
-    /* 0x28 */ f32 unk_28; /* 2 functions */
-    /* 0x2C */ f32 unk_2C; /* 2 functions */
-    /* 0x30 */ f32 unk_30; /* 2 functions */
-    /* 0x34 */ f32 unk_34; /* 2 functions */
-    /* 0x38 */ f32 unk_38; /* 2 functions */
-    /* 0x3C */ f32 unk_3C; /* 2 functions */
-    /* 0x40 */ f32 unk_40; /* 2 functions */
-    /* 0x44 */ f32 unk_44; /* 2 functions */
-    /* 0x48 */ f32 unk_48; /* 2 functions */
-    /* 0x4C */ s32 unk_4C; /* 1 function */
-    /* 0x50 */ s32 unk_50; /* 1 function */
-    /* 0x54 */ s32 unk_54; /* 1 function */
-    /* 0x58 */ u8 unk_58[0x60];
-    /* 0xB8 */ s32 unk_B8; /* 1 function */
-} S_func_8013083C_arg1; /* at least 0xBC bytes */
-```
-
-```c
-typedef struct S_func_801227D0_arg0 {
-    /* 0x00 */ s32 unk_00; /* 5 functions */
-    /* 0x04 */ s32 unk_04; /* 2 functions */
-    /* 0x08 */ u8 unk_08[0x28];
-    /* 0x30 */ f32 unk_30; /* 1 function */
-    /* 0x34 */ s32 unk_34; /* 2 functions */
-    /* 0x38 */ s32 unk_38; /* 2 functions */
-    /* 0x3C */ s32 unk_3C; /* 3 functions */
-    /* 0x40 */ s32 unk_40; /* 1 function */
-    /* 0x44 */ s32 unk_44; /* 2 functions */
-    /* 0x48 */ s32 unk_48; /* 1 function */
-    /* 0x4C */ s32 unk_4C; /* 2 functions */
-    /* 0x50 */ s32 unk_50; /* 1 function */
-    /* 0x54 */ u8 unk_54[0xC];
-    /* 0x60 */ s32 unk_60; /* 3 functions */
-    /* 0x64 */ s8 unk_64; /* 3 functions */
-} S_func_801227D0_arg0; /* at least 0x65 bytes */
-```
-
-```c
 typedef struct S_activateNodeAt_arg0 {
     /* 0x00 */ s32 unk_00; /* 2 functions */
     /* 0x04 */ u8 unk_04[0x18];
@@ -4165,6 +4209,41 @@ typedef struct S_D_800CB650 {
     /* 0xA2 */ u8 unk_A2[0x2];
     /* 0xA4 */ s32 unk_A4; /* 9 functions */
 } S_D_800CB650; /* at least 0xA8 bytes */
+```
+
+```c
+typedef struct S_updateSelectedEntry_arg0 {
+    /* 0x00 */ struct S_updateSelectedEntry_arg0_0 *unk_00; /* 2 functions */
+    /* 0x04 */ u8 unk_04[0x280];
+    /* 0x284 */ struct S_updateSelectedEntry_arg0_284 *unk_284; /* 1 function */
+    /* 0x288 */ u8 unk_288[0xCC];
+    /* 0x354 */ struct S_updateSelectedEntry_arg0_354 *unk_354; /* 9 functions */
+    /* 0x358 */ u8 unk_358[0x4];
+    /* 0x35C */ s32 unk_35C; /* 1 function */
+    /* 0x360 */ u16 unk_360; /* 1 function */
+    /* 0x362 */ u8 unk_362[0x2];
+    /* 0x364 */ s32 unk_364; /* 1 function */
+    /* 0x368 */ u8 unk_368[0x2094];
+    /* 0x23FC */ s32 unk_23FC; /* 1 function */
+    /* 0x2400 */ u8 unk_2400[0x12F8];
+    /* 0x36F8 */ struct S_isEntryUnlocked_arg0 *unk_36F8; /* 6 functions */
+    /* 0x36FC */ u8 unk_36FC[0xC];
+    /* 0x3708 */ s32 unk_3708; /* 1 function */
+    /* 0x370C */ u8 unk_370C[0x34];
+    /* 0x3740 */ s32 unk_3740; /* 1 function */
+} S_updateSelectedEntry_arg0; /* at least 0x3744 bytes */
+```
+
+```c
+typedef struct S_func_8010AB60_arg1 {
+    /* 0x00 */ s8 unk_00; /* 5 functions */
+    /* 0x01 */ u8 unk_01[0x3];
+    /* 0x04 */ s8 unk_04; /* 2 functions */
+    /* 0x05 */ u8 unk_05[0x12F];
+    /* 0x134 */ f32 unk_134; /* 2 functions */
+    /* 0x138 */ u8 unk_138[0x10];
+    /* 0x148 */ struct S_func_8010AB60_arg1_148 *unk_148; /* 2 functions */
+} S_func_8010AB60_arg1; /* at least 0x14C bytes */
 ```
 
 ```c
@@ -4603,30 +4682,6 @@ typedef struct S_constructLevelState_arg0 {
 ```
 
 ```c
-typedef struct S_setupViewSlots_arg1 {
-    /* 0x00 */ u8 unk_00[0x4];
-    /* 0x04 */ s32 unk_04; /* 1 function */
-    /* 0x08 */ u8 unk_08[0x4C];
-    /* 0x54 */ struct S_setupViewSlots_arg1_54 *unk_54; /* 1 function */
-    /* 0x58 */ struct S_setupViewSlots_arg1_58 *unk_58; /* 1 function */
-    /* 0x5C */ struct S_setupViewSlots_arg1_5C *unk_5C; /* 3 functions */
-    /* 0x60 */ struct S_setupViewSlots_arg1_60 *unk_60; /* 1 function */
-    /* 0x64 */ s32 unk_64; /* 1 function */
-    /* 0x68 */ s32 unk_68; /* 1 function */
-    /* 0x6C */ s32 unk_6C; /* 1 function */
-    /* 0x70 */ u8 unk_70[0x9A8];
-    /* 0xA18 */ s32 unk_A18; /* 1 function */
-    /* 0xA1C */ u8 unk_A1C[0x2D0];
-    /* 0xCEC */ s32 unk_CEC; /* 1 function */
-    /* 0xCF0 */ u8 unk_CF0[0x14];
-    /* 0xD04 */ s32 unk_D04; /* 3 functions */
-    /* 0xD08 */ u8 unk_D08[0xA4];
-    /* 0xDAC */ struct S_setupViewSlots_arg1_DAC *unk_DAC; /* 2 functions */
-    /* 0xDB0 */ s32 unk_DB0; /* 3 functions */
-} S_setupViewSlots_arg1; /* at least 0xDB4 bytes */
-```
-
-```c
 typedef struct S_osPfsInitPak_arg1 {
     /* 0x00 */ s32 unk_00; /* 2 functions */
     /* 0x04 */ s32 unk_04; /* 6 functions */
@@ -4963,10 +5018,55 @@ typedef struct S_func_8012E9CC_arg0 {
 ```
 
 ```c
+typedef struct S_initGlobalSubsystem_arg0 {
+    /* 0x00 */ s32 unk_00; /* 1 function */
+    /* 0x04 */ struct S_initGlobalSubsystem_arg0_4 *unk_04; /* 3 functions */
+    /* 0x08 */ u8 unk_08; /* 1 function */
+    /* 0x09 */ u8 unk_09[0x13];
+    /* 0x1C */ s32 unk_1C; /* 2 functions */
+    /* 0x20 */ s16 unk_20; /* 2 functions */
+    /* 0x22 */ u16 unk_22; /* 3 functions */
+    /* 0x24 */ s32 unk_24; /* 1 function */
+    /* 0x28 */ s32 unk_28; /* 3 functions */
+    /* 0x2C */ s32 unk_2C; /* 1 function */
+    /* 0x30 */ u8 unk_30[0xC];
+    /* 0x3C */ s32 unk_3C; /* 1 function */
+    /* 0x40 */ s32 unk_40; /* 3 functions */
+    /* 0x44 */ u8 unk_44[0x4];
+    /* 0x48 */ s32 unk_48; /* 1 function */
+    /* 0x4C */ s32 unk_4C; /* 1 function */
+    /* 0x50 */ s32 unk_50; /* 1 function */
+    /* 0x54 */ u8 unk_54[0x24];
+    /* 0x78 */ struct S_initGlobalSubsystem_arg0_78 *unk_78; /* 1 function */
+    /* 0x7C */ u8 unk_7C[0x4];
+    /* 0x80 */ struct S_initGlobalSubsystem_arg0_80 *unk_80; /* 1 function */
+    /* 0x84 */ u8 unk_84[0x58];
+    /* 0xDC */ s32 unk_DC; /* 2 functions */
+    /* 0xE0 */ s32 unk_E0; /* 2 functions */
+    /* 0xE4 */ s32 unk_E4; /* 2 functions */
+    /* 0xE8 */ s16 unk_E8; /* 2 functions */
+    /* 0xEA */ u8 unk_EA[0x1A];
+    /* 0x104 */ s32 unk_104; /* 1 function */
+    /* 0x108 */ u8 unk_108[0x10];
+    /* 0x118 */ s32 unk_118; /* 1 function */
+    /* 0x11C */ u8 unk_11C[0x214];
+    /* 0x330 */ s32 unk_330; /* 2 functions */
+    /* 0x334 */ u8 unk_334[0x10FC];
+    /* 0x1430 */ s32 unk_1430; /* 1 function */
+    /* 0x1434 */ s32 unk_1434; /* 1 function */
+    /* 0x1438 */ u8 unk_1438[0x330];
+    /* 0x1768 */ s32 unk_1768; /* 1 function */
+    /* 0x176C */ u8 unk_176C[0xF80];
+    /* 0x26EC */ s32 unk_26EC; /* 1 function */
+    /* 0x26F0 */ s32 unk_26F0; /* 1 function */
+} S_initGlobalSubsystem_arg0; /* at least 0x26F4 bytes */
+```
+
+```c
 typedef struct S_setBatchSource_arg2 {
     /* 0x00 */ struct S_indexedObjectVtable *unk_00; /* 1 function */
     /* 0x04 */ struct S_setBatchSource_arg2_4 *unk_04; /* 3 functions */
-    /* 0x08 */ struct S_setBatchSource_arg1 *unk_08; /* 2 functions */
+    /* 0x08 */ struct S_initRecordEntryPool_arg1 *unk_08; /* 2 functions */
     /* 0x0C */ s32 unk_0C; /* 3 functions */
     /* 0x10 */ s32 unk_10; /* 2 functions */
     /* 0x14 */ s32 unk_14; /* 2 functions */
@@ -4982,7 +5082,7 @@ typedef struct S_setBatchSource_arg2 {
     /* 0x3C */ u8 unk_3C[0x18];
     /* 0x54 */ struct S_setBatchSource_arg2_54 *unk_54; /* 3 functions */
     /* 0x58 */ struct S_setBatchSource_arg2_58 *unk_58; /* 2 functions */
-    /* 0x5C */ struct S_setBatchSource_arg1 *unk_5C; /* 2 functions */
+    /* 0x5C */ struct S_initRecordEntryPool_arg1 *unk_5C; /* 2 functions */
     /* 0x60 */ s32 unk_60; /* 2 functions */
     /* 0x64 */ s32 unk_64; /* 2 functions */
     /* 0x68 */ f32 unk_68; /* 1 function */
@@ -5194,28 +5294,6 @@ typedef struct S_destroyAttachedObject_arg0 {
     /* 0x234 */ s32 unk_234; /* 1 function */
     /* 0x238 */ s32 unk_238; /* 1 function */
 } S_destroyAttachedObject_arg0; /* at least 0x23C bytes */
-```
-
-```c
-typedef struct S_func_8012BC24_arg0 {
-    /* 0x00 */ u8 unk_00[0x50];
-    /* 0x50 */ struct S_func_8012DCA0_arg0 *unk_50; /* 1 function */
-    /* 0x54 */ u8 unk_54[0x8];
-    /* 0x5C */ struct S_func_8012BC24_arg0_5C *unk_5C; /* 1 function */
-    /* 0x60 */ u8 unk_60[0x14];
-    /* 0x74 */ s32 unk_74; /* 1 function */
-    /* 0x78 */ u8 unk_78[0x4];
-    /* 0x7C */ struct S_func_8012058C_arg0 *unk_7C; /* 1 function */
-    /* 0x80 */ u8 unk_80[0x8];
-    /* 0x88 */ struct S_func_8012058C_arg0 *unk_88; /* 1 function */
-    /* 0x8C */ u8 unk_8C[0xC];
-    /* 0x98 */ struct S_func_8012058C_arg0 *unk_98; /* 1 function */
-    /* 0x9C */ u8 unk_9C[0x17E0];
-    /* 0x187C */ s32 unk_187C; /* 2 functions */
-    /* 0x1880 */ struct S_func_8012058C_arg0 *unk_1880; /* 3 functions */
-    /* 0x1884 */ u8 unk_1884[0x114];
-    /* 0x1998 */ s32 unk_1998; /* 4 functions */
-} S_func_8012BC24_arg0; /* at least 0x199C bytes */
 ```
 
 ```c
@@ -5463,6 +5541,40 @@ typedef struct S_func_8012F9A0_arg0 {
 ```
 
 ```c
+typedef struct S_initObjectLists_arg0 {
+    /* 0x00 */ u8 unk_00[0x10];
+    /* 0x10 */ s32 unk_10; /* 1 function */
+    /* 0x14 */ u8 unk_14[0x4];
+    /* 0x18 */ s32 unk_18; /* 1 function */
+    /* 0x1C */ u8 unk_1C[0x4];
+    /* 0x20 */ s32 unk_20; /* 1 function */
+    /* 0x24 */ u8 unk_24[0xC];
+    /* 0x30 */ s32 unk_30; /* 1 function */
+    /* 0x34 */ u8 unk_34[0x14];
+    /* 0x48 */ s32 unk_48; /* 1 function */
+    /* 0x4C */ u8 unk_4C[0x4];
+    /* 0x50 */ s32 unk_50; /* 1 function */
+    /* 0x54 */ u8 unk_54[0x4];
+    /* 0x58 */ s32 unk_58; /* 1 function */
+    /* 0x5C */ u8 unk_5C[0x4];
+    /* 0x60 */ s32 unk_60; /* 4 functions */
+    /* 0x64 */ u8 unk_64[0x4];
+    /* 0x68 */ s32 unk_68; /* 1 function */
+    /* 0x6C */ u8 unk_6C[0x2C];
+    /* 0x98 */ struct S_callObjectVectorHook_arg0 *unk_98; /* 1 function */
+    /* 0x9C */ struct S_callObjectVectorHook_arg0 *unk_9C; /* 1 function */
+    /* 0xA0 */ s32 unk_A0; /* 2 functions */
+    /* 0xA4 */ struct S_callObjectVectorHook_arg0 *unk_A4; /* 3 functions */
+    /* 0xA8 */ u8 unk_A8[0x2C];
+    /* 0xD4 */ s32 unk_D4; /* 2 functions */
+    /* 0xD8 */ u8 unk_D8[0x8];
+    /* 0xE0 */ s32 unk_E0; /* 1 function */
+    /* 0xE4 */ u8 unk_E4[0x8];
+    /* 0xEC */ struct S_initObjectLists_arg0_EC *unk_EC; /* 2 functions */
+} S_initObjectLists_arg0; /* at least 0xF0 bytes */
+```
+
+```c
 typedef struct S_isPointInTriangle_arg1 {
     /* 0x00 */ f32 unk_00; /* 3 functions */
     /* 0x04 */ f32 unk_04; /* 3 functions */
@@ -5525,7 +5637,7 @@ typedef struct S_updateRacerFrame_arg0 {
     /* 0x08 */ struct S_updateRacerFrame_arg0_8 *unk_08; /* 2 functions */
     /* 0x0C */ struct S_resetTrackState_ret *unk_0C; /* 3 functions */
     /* 0x10 */ struct S_resetTrackState_ret *unk_10; /* 3 functions */
-    /* 0x14 */ struct S_setupViewSlots_arg1 *unk_14; /* 3 functions */
+    /* 0x14 */ struct S_dispatchEntryEvent_arg2 *unk_14; /* 3 functions */
     /* 0x18 */ u8 unk_18[0xF4];
     /* 0x10C */ struct S_updateRacerFrame_arg0_10C *unk_10C; /* 1 function */
     /* 0x110 */ u8 unk_110[0xF4];
@@ -5545,9 +5657,34 @@ typedef struct S_updateRacerFrame_arg0 {
 ```
 
 ```c
+typedef struct S_func_800FBF00_arg0 {
+    /* 0x00 */ u8 unk_00[0x2];
+    /* 0x02 */ u8 unk_02; /* 2 functions */
+    /* 0x03 */ u8 unk_03[0x1];
+    /* 0x04 */ s8 unk_04; /* 1 function */
+    /* 0x05 */ s8 unk_05; /* 1 function */
+    /* 0x06 */ u8 unk_06[0xC2];
+    /* 0xC8 */ s32 unk_C8; /* 1 function */
+    /* 0xCC */ u8 unk_CC[0x2C];
+    /* 0xF8 */ f32 unk_F8; /* 1 function */
+    /* 0xFC */ f32 unk_FC; /* 1 function */
+    /* 0x100 */ u8 unk_100[0xC];
+    /* 0x10C */ f32 unk_10C; /* 2 functions */
+    /* 0x110 */ f32 unk_110; /* 2 functions */
+    /* 0x114 */ f32 unk_114; /* 2 functions */
+    /* 0x118 */ f32 unk_118; /* 1 function */
+    /* 0x11C */ u8 unk_11C[0x8];
+    /* 0x124 */ f32 unk_124; /* 1 function */
+    /* 0x128 */ f32 unk_128; /* 1 function */
+    /* 0x12C */ f32 unk_12C; /* 1 function */
+    /* 0x130 */ f32 unk_130; /* 1 function */
+} S_func_800FBF00_arg0; /* at least 0x134 bytes */
+```
+
+```c
 typedef struct S_setupMenuSlot_arg1 {
     /* 0x00 */ u8 unk_00[0x8];
-    /* 0x08 */ s32 unk_08; /* 1 function */
+    /* 0x08 */ struct S_initRecordEntryPool_arg1_5C *unk_08; /* 1 function */
     /* 0x0C */ u8 unk_0C[0x2C];
     /* 0x38 */ s32 unk_38; /* 1 function */
     /* 0x3C */ struct S_setupMenuSlot_arg1_3C *unk_3C; /* 1 function */
@@ -5557,7 +5694,7 @@ typedef struct S_setupMenuSlot_arg1 {
     /* 0x60 */ f32 unk_60; /* 1 function */
     /* 0x64 */ f32 unk_64; /* 1 function */
     /* 0x68 */ f32 unk_68; /* 1 function */
-    /* 0x6C */ s32 unk_6C; /* 1 function */
+    /* 0x6C */ struct S_initLayoutElement_arg1 *unk_6C; /* 1 function */
     /* 0x70 */ f32 unk_70; /* 1 function */
     /* 0x74 */ struct S_splitAlignedQuads_arg0 *unk_74; /* 2 functions */
     /* 0x78 */ struct S_getPartNameValue_arg0 *unk_78; /* 2 functions */
@@ -5612,27 +5749,6 @@ typedef struct S_bindPanelLayoutItems_arg1 {
     /* 0xB0 */ s32 unk_B0; /* 1 function */
     /* 0xB4 */ s32 unk_B4; /* 1 function */
 } S_bindPanelLayoutItems_arg1; /* at least 0xB8 bytes */
-```
-
-```c
-typedef struct S_func_8012058C_arg0 {
-    /* 0x00 */ u8 unk_00[0x4];
-    /* 0x04 */ s32 unk_04; /* 3 functions */
-    /* 0x08 */ s32 unk_08; /* 3 functions */
-    /* 0x0C */ struct S_func_8012058C_arg0 *unk_0C; /* 3 functions */
-    /* 0x10 */ s32 unk_10; /* 1 function */
-    /* 0x14 */ s32 unk_14; /* 4 functions */
-    /* 0x18 */ struct S_func_8012C634_ret *unk_18; /* 1 function */
-    /* 0x1C */ struct S_func_8012058C_arg0_1C *unk_1C; /* 2 functions */
-    /* 0x20 */ struct S_func_80101D04_arg1 *unk_20; /* 1 function */
-    /* 0x24 */ struct S_func_8012CEC0_arg0 *unk_24; /* 2 functions */
-    /* 0x28 */ struct S_func_80101D04_arg1 *unk_28; /* 3 functions */
-    /* 0x2C */ s32 unk_2C; /* 1 function */
-    /* 0x30 */ u8 unk_30[0xA8];
-    /* 0xD8 */ struct S_func_8012058C_arg0_D8 *unk_D8; /* 1 function */
-    /* 0xDC */ u8 unk_DC[0x4];
-    /* 0xE0 */ s32 unk_E0; /* 1 function */
-} S_func_8012058C_arg0; /* at least 0xE4 bytes */
 ```
 
 ```c
@@ -6284,46 +6400,6 @@ typedef struct S_partKeyChanged_arg0 {
 ```
 
 ```c
-typedef struct S_initGlobalSubsystem_arg0 {
-    /* 0x00 */ u8 unk_00[0x4];
-    /* 0x04 */ struct S_initGlobalSubsystem_arg0_4 *unk_04; /* 2 functions */
-    /* 0x08 */ u8 unk_08; /* 1 function */
-    /* 0x09 */ u8 unk_09[0x13];
-    /* 0x1C */ s32 unk_1C; /* 1 function */
-    /* 0x20 */ s16 unk_20; /* 1 function */
-    /* 0x22 */ u16 unk_22; /* 2 functions */
-    /* 0x24 */ s32 unk_24; /* 1 function */
-    /* 0x28 */ s32 unk_28; /* 3 functions */
-    /* 0x2C */ s32 unk_2C; /* 1 function */
-    /* 0x30 */ u8 unk_30[0x10];
-    /* 0x40 */ s32 unk_40; /* 2 functions */
-    /* 0x44 */ u8 unk_44[0x4];
-    /* 0x48 */ s32 unk_48; /* 1 function */
-    /* 0x4C */ s32 unk_4C; /* 1 function */
-    /* 0x50 */ s32 unk_50; /* 1 function */
-    /* 0x54 */ u8 unk_54[0x24];
-    /* 0x78 */ struct S_initGlobalSubsystem_arg0_78 *unk_78; /* 1 function */
-    /* 0x7C */ u8 unk_7C[0x4];
-    /* 0x80 */ struct S_initGlobalSubsystem_arg0_80 *unk_80; /* 1 function */
-    /* 0x84 */ u8 unk_84[0x58];
-    /* 0xDC */ s32 unk_DC; /* 1 function */
-    /* 0xE0 */ s32 unk_E0; /* 1 function */
-    /* 0xE4 */ s32 unk_E4; /* 1 function */
-    /* 0xE8 */ s16 unk_E8; /* 1 function */
-    /* 0xEA */ u8 unk_EA[0x246];
-    /* 0x330 */ s32 unk_330; /* 1 function */
-    /* 0x334 */ u8 unk_334[0x10FC];
-    /* 0x1430 */ s32 unk_1430; /* 1 function */
-    /* 0x1434 */ s32 unk_1434; /* 1 function */
-    /* 0x1438 */ u8 unk_1438[0x330];
-    /* 0x1768 */ s32 unk_1768; /* 1 function */
-    /* 0x176C */ u8 unk_176C[0xF80];
-    /* 0x26EC */ s32 unk_26EC; /* 1 function */
-    /* 0x26F0 */ s32 unk_26F0; /* 1 function */
-} S_initGlobalSubsystem_arg0; /* at least 0x26F4 bytes */
-```
-
-```c
 typedef struct S_buildFrameDisplayList_arg0 {
     /* 0x00 */ u8 unk_00[0x8];
     /* 0x08 */ struct S_callChildSlot23_arg0 *unk_08; /* 1 function */
@@ -6626,15 +6702,15 @@ typedef struct S_func_8010A3B0_arg1 {
     /* 0x08 */ s32 unk_08; /* 1 function */
     /* 0x0C */ s32 unk_0C; /* 2 functions */
     /* 0x10 */ s32 unk_10; /* 1 function */
-    /* 0x14 */ s32 unk_14; /* 2 functions */
-    /* 0x18 */ s32 unk_18; /* 2 functions */
+    /* 0x14 */ struct S_initRecordEntryPool_arg1 *unk_14; /* 2 functions */
+    /* 0x18 */ struct S_initRecordEntryPool_arg1 *unk_18; /* 2 functions */
     /* 0x1C */ s32 unk_1C; /* 1 function */
     /* 0x20 */ s32 unk_20; /* 1 function */
     /* 0x24 */ s32 unk_24; /* 1 function */
     /* 0x28 */ s32 unk_28; /* 2 functions */
     /* 0x2C */ s32 unk_2C; /* 2 functions */
     /* 0x30 */ s32 unk_30; /* 1 function */
-    /* 0x34 */ struct S_func_800FF910_arg1 *unk_34; /* 2 functions */
+    /* 0x34 */ struct S_startImpactEffect_arg1 *unk_34; /* 2 functions */
     /* 0x38 */ s32 unk_38; /* 2 functions */
     /* 0x3C */ s32 unk_3C; /* 2 functions */
 } S_func_8010A3B0_arg1; /* at least 0x40 bytes */
@@ -6835,6 +6911,28 @@ typedef struct S_insertTopThreeEntry_arg0 {
 ```
 
 ```c
+typedef struct S_callObjectVectorHook_arg0 {
+    /* 0x00 */ u8 unk_00[0x24];
+    /* 0x24 */ struct S_callObjectVectorHook_arg0_24 *unk_24; /* 1 function */
+    /* 0x28 */ f32 unk_28; /* 1 function */
+    /* 0x2C */ f32 unk_2C; /* 1 function */
+    /* 0x30 */ f32 unk_30; /* 1 function */
+    /* 0x34 */ u8 unk_34[0xC];
+    /* 0x40 */ f32 unk_40; /* 1 function */
+    /* 0x44 */ f32 unk_44; /* 1 function */
+    /* 0x48 */ f32 unk_48; /* 1 function */
+    /* 0x4C */ u8 unk_4C[0x4];
+    /* 0x50 */ f32 unk_50; /* 1 function */
+    /* 0x54 */ u8 unk_54[0x4];
+    /* 0x58 */ struct S_mirrorCollisionModelY_arg0 *unk_58; /* 2 functions */
+    /* 0x5C */ s32 unk_5C; /* 1 function */
+    /* 0x60 */ s32 unk_60; /* 1 function */
+    /* 0x64 */ u8 unk_64[0x2C];
+    /* 0x90 */ struct S_flipMeshSigns_arg0 *unk_90; /* 1 function */
+} S_callObjectVectorHook_arg0; /* at least 0x94 bytes */
+```
+
+```c
 typedef struct S_initObjectPool_arg0 {
     /* 0x00 */ s32 unk_00; /* 2 functions */
     /* 0x04 */ s32 unk_04; /* 1 function */
@@ -6888,6 +6986,29 @@ typedef struct S_initCountedBasicObject_arg0 {
     /* 0x2C */ s32 unk_2C; /* 2 functions */
     /* 0x30 */ s32 unk_30; /* 1 function */
 } S_initCountedBasicObject_arg0; /* at least 0x34 bytes */
+```
+
+```c
+typedef struct S_updateObjectByState_arg0 {
+    /* 0x00 */ u8 unk_00[0xC];
+    /* 0x0C */ struct S_func_80111B80_arg0 *unk_0C; /* 1 function */
+    /* 0x10 */ u8 unk_10[0x10];
+    /* 0x20 */ s32 unk_20; /* 1 function */
+    /* 0x24 */ u8 unk_24[0xCBC];
+    /* 0xCE0 */ u8 unk_CE0; /* 1 function */
+    /* 0xCE1 */ u8 unk_CE1[0x3];
+    /* 0xCE4 */ s32 unk_CE4; /* 2 functions */
+    /* 0xCE8 */ s32 unk_CE8; /* 1 function */
+    /* 0xCEC */ s32 unk_CEC; /* 1 function */
+    /* 0xCF0 */ s32 unk_CF0; /* 1 function */
+    /* 0xCF4 */ u8 unk_CF4[0x10];
+    /* 0xD04 */ s32 unk_D04; /* 1 function */
+    /* 0xD08 */ u8 unk_D08[0x4];
+    /* 0xD0C */ s32 unk_D0C; /* 3 functions */
+    /* 0xD10 */ u8 unk_D10[0x6C];
+    /* 0xD7C */ s32 unk_D7C; /* 1 function */
+    /* 0xD80 */ s32 unk_D80; /* 1 function */
+} S_updateObjectByState_arg0; /* at least 0xD84 bytes */
 ```
 
 ```c
@@ -7057,6 +7178,21 @@ typedef struct S_D_8003C558 {
 ```
 
 ```c
+typedef struct S_func_8010134C_arg0 {
+    /* 0x00 */ s32 unk_00; /* 1 function */
+    /* 0x04 */ s32 unk_04; /* 1 function */
+    /* 0x08 */ s32 unk_08; /* 1 function */
+    /* 0x0C */ u8 unk_0C[0x18];
+    /* 0x24 */ s32 unk_24; /* 1 function */
+    /* 0x28 */ s32 unk_28; /* 1 function */
+    /* 0x2C */ s32 unk_2C; /* 1 function */
+    /* 0x30 */ u8 unk_30[0x18];
+    /* 0x48 */ s32 unk_48; /* 1 function */
+    /* 0x4C */ s32 unk_4C; /* 1 function */
+} S_func_8010134C_arg0; /* at least 0x50 bytes */
+```
+
+```c
 typedef struct S_D_800CD330 {
     /* 0x00 */ u8 unk_00[0x18];
     /* 0x18 */ s16 unk_18; /* 1 function */
@@ -7088,22 +7224,8 @@ typedef struct S_initListHead_arg0 {
 ```
 
 ```c
-typedef struct S_setObjectWords24And28_arg0 {
-    /* 0x00 */ struct S_setObjectWords24And28_arg0_0 *unk_00; /* 2 functions */
-    /* 0x04 */ f32 unk_04; /* 2 functions */
-    /* 0x08 */ u8 unk_08[0x4];
-    /* 0x0C */ f32 unk_0C; /* 1 function */
-    /* 0x10 */ f32 unk_10; /* 1 function */
-    /* 0x14 */ u8 unk_14[0x10];
-    /* 0x24 */ s32 unk_24; /* 3 functions */
-    /* 0x28 */ s32 unk_28; /* 2 functions */
-    /* 0x2C */ s32 unk_2C; /* 2 functions */
-} S_setObjectWords24And28_arg0; /* at least 0x30 bytes */
-```
-
-```c
 typedef struct S_destroyHandleObject_arg0 {
-    /* 0x00 */ struct S_initEntryView_arg2 *unk_00; /* 2 functions */
+    /* 0x00 */ struct S_initRecordEntryPool_arg1 *unk_00; /* 2 functions */
     /* 0x04 */ struct S_destroyHandleObject_arg0_4 *unk_04; /* 3 functions */
     /* 0x08 */ u8 unk_08[0xCC];
     /* 0xD4 */ s8 unk_D4; /* 1 function */
@@ -7129,7 +7251,7 @@ typedef struct S_copyVec3Alt_arg0 {
 
 ```c
 typedef struct S_buildSortedBatches_arg0 {
-    /* 0x00 */ struct S_setBatchSource_arg1 *unk_00; /* 4 functions */
+    /* 0x00 */ struct S_initRecordEntryPool_arg1 *unk_00; /* 4 functions */
     /* 0x04 */ struct S_buildSortedBatches_arg0_4 *unk_04; /* 1 function */
     /* 0x08 */ s32 unk_08; /* 3 functions */
     /* 0x0C */ s32 unk_0C; /* 3 functions */
@@ -8230,27 +8352,6 @@ typedef struct S_drawTileGrid_arg0 {
 ```
 
 ```c
-typedef struct S_callObjectVectorHook_arg0 {
-    /* 0x00 */ u8 unk_00[0x24];
-    /* 0x24 */ struct S_callObjectVectorHook_arg0_24 *unk_24; /* 1 function */
-    /* 0x28 */ f32 unk_28; /* 1 function */
-    /* 0x2C */ f32 unk_2C; /* 1 function */
-    /* 0x30 */ f32 unk_30; /* 1 function */
-    /* 0x34 */ u8 unk_34[0xC];
-    /* 0x40 */ f32 unk_40; /* 1 function */
-    /* 0x44 */ f32 unk_44; /* 1 function */
-    /* 0x48 */ f32 unk_48; /* 1 function */
-    /* 0x4C */ u8 unk_4C[0x4];
-    /* 0x50 */ f32 unk_50; /* 1 function */
-    /* 0x54 */ u8 unk_54[0x4];
-    /* 0x58 */ struct S_mirrorCollisionModelY_arg0 *unk_58; /* 2 functions */
-    /* 0x5C */ s32 unk_5C; /* 1 function */
-    /* 0x60 */ u8 unk_60[0x30];
-    /* 0x90 */ struct S_flipMeshSigns_arg0 *unk_90; /* 1 function */
-} S_callObjectVectorHook_arg0; /* at least 0x94 bytes */
-```
-
-```c
 typedef struct S_spawnVoice_arg0 {
     /* 0x00 */ struct S_D_800409D0 *unk_00; /* 2 functions */
     /* 0x04 */ struct S_addListItem_arg0 *unk_04; /* 3 functions */
@@ -8699,25 +8800,6 @@ typedef struct S_initEntry_arg0 {
 ```
 
 ```c
-typedef struct S_updateObjectByState_arg0 {
-    /* 0x00 */ u8 unk_00[0xC];
-    /* 0x0C */ s32 unk_0C; /* 1 function */
-    /* 0x10 */ u8 unk_10[0x10];
-    /* 0x20 */ s32 unk_20; /* 1 function */
-    /* 0x24 */ u8 unk_24[0xCBC];
-    /* 0xCE0 */ u8 unk_CE0; /* 1 function */
-    /* 0xCE1 */ u8 unk_CE1[0x3];
-    /* 0xCE4 */ s32 unk_CE4; /* 1 function */
-    /* 0xCE8 */ s32 unk_CE8; /* 1 function */
-    /* 0xCEC */ u8 unk_CEC[0x20];
-    /* 0xD0C */ s32 unk_D0C; /* 3 functions */
-    /* 0xD10 */ u8 unk_D10[0x6C];
-    /* 0xD7C */ s32 unk_D7C; /* 1 function */
-    /* 0xD80 */ s32 unk_D80; /* 1 function */
-} S_updateObjectByState_arg0; /* at least 0xD84 bytes */
-```
-
-```c
 typedef struct S_initBufferedObjectBase_arg0 {
     /* 0x00 */ s32 unk_00; /* 2 functions */
     /* 0x04 */ s32 unk_04; /* 2 functions */
@@ -8788,20 +8870,6 @@ typedef struct S_func_80101330_arg0 {
     /* 0x48 */ s32 unk_48; /* 1 function */
     /* 0x4C */ s32 unk_4C; /* 1 function */
 } S_func_80101330_arg0; /* at least 0x50 bytes */
-```
-
-```c
-typedef struct S_func_801014B8_arg0 {
-    /* 0x00 */ s32 unk_00; /* 1 function */
-    /* 0x04 */ s32 unk_04; /* 1 function */
-    /* 0x08 */ s32 unk_08; /* 1 function */
-    /* 0x0C */ u8 unk_0C[0x1C];
-    /* 0x28 */ s32 unk_28; /* 1 function */
-    /* 0x2C */ s32 unk_2C; /* 1 function */
-    /* 0x30 */ u8 unk_30[0x18];
-    /* 0x48 */ s32 unk_48; /* 1 function */
-    /* 0x4C */ s32 unk_4C; /* 1 function */
-} S_func_801014B8_arg0; /* at least 0x50 bytes */
 ```
 
 ```c
@@ -9258,7 +9326,7 @@ typedef struct S_rbRotateLeft_arg0 {
 ```c
 typedef struct S_destroyChildEntry_arg0_40 {
     /* 0x00 */ u8 unk_00[0x24];
-    /* 0x24 */ struct S_type15757 *unk_24; /* 1 function */
+    /* 0x24 */ struct S_type15761 *unk_24; /* 1 function */
     /* 0x28 */ u8 unk_28[0x5C];
     /* 0x84 */ f32 unk_84; /* 4 functions */
 } S_destroyChildEntry_arg0_40; /* at least 0x88 bytes */
@@ -9727,37 +9795,6 @@ typedef struct S_initObjectDef_arg0 {
 ```
 
 ```c
-typedef struct S_func_80105664_arg0 {
-    /* 0x00 */ u8 unk_00[0x4];
-    /* 0x04 */ struct S_func_80105664_arg0_4 *unk_04; /* 2 functions */
-    /* 0x08 */ struct S_func_80105664_arg0_8 *unk_08; /* 1 function */
-    /* 0x0C */ u8 unk_0C[0x4];
-    /* 0x10 */ struct S_func_80105664_arg0_10 *unk_10; /* 1 function */
-    /* 0x14 */ struct S_func_80105664_arg0_14 *unk_14; /* 2 functions */
-    /* 0x18 */ u8 unk_18[0x196];
-    /* 0x1AE */ u8 unk_1AE; /* 1 function */
-    /* 0x1AF */ u8 unk_1AF[0x26];
-    /* 0x1D5 */ u8 unk_1D5; /* 1 function */
-    /* 0x1D6 */ u8 unk_1D6[0x19];
-    /* 0x1EF */ u8 unk_1EF; /* 1 function */
-    /* 0x1F0 */ u8 unk_1F0[0x174];
-    /* 0x364 */ struct S_initObjectLists_arg0 *unk_364; /* 1 function */
-    /* 0x368 */ s32 unk_368; /* 1 function */
-    /* 0x36C */ struct S_initObjectLists_arg0 *unk_36C; /* 1 function */
-    /* 0x370 */ struct S_initObjectLists_arg0 *unk_370; /* 1 function */
-    /* 0x374 */ struct S_initObjectLists_arg0 *unk_374; /* 2 functions */
-    /* 0x378 */ struct S_initObjectLists_arg0 *unk_378; /* 1 function */
-    /* 0x37C */ u8 unk_37C[0x4];
-    /* 0x380 */ s32 unk_380; /* 1 function */
-    /* 0x384 */ s32 unk_384; /* 1 function */
-    /* 0x388 */ s32 unk_388; /* 1 function */
-    /* 0x38C */ s32 unk_38C; /* 1 function */
-    /* 0x390 */ u8 unk_390[0x2424];
-    /* 0x27B4 */ s32 unk_27B4; /* 1 function */
-} S_func_80105664_arg0; /* at least 0x27B8 bytes */
-```
-
-```c
 typedef struct S_resetEffectPool_arg0 {
     /* 0x00 */ struct S_copyVec3FromTable_arg0 *unk_00; /* 2 functions */
     /* 0x04 */ s32 unk_04; /* 1 function */
@@ -9804,6 +9841,29 @@ typedef struct S_resetSourceHolderFields_arg0 {
     /* 0x98 */ s32 unk_98; /* 1 function */
     /* 0x9C */ s32 unk_9C; /* 2 functions */
 } S_resetSourceHolderFields_arg0; /* at least 0xA0 bytes */
+```
+
+```c
+typedef struct S_startImpactEffect_arg1 {
+    /* 0x00 */ u8 unk_00[0x4];
+    /* 0x04 */ struct S_func_80131F58_arg0 *unk_04; /* 1 function */
+    /* 0x08 */ s32 unk_08; /* 1 function */
+    /* 0x0C */ s32 unk_0C; /* 1 function */
+    /* 0x10 */ s32 unk_10; /* 1 function */
+    /* 0x14 */ s32 unk_14; /* 1 function */
+    /* 0x18 */ s32 unk_18; /* 1 function */
+    /* 0x1C */ s32 unk_1C; /* 1 function */
+    /* 0x20 */ s32 unk_20; /* 1 function */
+    /* 0x24 */ s32 unk_24; /* 2 functions */
+    /* 0x28 */ s32 unk_28; /* 2 functions */
+    /* 0x2C */ s32 unk_2C; /* 2 functions */
+    /* 0x30 */ s32 unk_30; /* 2 functions */
+    /* 0x34 */ s32 unk_34; /* 2 functions */
+    /* 0x38 */ s32 unk_38; /* 2 functions */
+    /* 0x3C */ s32 unk_3C; /* 2 functions */
+    /* 0x40 */ s32 unk_40; /* 1 function */
+    /* 0x44 */ s32 unk_44; /* 1 function */
+} S_startImpactEffect_arg1; /* at least 0x48 bytes */
 ```
 
 ```c
@@ -9903,35 +9963,31 @@ typedef struct S_buildRotationFromDirUp_arg0 {
 ```
 
 ```c
-typedef struct S_initObjectLists_arg0 {
-    /* 0x00 */ u8 unk_00[0x18];
-    /* 0x18 */ s32 unk_18; /* 1 function */
-    /* 0x1C */ u8 unk_1C[0x4];
-    /* 0x20 */ s32 unk_20; /* 1 function */
-    /* 0x24 */ u8 unk_24[0xC];
-    /* 0x30 */ s32 unk_30; /* 1 function */
-    /* 0x34 */ u8 unk_34[0x14];
-    /* 0x48 */ s32 unk_48; /* 1 function */
-    /* 0x4C */ u8 unk_4C[0x4];
-    /* 0x50 */ s32 unk_50; /* 1 function */
-    /* 0x54 */ u8 unk_54[0x4];
+typedef struct S_func_80128F00_arg0 {
+    /* 0x00 */ u8 unk_00[0x4];
+    /* 0x04 */ s32 unk_04; /* 1 function */
+    /* 0x08 */ u8 unk_08[0x20];
+    /* 0x28 */ struct S_func_801227D0_arg0 *unk_28; /* 1 function */
+    /* 0x2C */ u8 unk_2C[0x8];
+    /* 0x34 */ s32 unk_34; /* 1 function */
+    /* 0x38 */ u8 unk_38[0x4];
+    /* 0x3C */ s32 unk_3C; /* 1 function */
+    /* 0x40 */ u8 unk_40[0x18];
     /* 0x58 */ s32 unk_58; /* 1 function */
-    /* 0x5C */ u8 unk_5C[0x4];
-    /* 0x60 */ s32 unk_60; /* 2 functions */
-    /* 0x64 */ u8 unk_64[0x4];
-    /* 0x68 */ s32 unk_68; /* 1 function */
-    /* 0x6C */ u8 unk_6C[0x2C];
-    /* 0x98 */ struct S_callObjectVectorHook_arg0 *unk_98; /* 1 function */
-    /* 0x9C */ struct S_callObjectVectorHook_arg0 *unk_9C; /* 1 function */
-    /* 0xA0 */ s32 unk_A0; /* 2 functions */
-    /* 0xA4 */ struct S_callObjectVectorHook_arg0 *unk_A4; /* 2 functions */
-    /* 0xA8 */ u8 unk_A8[0x2C];
-    /* 0xD4 */ s32 unk_D4; /* 1 function */
-    /* 0xD8 */ u8 unk_D8[0x8];
-    /* 0xE0 */ s32 unk_E0; /* 1 function */
-    /* 0xE4 */ u8 unk_E4[0x8];
-    /* 0xEC */ struct S_initObjectLists_arg0_EC *unk_EC; /* 1 function */
-} S_initObjectLists_arg0; /* at least 0xF0 bytes */
+    /* 0x5C */ struct S_func_80128F00_arg0_5C *unk_5C; /* 1 function */
+    /* 0x60 */ u8 unk_60[0x1908];
+    /* 0x1968 */ s32 unk_1968; /* 1 function */
+    /* 0x196C */ s32 unk_196C; /* 1 function */
+    /* 0x1970 */ u8 unk_1970[0x8];
+    /* 0x1978 */ s32 unk_1978; /* 2 functions */
+    /* 0x197C */ s32 unk_197C; /* 2 functions */
+    /* 0x1980 */ s32 unk_1980; /* 2 functions */
+    /* 0x1984 */ s32 unk_1984; /* 2 functions */
+    /* 0x1988 */ s32 unk_1988; /* 2 functions */
+    /* 0x198C */ s32 unk_198C; /* 2 functions */
+    /* 0x1990 */ s32 unk_1990; /* 2 functions */
+    /* 0x1994 */ s32 unk_1994; /* 2 functions */
+} S_func_80128F00_arg0; /* at least 0x1998 bytes */
 ```
 
 ```c
@@ -10476,8 +10532,59 @@ typedef struct S_initStandingsHeader_arg0_72C {
     /* 0x28 */ f32 unk_28; /* 2 functions */
     /* 0x2C */ f32 unk_2C; /* 1 function */
     /* 0x30 */ f32 unk_30; /* 1 function */
-    /* 0x34 */ struct S_type18531 *unk_34; /* 2 functions */
+    /* 0x34 */ struct S_type18539 *unk_34; /* 2 functions */
 } S_initStandingsHeader_arg0_72C; /* at least 0x38 bytes */
+```
+
+```c
+typedef struct S_dispatchEntryEvent_arg2_D98 {
+    /* 0x00 */ u8 unk_00[0x4];
+    /* 0x04 */ f32 unk_04; /* 1 function */
+    /* 0x08 */ u8 unk_08[0xC];
+    /* 0x14 */ s32 unk_14; /* 1 function */
+    /* 0x18 */ s32 unk_18; /* 1 function */
+    /* 0x1C */ s32 unk_1C; /* 1 function */
+    /* 0x20 */ f32 unk_20; /* 1 function */
+    /* 0x24 */ f32 unk_24; /* 1 function */
+    /* 0x28 */ f32 unk_28; /* 1 function */
+    /* 0x2C */ f32 unk_2C; /* 1 function */
+    /* 0x30 */ f32 unk_30; /* 1 function */
+    /* 0x34 */ struct S_type20301 *unk_34; /* 3 functions */
+} S_dispatchEntryEvent_arg2_D98; /* at least 0x38 bytes */
+```
+
+```c
+typedef struct S_dispatchEntryEvent_arg2_D9C {
+    /* 0x00 */ u8 unk_00[0x4];
+    /* 0x04 */ f32 unk_04; /* 1 function */
+    /* 0x08 */ u8 unk_08[0xC];
+    /* 0x14 */ s32 unk_14; /* 1 function */
+    /* 0x18 */ s32 unk_18; /* 1 function */
+    /* 0x1C */ s32 unk_1C; /* 1 function */
+    /* 0x20 */ f32 unk_20; /* 1 function */
+    /* 0x24 */ f32 unk_24; /* 1 function */
+    /* 0x28 */ f32 unk_28; /* 1 function */
+    /* 0x2C */ f32 unk_2C; /* 1 function */
+    /* 0x30 */ f32 unk_30; /* 1 function */
+    /* 0x34 */ struct S_type20303 *unk_34; /* 3 functions */
+} S_dispatchEntryEvent_arg2_D9C; /* at least 0x38 bytes */
+```
+
+```c
+typedef struct S_dispatchEntryEvent_arg2_D94 {
+    /* 0x00 */ u8 unk_00[0x4];
+    /* 0x04 */ f32 unk_04; /* 1 function */
+    /* 0x08 */ u8 unk_08[0xC];
+    /* 0x14 */ s32 unk_14; /* 1 function */
+    /* 0x18 */ s32 unk_18; /* 1 function */
+    /* 0x1C */ s32 unk_1C; /* 1 function */
+    /* 0x20 */ f32 unk_20; /* 1 function */
+    /* 0x24 */ f32 unk_24; /* 1 function */
+    /* 0x28 */ f32 unk_28; /* 1 function */
+    /* 0x2C */ f32 unk_2C; /* 1 function */
+    /* 0x30 */ f32 unk_30; /* 1 function */
+    /* 0x34 */ struct S_type20305 *unk_34; /* 3 functions */
+} S_dispatchEntryEvent_arg2_D94; /* at least 0x38 bytes */
 ```
 
 ```c
@@ -10873,38 +10980,19 @@ typedef struct S_releaseBoundEntry_arg0 {
 ```
 
 ```c
-typedef struct S_findDirFolder_arg0 {
-    /* 0x00 */ u8 unk_00[0xC];
-    /* 0x0C */ u8 unk_0C; /* 3 functions */
-    /* 0x0D */ u8 unk_0D[0x3];
-    /* 0x10 */ s32 unk_10; /* 1 function */
-    /* 0x14 */ s32 unk_14; /* 2 functions */
-    /* 0x18 */ struct S_findDirFolder_arg0_18 *unk_18; /* 2 functions */
-    /* 0x1C */ s32 unk_1C; /* 2 functions */
-    /* 0x20 */ struct S_initGolDirEntry_arg0 *unk_20; /* 2 functions */
-} S_findDirFolder_arg0; /* at least 0x24 bytes */
-```
-
-```c
-typedef struct S_audioVoiceSetup_arg2 {
-    /* 0x00 */ s32 unk_00; /* 2 functions */
-    /* 0x04 */ s32 unk_04; /* 2 functions */
-    /* 0x08 */ u8 unk_08; /* 1 function */
-    /* 0x09 */ u8 unk_09[0x3];
-    /* 0x0C */ struct S_audioVoiceSetup_arg2_C *unk_0C; /* 1 function */
-    /* 0x10 */ struct S_audioVoiceSetup_arg2_10 *unk_10; /* 2 functions */
-    /* 0x14 */ u8 unk_14[0x74];
-    /* 0x88 */ s32 unk_88; /* 1 function */
-} S_audioVoiceSetup_arg2; /* at least 0x8C bytes */
-```
-
-```c
-typedef struct S_releaseMeshObject_arg0 {
-    /* 0x00 */ s32 unk_00; /* 2 functions */
-    /* 0x04 */ s32 unk_04; /* 2 functions */
-    /* 0x08 */ s32 unk_08; /* 2 functions */
-    /* 0x0C */ struct S_releaseMeshObject_arg0_C *unk_0C; /* 2 functions */
-    /* 0x10 */ struct S_releaseMeshObject_arg0_10 *unk_10; /* 3 functions */
-    /* 0x14 */ struct S_releaseMeshObject_arg0_14 *unk_14; /* 2 functions */
-} S_releaseMeshObject_arg0; /* at least 0x18 bytes */
+typedef struct S_dispatchEntryEvents_arg3 {
+    /* 0x00 */ u8 unk_00[0x5C];
+    /* 0x5C */ struct S_dispatchEntryEvents_arg3_5C *unk_5C; /* 1 function */
+    /* 0x60 */ u8 unk_60[0xC64];
+    /* 0xCC4 */ struct S_func_8010DFF8_arg1 *unk_CC4; /* 1 function */
+    /* 0xCC8 */ s32 unk_CC8; /* 1 function */
+    /* 0xCCC */ u8 unk_CCC[0x14];
+    /* 0xCE0 */ u8 unk_CE0; /* 1 function */
+    /* 0xCE1 */ u8 unk_CE1[0x3];
+    /* 0xCE4 */ s32 unk_CE4; /* 1 function */
+    /* 0xCE8 */ u8 unk_CE8[0x1C];
+    /* 0xD04 */ s32 unk_D04; /* 1 function */
+    /* 0xD08 */ u8 unk_D08[0x8];
+    /* 0xD10 */ s32 unk_D10; /* 1 function */
+} S_dispatchEntryEvents_arg3; /* at least 0xD14 bytes */
 ```
