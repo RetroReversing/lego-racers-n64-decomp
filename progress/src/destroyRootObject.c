@@ -21,10 +21,10 @@ extern f32 m2c_fbits;
 
 void tryClearObjectLinks(void *); /* matched callee */
 M2C_UNK freeHeapBlock(void *);                      /* extern */
-extern M2C_UNK D_80000730;
+extern M2C_UNK rootObjectVtable;
 
 /* Resets the object's vtable, runs the base destroy, and frees the block when bit 0 of flags is set. */ void destroyRootObject(void *object, s32 flags) {
-    M2C_FIELD(object, M2C_UNK **, 0) = &D_80000730;
+    M2C_FIELD(object, M2C_UNK **, 0) = &rootObjectVtable;
     tryClearObjectLinks(object);
     if (flags & 1) {
         freeHeapBlock(object);

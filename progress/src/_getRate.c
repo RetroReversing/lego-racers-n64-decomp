@@ -1,4 +1,4 @@
-extern double D_800015E0,D_800015E8,D_800015F0,D_800015F8,D_80001600,D_80001608,D_80001610,D_80001618,D_80001620,D_80001628;
+extern double D_800015E0,gRateScale2Pow30,D_800015F0,D_800015F8,D_80001600,D_80001608,D_80001610,D_80001618,D_80001620,D_80001628;
 extern double D_800015A0[8];
 #define FREXP(v, eptr) ({ double value = (v); double absvalue; *(eptr) = 0; if (value != 0.0) { absvalue = (value > 0.0) ? value : -value; for (; absvalue >= D_800015F0; absvalue *= D_800015F8) ++*(eptr); for (; absvalue < D_80001600; absvalue += absvalue) --*(eptr); value = (value > 0.0) ? absvalue : -absvalue; } value; })
 /* Turns a start/end pair spread over `frames` frames into a per-frame rate: the ratio
@@ -23,7 +23,7 @@ s32 _getRate(double startVal, double endVal, s32 frames, u16 *fracOut) {
     if (endVal < D_800015E0) endVal = D_800015E0;
     if (startVal <= 0.0) startVal = D_800015E0;
     __builtin_memcpy(table, D_800015A0, 64);
-    powerCount = (s32)(stepRate * D_800015E8);
+    powerCount = (s32)(stepRate * gRateScale2Pow30);
     mantissa = FREXP(endVal / startVal, &frexpExp);
     base = (table[(s32)(mantissa * D_80001608) - 8] + (double)frexpExp) * D_80001610 / D_80001618;
     result = D_80001620;

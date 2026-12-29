@@ -14,10 +14,10 @@ typedef s32 M2C_UNK32;
 #endif
 
 M2C_UNK clearObjectLinkState();                            /* extern */
-extern M2C_UNK D_80000730;
+extern M2C_UNK rootObjectVtable;
 
-/* Points the slot at the default entry template D_80000730, clears the object link state, and returns the slot's address. */ s32 resetSlotEntry(M2C_UNK **slot) {
-    *slot = &D_80000730;
+/* Points the slot at the default entry template rootObjectVtable, clears the object link state, and returns the slot's address. */ s32 resetSlotEntry(M2C_UNK **slot) {
+    *slot = &rootObjectVtable;
     clearObjectLinkState();
     return (s32) slot;
 }

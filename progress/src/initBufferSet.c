@@ -6,7 +6,7 @@ void *allocMemBlock(u32);
 void popMemRegion(void);
 void fatalError(const char *, s32, s32, s32);
 void *memset(void *, int, unsigned);
-extern char D_80000760[];
+extern char gEmptyString[];
 extern s32 bufferMemRegion;
 /* Allocates the buffer set: count 4-byte slots and size data bytes, both from bufferMemRegion. Releases any previous buffers first. Returns 0 when no buffer region is set. */
 s32 initBufferSet(BufferSet *o, s32 count, u32 size) {
@@ -18,7 +18,7 @@ s32 initBufferSet(BufferSet *o, s32 count, u32 size) {
     o->slots = allocMemBlock(count * 4);
     o->data = allocMemBlock(size);
     popMemRegion();
-    if (o->slots == 0 || o->data == 0) fatalError(D_80000760, 0, 0, 0);
+    if (o->slots == 0 || o->data == 0) fatalError(gEmptyString, 0, 0, 0);
     memset(o->slots, 0, count * 4);
     memset(o->data, 0, size);
     o->active = 1;

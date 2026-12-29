@@ -1,6 +1,6 @@
 typedef struct { char pad[0xa4]; char msg[0x100]; char *path; } GolBinParser;
 extern char *D_8002FDD0;
-extern char D_80000ADC[];
+extern char kEmptyFileName[];
 s32 strlen(const char *);
 char *getBinSectionEntry(GolBinParser *, s32);
 s32 sprintf(char *, const char *, ...);
@@ -17,5 +17,5 @@ void binParserFatalError(GolBinParser *parser, s32 code) {
         }
         appendString(parser->msg, getBinSectionEntry(parser, code));
     }
-    fatalError(D_80000ADC, 0, 0, 0);
+    fatalError(kEmptyFileName, 0, 0, 0);
 }

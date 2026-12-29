@@ -21,10 +21,10 @@ extern f32 m2c_fbits;
 
 void releaseAllocatedBuffer(void *); /* matched callee */
 M2C_UNK freeHeapBlock(void *);                      /* extern */
-extern M2C_UNK D_80000C08;
+extern M2C_UNK gRingObjectVtable;
 
 /* Resets the object's vtable to the base table, runs its teardown, and frees the object when flag bit 0 is set. */ void destroyObjectAtRoot(void *object, s32 flags) {
-    M2C_FIELD(object, M2C_UNK **, 0) = &D_80000C08;
+    M2C_FIELD(object, M2C_UNK **, 0) = &gRingObjectVtable;
     releaseAllocatedBuffer(object);
     if (flags & 1) {
         freeHeapBlock(object);

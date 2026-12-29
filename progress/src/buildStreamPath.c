@@ -1,6 +1,6 @@
-extern char gFindPathBuf[256], displayNameBuffer[], D_800006B0[], kPathSeparator[]; extern u8 D_80025130[];
+extern char gFindPathBuf[256], displayNameBuffer[], kEmptyString[], kPathSeparator[]; extern u8 D_80025130[];
 u32 strlen(char *); char *strcpy(char *, char *); void fatalError(char *, s32, s32, s32); char *findLastChar(char *, s32); void appendString(char *, char *); void golStreamToUpperCase(char *);
-#define ERR fatalError(D_800006B0, 0, 0, 0)
+#define ERR fatalError(kEmptyString, 0, 0, 0)
 #define isalpha(c) (D_80025130[(u8)(c)] & 6)
 static __inline__ char *getCur(void) { return displayNameBuffer; }
 /* Builds the upper-case full path of a stream file in gFindPathBuf. An absolute name is used as is;

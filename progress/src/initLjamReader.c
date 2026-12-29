@@ -19,7 +19,7 @@ extern f32 m2c_fbits;
 
 M2C_UNK fatalError(M2C_UNK *, M2C_UNK, M2C_UNK, M2C_UNK); /* extern */
 s32 memcmp(M2C_UNK *, M2C_UNK *, M2C_UNK);          /* extern */
-extern M2C_UNK D_800007A8;
+extern M2C_UNK kEmptyErrorMsg;
 extern M2C_UNK sLjamMagic;
 extern M2C_UNK sLjamHeaderBuf;
 
@@ -31,9 +31,9 @@ extern M2C_UNK sLjamHeaderBuf;
     M2C_FIELD(reader, s32 *, 4) = 0;
     fileVt = M2C_FIELD(file, M2C_UNK **, 0x28);
     if (M2C_FIELD(fileVt, s32 (**)(void *, M2C_UNK, M2C_UNK *, M2C_UNK, M2C_UNK *), 0x54)(file + M2C_FIELD(fileVt, s16 *, 0x50), 0, &sLjamHeaderBuf, 4, &bytesRead) != 0) {
-        fatalError(&D_800007A8, 0, 0, 0);
+        fatalError(&kEmptyErrorMsg, 0, 0, 0);
     }
     if (memcmp(&sLjamHeaderBuf, &sLjamMagic, 4) != 0) {
-        fatalError(&D_800007A8, 0, 0, 0);
+        fatalError(&kEmptyErrorMsg, 0, 0, 0);
     }
 }

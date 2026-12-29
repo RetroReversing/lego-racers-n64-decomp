@@ -12,12 +12,12 @@ typedef struct DirEntry { Name12 name; u8 initialized; u32 offset, fileCount; Di
 void *allocMemBlock(u32);
 void initGolDirEntry(void *), fatalError(void *, s32, s32, s32), pushMemRegion(s32), popMemRegion(void);
 extern s32 gMemRegionCache;
-extern char D_800007A8[];
+extern char kEmptyErrorMsg[];
 extern u8 sLjamHeaderBuf[];
 
-static __inline__ void checkAlloc(void *p) { if (!p) fatalError(D_800007A8, 0, 0, 0); }
-static __inline__ void checkStatus(s32 status) { if (status) fatalError(D_800007A8, 0, 0, 0); }
-static __inline__ void checkStatusFlag(s32 status) { s32 failed = status != 0; if (failed) fatalError(D_800007A8, 0, 0, 0); }
+static __inline__ void checkAlloc(void *p) { if (!p) fatalError(kEmptyErrorMsg, 0, 0, 0); }
+static __inline__ void checkStatus(s32 status) { if (status) fatalError(kEmptyErrorMsg, 0, 0, 0); }
+static __inline__ void checkStatusFlag(s32 status) { s32 failed = status != 0; if (failed) fatalError(kEmptyErrorMsg, 0, 0, 0); }
 static __inline__ DirEntry *allocDirEntries(u32 count) { DirEntry *block = allocMemBlock(count * 0x24), *p = block; s32 i = count - 1; if (i >= 0) { do { initGolDirEntry(p); p++; i--; } while (i != -1); } return block; }
 
 /* Loads a directory's file and folder records from its stream, starting at its offset, then marks it initialized. */

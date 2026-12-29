@@ -14,10 +14,10 @@ typedef s32 M2C_UNK32;
 #endif
 
 M2C_UNK initListBase();                            /* extern */
-extern M2C_UNK D_80000C08;
+extern M2C_UNK gRingObjectVtable;
 
 /* Points list at the shared list vtable and runs initListBase to set up its state. */ s32 initListHead(M2C_UNK **list) {
-    *list = &D_80000C08;
+    *list = &gRingObjectVtable;
     initListBase();
     return (s32) list;
 }

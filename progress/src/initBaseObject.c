@@ -18,12 +18,12 @@ extern f32 m2c_fbits;
 
 s32 initStreamObject(void *); /* matched callee */
 M2C_UNK resetBaseObjectState(void *);                      /* extern */
-extern M2C_UNK D_80000A10;
+extern M2C_UNK gStreamVtable;
 
 /* Initializes a base object: runs the parent-level init, installs the base vtable at 0x28, then resets the object's state. */
 void *initBaseObject(void *obj) {
     initStreamObject(obj);
-    M2C_FIELD(obj, M2C_UNK **, 0x28) = &D_80000A10;
+    M2C_FIELD(obj, M2C_UNK **, 0x28) = &gStreamVtable;
     resetBaseObjectState(obj);
     return obj;
 }

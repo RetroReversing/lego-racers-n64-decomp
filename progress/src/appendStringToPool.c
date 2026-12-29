@@ -1,7 +1,7 @@
 typedef struct StringNode { char *str; struct StringNode *next; } StringNode;
 typedef struct { u8 pad[8]; char *cur; } StringPool;
 extern s32 bufferMemRegion;
-extern char D_80000760[];
+extern char gEmptyString[];
 void pushMemRegion(s32);
 void *allocInMemRegion(u32);
 void popMemRegion(void);
@@ -15,7 +15,7 @@ StringNode *appendStringToPool(StringPool *pool, StringNode **list, const char *
     pushMemRegion(bufferMemRegion);
     node = allocInMemRegion(8);
     popMemRegion();
-    if (node == 0) fatalError(D_80000760, 0, 0, 0);
+    if (node == 0) fatalError(gEmptyString, 0, 0, 0);
     node->str = pool->cur;
     if (*list != 0) node->next = *list;
     else node->next = 0;

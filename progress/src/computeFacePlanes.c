@@ -426,7 +426,7 @@ class Corella : public OtherBird {};
 extern "C" void fatalError(const char*,int,int,int);
 extern "C" { void *allocMemBlock(unsigned long); void freeMemBlock(void*); char *appendString(char*,const char*); }
 extern "C" {
-extern char D_8003C4D8[], D_8003CE30[], D_80000ADC[], D_80000D80[], D_8003D208[], D_8003DA38[], D_800006B0[];
+extern char D_8003C4D8[], D_8003CE30[], kEmptyFileName[], D_80000D80[], D_8003D208[], D_8003DA38[], kEmptyString[];
 }
 
 /* Rebuilds the model's face-plane table: for every triangle in the strip commands, computes the unit normal from two edge vectors and stores the normal and plane distance in model->unk18. */ extern "C" void computeFacePlanes(GolModelBase* model) {
