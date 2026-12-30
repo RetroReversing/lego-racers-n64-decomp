@@ -17,7 +17,7 @@ extern f32 m2c_fbits;
 
 void releaseRecordBlock(s32, void *); /* matched callee */
 M2C_UNK func_8010D2E8(void *);                      /* extern */
-M2C_UNK func_8010D4F8(void *);                      /* extern */
+M2C_UNK disarmSeekerBody(void *);                      /* extern */
 M2C_UNK func_8012D464(s32, void *);                 /* extern */
 
 void func_8012F868(void *arg0) {
@@ -39,7 +39,7 @@ void func_8012F868(void *arg0) {
     }
     temp_a0 = M2C_FIELD(arg0, M2C_UNK **, 0x18);
     if (temp_a0 != NULL) {
-        func_8010D4F8(temp_a0);
+        disarmSeekerBody(temp_a0);
         temp_a0_2 = M2C_FIELD(arg0, M2C_UNK **, 0x18);
         if (M2C_FIELD(temp_a0_2, s32 *, 0xD04) & 8) {
             func_8010D2E8(temp_a0_2);

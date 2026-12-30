@@ -20,13 +20,13 @@ extern f32 m2c_fbits;
 #endif
 
 s32 freeHeapBlock();
-extern char gSceneObjectVtable[];
+extern char sSceneObjectVtable[];
 
-/* Sets the object's vtable at +0x10 to gSceneObjectVtable, then frees the object when flags bit 0 is set. */ void destroyRuntimeBase(void *block, s32 flags) {
+/* Sets the object's vtable at +0x10 to sSceneObjectVtable, then frees the object when flags bit 0 is set. */ void destroyRuntimeBase(void *block, s32 flags) {
     s32 ownsMemory;
 
     ownsMemory = flags & 1;
-    M2C_FIELD(block, s32 **, 16) = gSceneObjectVtable;
+    M2C_FIELD(block, s32 **, 16) = sSceneObjectVtable;
     if (ownsMemory != 0) {
         freeHeapBlock(block, ownsMemory);
     }

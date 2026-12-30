@@ -17,7 +17,7 @@ typedef struct { s32 n; } Tb; void *findNameTableEntry(Tb *, char *);
 static __inline__ void *fnd(Tb *t, char *n) { if (!t->n) return 0; return findNameTableEntry(t, n); }
 static __inline__ char *gs(Rd *r) { rget(r); return r->buf; }
 #define gn(r,n) copyFixedString(n, gs(r), 8)
-extern s32 ENTRY_MEM_REGION; extern char OBJECT_ERROR_FILE[];
+extern s32 ENTRY_MEM_REGION; extern char gObjectErrorFileName[];
 typedef struct { u8 b[52]; } E; typedef struct { u8 p[0xB0]; Tb b0; u8 q[8]; Tb bc; u8 r[8]; Tb c8; } Rs; typedef struct { u8 p[0xEC]; VE *vt; } Ow; typedef struct S { Rs *x0, *x4; s32 x8; Ow *xc; u8 p[48 - 0x10]; u32 n; u8 q[0x30]; E *e; } S; typedef struct { u8 p[0x6C]; s32 x6c; u8 q[8]; s32 x78; } It; typedef struct { s32 a; s32 b[3]; S *s; void *x24; s32 x28; u16 x2c; s32 x30, x34, x38, x3c, fl, x44; } L; static __inline__ s32 gw(It *it) { if (it->x6c) return it->x6c; return it->x78; }
 static __inline__ void *fn2(void *it, Tb *t, char *n) { if (t->n) it = findNameTableEntry(t, n); return it; }
 static __inline__ void *fn3(Rs *r, void *it, char *n) { if (r->b0.n) it = findNameTableEntry(&r->b0, n); if (!it) { if (r->bc.n) it = findNameTableEntry(&r->bc, n); } if (!it) { if (r->c8.n) it = findNameTableEntry(&r->c8, n); } return it; }
@@ -29,7 +29,7 @@ static __inline__ E *vn(s32 n) { E *b, *p; s32 i; u8 *h = allocMemBlock(n * size
 /* Reads one scene entry list (section 0x29): allocates a record per entry, then fills each from its tagged property tokens (name references, int fields, flags, sub-blocks) until the end token. */
 void loadSceneEntryList(S *list, Rd *reader) {
     u32 entryIndex, slot, token; L entry; char name[8];
-    ex(reader, 7); list->n = readInt(reader); ex(reader, 8); ex(reader, 5); pushMemRegion(ENTRY_MEM_REGION); list->e = vn(list->n); popMemRegion(); if (!list->e) fatalError(OBJECT_ERROR_FILE, 0, 0, 0);
+    ex(reader, 7); list->n = readInt(reader); ex(reader, 8); ex(reader, 5); pushMemRegion(ENTRY_MEM_REGION); list->e = vn(list->n); popMemRegion(); if (!list->e) fatalError(gObjectErrorFileName, 0, 0, 0);
     entryIndex = 0;
     while (1) { if (entryIndex >= list->n) break;
         if (rget(reader) != 0x27) rerr(reader, 0); entry.a = readInt(reader); token = nx(reader); entry.fl = 0; if (token == 0x3C) { entry.fl = 1; if (rget(reader) != 5) rerr(reader, 5); } else if (token != 5) rerr(reader, 5); for (slot = 0; slot < 3; slot++) entry.b[slot] = -1; entry.s = list; entry.x24 = 0; entry.x28 = 0; entry.x2c = 0; entry.x30 = 0; entry.x34 = 0; entry.x38 = 0; entry.x3c = 0; entry.x44 = 0;

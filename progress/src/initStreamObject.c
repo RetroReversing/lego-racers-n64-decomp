@@ -16,7 +16,7 @@ extern f32 m2c_fbits;
 #endif
 
 void *initStreamBase(void *);                       /* extern */
-extern void *streamObjectVtable;
+extern void *gStreamObjectVtable;
 
 /* Initializes a stream object: runs initStreamBase, then installs this object's vtable at 0x28 and clears the field at 0x2C. */
 void *initStreamObject(void *obj) {
@@ -24,7 +24,7 @@ void *initStreamObject(void *obj) {
 
     initStreamBase(obj);
     stream = obj;
-    stream->vt = &streamObjectVtable;
+    stream->vt = &gStreamObjectVtable;
     stream->unk2C = 0;
     return obj;
 }

@@ -8,4 +8,4 @@ typedef struct { s16 d; s16 i; void (*f)(); } VV;
 #define VC(o,vo,k) VT(o,vo)[k].f((u8*)(o) + VT(o,vo)[k].d
 typedef struct { s32 x, y, z; } I3;
 typedef struct { f32 x, y, z; } V3;
-void func_801031A8(); void func_8011A16C(u8 *a, s32 b, s32 c, s32 d, s32 e) { func_801031A8(a, b, c, d, e, 1); S(a,0x22C) = 0; S(a,0x23C) = 0; }
+void steerBodyToPoint(); void func_8011A16C(u8 *a, s32 b, s32 c, s32 d, s32 e) { steerBodyToPoint(a, b, c, d, e, 1); S(a,0x22C) = 0; S(a,0x23C) = 0; }

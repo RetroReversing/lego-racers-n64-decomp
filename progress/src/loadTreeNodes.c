@@ -9,7 +9,7 @@ extern void pushMemRegion(s32), popMemRegion(void), fatalError(void *, s32, s32,
 extern void *allocMemBlock(u32);
 extern void copyVec3Field0(TreeNode *, f32 *);
 extern s32 treeMemRegion;
-extern char treeAllocErrorMsg[];
+extern char gTreeAllocErrorMsg[];
 #define NEXT_TOKEN(p) (p)->vt[20].f((char *)(p) + (p)->vt[20].d)
 #define PARSE_ERROR(p, k) (p)->vt[19].f((char *)(p) + (p)->vt[19].d, k)
 
@@ -23,7 +23,7 @@ void loadTreeNodes(TreeNodes *tree, Parser *parser) {
     pushMemRegion(treeMemRegion);
     tree->nodes = allocMemBlock(tree->count * sizeof(TreeNode));
     popMemRegion();
-    if (tree->nodes == 0) { fatalError(treeAllocErrorMsg, 0, 0, 0); i = 0; }
+    if (tree->nodes == 0) { fatalError(gTreeAllocErrorMsg, 0, 0, 0); i = 0; }
     i = 0;
     while (1) {
         u32 j;

@@ -5,7 +5,7 @@ typedef struct { s16 d, i; s32 (*f)(); } VE; typedef struct { char p[0x28]; VE *
 #define IN(p) readInt(p)
 #define NAME(p, d) NEXT(p); copyFixedString(d, (p)->x44, 8)
 extern void *allocMemBlock(u32), *allocInMemRegion(u32); extern void pushMemRegion(s32), popMemRegion(void), fatalError(void *, s32, s32, s32), freeHeapBlock(void *), func_80009E30_(void), setExtension(P *, char *), addName(void *, char *, void *), allocNameTableEntries(void *, s32); extern P *initDerivedObject(void *); extern void initBaseObject(P *);
-#define NO treeAllocErrorMsg
+#define NO gTreeAllocErrorMsg
 #define EXT D_800CB754
 #define VT D_800CB760
 extern char NO[], EXT[]; extern VE VT[]; extern s32 treeMemRegion;

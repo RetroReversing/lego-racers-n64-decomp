@@ -18,11 +18,11 @@ extern f32 m2c_fbits;
 
 M2C_UNK clearObjectRunState(void *);        /* extern */
 M2C_UNK initTimedIdObject();              /* extern */
-extern M2C_UNK runStateVtable;
+extern M2C_UNK gRunStateVtable;
 
 /* Initializes a timed object, sets its run-state vtable at 0x54, then clears its run state. */ void *initRunStateObject(void *obj) {
     initTimedIdObject();
-    M2C_FIELD(obj, M2C_UNK **, 0x54) = &runStateVtable;
+    M2C_FIELD(obj, M2C_UNK **, 0x54) = &gRunStateVtable;
     clearObjectRunState(obj);
     return obj;
 }

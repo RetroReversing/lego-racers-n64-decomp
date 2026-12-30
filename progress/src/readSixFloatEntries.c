@@ -1,7 +1,7 @@
 typedef struct { f32 f[6]; } FloatEntry;
 typedef struct { s32 unk00[4]; s32 count; FloatEntry *entries; } FloatEntryArray;
 extern s32 readArrayCount(void *);
-extern void *tableMemRegion;
+extern void *gTableMemRegion;
 extern void pushMemRegion(void *), popMemRegion(void), fatalError(void *, s32, s32, s32), expectToken(void *, s32);
 extern void *allocMemBlock(s32);
 extern f32 readFloat(void *);
@@ -12,7 +12,7 @@ extern char D_800CB670[];
 void readSixFloatEntries(FloatEntryArray *arr, void *stream) {
     s32 i;
     arr->count = readArrayCount(stream);
-    pushMemRegion(tableMemRegion);
+    pushMemRegion(gTableMemRegion);
     arr->entries = allocMemBlock(arr->count * sizeof(FloatEntry));
     popMemRegion();
     if (arr->entries == 0) fatalError(D_800CB670, 0, 0, 0);

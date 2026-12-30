@@ -11,9 +11,9 @@ typedef struct { char pad[0x28]; VE *vt; char p1[0x44-0x2C]; char buf[8]; } Rd;
 s32 readArrayCount(Rd *); s32 readInt(Rd *); void expectToken(Rd *, s32); void copyFixedString(void *, void *, s32);
 static __inline__ s32 rget(Rd *r) { return (s32)r->vt[20].f((u8 *)r + r->vt[20].d); }
 static __inline__ void rerr(Rd *r, s32 k) { r->vt[19].f((u8 *)r + r->vt[19].d, k); }
-typedef struct { s32 slots[10]; char *name; s32 isBinary; s32 flags; } LoadRequest; typedef struct { s32 slots[10]; } ObjectLists; extern char OBJECT_ERROR_FILE[], OBJECT_EXTENSION[]; void releaseObjectLists(ObjectLists *, LoadRequest *);
+typedef struct { s32 slots[10]; char *name; s32 isBinary; s32 flags; } LoadRequest; typedef struct { s32 slots[10]; } ObjectLists; extern char gObjectErrorFileName[], gObjectBinaryExtension[]; void releaseObjectLists(ObjectLists *, LoadRequest *);
 typedef struct { u8 p[0x28]; VE *vt; u8 q[0x62C]; } P; void *allocInMemRegion(u32); P *initDerivedObject(void *); void initBaseObject(P *); void setExtension(P *, char *);
-extern VE OBJECT_READER_VTABLE[]; static __inline__ P *mk(P *p) { initBaseObject(p); p->vt = OBJECT_READER_VTABLE; return p; }
+extern VE gObjectReaderVtable[]; static __inline__ P *mk(P *p) { initBaseObject(p); p->vt = gObjectReaderVtable; return p; }
 static __inline__ u32 nx(Rd *r) { u32 t = rget(r); return t; }
 void loadPlacedObjects();
 void loadGolEntries();
@@ -36,8 +36,8 @@ void loadObjectLists(ObjectLists *lists, LoadRequest *req) {
 
     if (lists->slots[0]) releaseObjectLists(lists, req);
     lists->slots[0] = req->slots[0]; lists->slots[1] = req->slots[1]; lists->slots[2] = req->slots[2]; lists->slots[3] = req->slots[3]; lists->slots[4] = req->slots[4]; lists->slots[5] = req->slots[5]; lists->slots[6] = req->slots[6]; lists->slots[7] = req->slots[7]; lists->slots[8] = req->slots[8]; lists->slots[9] = req->slots[9];
-    if (req->isBinary) { reader = initDerivedObject(allocInMemRegion(0x654)); if (!reader) fatalError(OBJECT_ERROR_FILE, 0, 0, 0); setExtension(reader, OBJECT_EXTENSION); }
-    else { reader = mk(allocInMemRegion(0x658)); if (!reader) fatalError(OBJECT_ERROR_FILE, 0, 0, 0); }
+    if (req->isBinary) { reader = initDerivedObject(allocInMemRegion(0x654)); if (!reader) fatalError(gObjectErrorFileName, 0, 0, 0); setExtension(reader, gObjectBinaryExtension); }
+    else { reader = mk(allocInMemRegion(0x658)); if (!reader) fatalError(gObjectErrorFileName, 0, 0, 0); }
     reader->vt[17].f((u8 *)reader + reader->vt[17].d, req->name);
     while ((tok = rget((Rd *)reader)) != 0) {
         switch (tok) {

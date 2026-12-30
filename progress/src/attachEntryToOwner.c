@@ -19,7 +19,7 @@ extern f32 m2c_fbits;
 
 void pushEntryOntoOwnerList(void *, void *); /* matched callee */
 M2C_UNK updateEntryList(void *);                      /* extern */
-extern s32 gSavedParam;
+extern s32 gEntryListUpdateEnabled;
 
 /* Detaches the entry from its previous owner, attaches it to owner with the given keys, runs the attach hook, and refreshes the entry list when the global flag is set. */ void attachEntryToOwner(void *entry, void *owner, s32 key, s32 subKey) {
     void *oldOwnerVt;
@@ -35,7 +35,7 @@ extern s32 gSavedParam;
     M2C_FIELD(entry, s32 *, 0x14) = key;
     M2C_FIELD(entry, s32 *, 0x18) = subKey;
     M2C_FIELD(ownerVt, M2C_UNK (**)(void *), 0x34)(entry + M2C_FIELD(ownerVt, s16 *, 0x30));
-    if (gSavedParam != 0) {
+    if (gEntryListUpdateEnabled != 0) {
         updateEntryList(entry);
     }
 }

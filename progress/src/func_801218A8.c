@@ -15,7 +15,7 @@ extern f32 m2c_fbits;
 #define M2C_OVERFLOW(a) (0)
 #endif
 
-M2C_UNK func_8011FA58();                            /* extern */
+M2C_UNK tickSeekerTimer();                            /* extern */
 
 void func_801218A8(void *arg0, M2C_UNK arg1) {
     void *temp_v0;
@@ -26,7 +26,7 @@ void func_801218A8(void *arg0, M2C_UNK arg1) {
     void *temp_v1_3;
 
     if (M2C_FIELD(arg0, s32 *, 4) != 6) {
-        func_8011FA58();
+        tickSeekerTimer();
         temp_v1 = M2C_FIELD(arg0, M2C_UNK **, 0x30);
         temp_v0 = M2C_FIELD(temp_v1, M2C_UNK **, 0x24);
         M2C_FIELD(temp_v0, M2C_UNK (**)(void *, M2C_UNK), 0x24)(temp_v1 + M2C_FIELD(temp_v0, s16 *, 0x20), arg1);

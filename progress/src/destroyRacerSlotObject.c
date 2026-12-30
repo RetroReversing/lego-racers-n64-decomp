@@ -20,10 +20,10 @@ extern f32 m2c_fbits;
 
 void releaseRacerSlot(void *); /* matched callee */
 M2C_UNK freeHeapBlock(void *);                      /* extern */
-extern M2C_UNK racerSlotVtable;
+extern M2C_UNK gRacerSlotVtable;
 
 /* Destructor: installs the vtable, releases the racer slot it holds, and frees the object when flags bit 0 is set. */ void destroyRacerSlotObject(void *obj, s32 flags) {
-    M2C_FIELD(obj, M2C_UNK **, 948) = &racerSlotVtable;
+    M2C_FIELD(obj, M2C_UNK **, 948) = &gRacerSlotVtable;
     releaseRacerSlot(obj);
     if (flags & 1) {
         freeHeapBlock(obj);

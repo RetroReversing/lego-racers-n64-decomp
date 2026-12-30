@@ -15,7 +15,7 @@ extern f32 m2c_fbits;
 #define M2C_OVERFLOW(a) (0)
 #endif
 
-M2C_UNK func_8010E380(void *, void *);              /* extern */
+M2C_UNK playCarRandomSound(void *, void *);              /* extern */
 
 void func_80126808(void *arg0, void *arg1) {
     void *temp_a1;
@@ -24,7 +24,7 @@ void func_80126808(void *arg0, void *arg1) {
     temp_a1 = M2C_FIELD(arg1, M2C_UNK **, 0x14);
     if (temp_a1 != M2C_FIELD(arg0, s32 *, 0x28)) {
         if (M2C_FIELD(temp_a1, s32 *, 0xD04) & 1) {
-            func_8010E380(temp_a1, temp_a1);
+            playCarRandomSound(temp_a1, temp_a1);
             if ((u32) M2C_FIELD(arg0, u32 *, 0x14) < 3U) {
                 M2C_FIELD(arg0, s32 *, 4) = 6;
             }

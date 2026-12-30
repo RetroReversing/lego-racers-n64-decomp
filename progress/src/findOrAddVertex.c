@@ -4,7 +4,7 @@ typedef struct { s16 d; s16 i; s32 (*f)(); } VE;
 
 typedef struct { s16 x, y, z, s, t; u8 r, g, b, a; } Vertex;
 typedef struct { s32 x0, x4; VE *vt; Vertex *v; s32 n; } VertexList;
-extern s32 positionMatchThresholdSq, uvMatchThresholdSq, colorMatchThresholdSq;
+extern s32 positionMatchThresholdSq, uvMatchThresholdSq, gColorMatchThresholdSq;
 
 /* Returns the index of a stored vertex whose position, texture coords and colour all match the candidate within
  * the thresholds. Otherwise the candidate is kept in the scratch slot after the last vertex, appended, and its index returned. */
@@ -27,7 +27,7 @@ s32 findOrAddVertex(VertexList *list, s32 a, s32 b, s32 c) {
         diff1 = cur->g - scratch->g;
         diff2 = cur->b - scratch->b;
         diff3 = cur->a - scratch->a;
-        if (diff0 * diff0 + diff1 * diff1 + diff2 * diff2 + diff3 * diff3 > colorMatchThresholdSq) continue;
+        if (diff0 * diff0 + diff1 * diff1 + diff2 * diff2 + diff3 * diff3 > gColorMatchThresholdSq) continue;
         return cur - list->v;
     }
     return list->n++;

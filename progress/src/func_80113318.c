@@ -17,7 +17,7 @@ static __inline__ void adv(V3 *d, V3 *a, V3 *b) { d->x = a->x + b->x; d->y = a->
 static __inline__ f32 dst(V3 *a, V3 *b) { f32 x = a->x - b->x, y = a->y - b->y, z = a->z - b->z; return x * x + y * y + z * z; }
 static __inline__ void st(V3 *v, f32 x, f32 y, f32 z) { v->x = x; v->y = y; v->z = z; }
 static __inline__ void st3(void *v, f32 x, f32 y, f32 z) { F(v, 0) = x; F(v, 4) = y; F(v, 8) = z; }
-void func_801194C0(void *, s32, void *, f32, f32, f32, f32);
+void sendCarEventAt(void *, s32, void *, f32, f32, f32, f32);
 void func_80041634(void *, V3 *); void func_8004166C(void *, V3 *);
 static __inline__ void e1(u8 *h, u8 *o) { if (P(h, 0)) { VE *t = (VE *)P(o, 0x24); t[18].f(o + t[18].d, P(h, 0) + 0x168); } }
 #define e2(h, p) if (P(h, 0)) { uq = p; func_80041634(P(h, 0), uq); }
@@ -26,12 +26,12 @@ static __inline__ s32 cnt(u8 *h) { s32 r = S(h, 0); if (r) r = S(r, 0xF0); else 
 static __inline__ void mls(V3 *p, f32 k) { p->x *= k; p->y *= k; p->z *= k; }
 static __inline__ s32 wt(u8 *p) { return S(p, 0x6AC) & 2; }
 typedef struct { u8 p[0x20C]; u8 f[4]; u8 q[0x10]; u32 t[4]; u8 r[0x18]; u8 *h[4]; } M; extern u8 D_800CDE88[]; typedef struct { u8 p[0x1A8]; struct { I3 v; u8 q[0x64]; } w[4]; } PH;
-void func_80113BC0(void *, u32); void func_801140B4(void *, u32); void func_80059B70(void *); void func_80115BA4(void *); void func_80115678(void *); void func_801156B4(void *); void func_80112E68(void *); void func_8011475C(void *, u32); void func_80114B74(void *, u32); void func_80041F74(void *, void *, V3 *, s32, s32); void func_80042230(void *, void *);
-static __inline__ void sd(void *m, s32 k, V3 *p, f32 a, f32 b, f32 c, f32 d) { func_801194C0(m, k, p, a, b, c, d); }
-void func_80113318(void *a, u32 dt) { V v; union { I3 i; V3 v; s32 z[4]; } u; V w; V3 *uq, *vq; u32 i, n; func_80113BC0(a, dt); func_801140B4(a, dt); func_80059B70(A(a, 4)); if (S(a, 0x3D8)) { if (dt >= U(a, 0x3DC)) func_80115BA4(a); else S(a, 0x3DC) -= dt; } if (S(P(a, 0x1F0), 0xD04) & 0x10) return;
+void updateVehicleSteering(void *, u32); void func_801140B4(void *, u32); void func_80059B70(void *); void func_80115BA4(void *); void func_80115678(void *); void func_801156B4(void *); void func_80112E68(void *); void updateCarTireMarks(void *, u32); void updateSwayingAimTarget(void *, u32); void func_80041F74(void *, void *, V3 *, s32, s32); void func_80042230(void *, void *);
+static __inline__ void sd(void *m, s32 k, V3 *p, f32 a, f32 b, f32 c, f32 d) { sendCarEventAt(m, k, p, a, b, c, d); }
+void func_80113318(void *a, u32 dt) { V v; union { I3 i; V3 v; s32 z[4]; } u; V w; V3 *uq, *vq; u32 i, n; updateVehicleSteering(a, dt); func_801140B4(a, dt); func_80059B70(A(a, 4)); if (S(a, 0x3D8)) { if (dt >= U(a, 0x3DC)) func_80115BA4(a); else S(a, 0x3DC) -= dt; } if (S(P(a, 0x1F0), 0xD04) & 0x10) return;
 if ((S(P(a, 0x1F4), 0x6AC) & 2) && !(S(a, 0) & 0x100)) func_80115678(a); else if (!wt(P(a, 0x1F4)) && (S(a, 0) & 0x100)) func_801156B4(a);
 for (i = 0; i < 4; i++) if (((M *)a)->f[i] & 4) { ((M *)a)->t[i] += dt; if (((M *)a)->t[i] > 1000) { ((M *)a)->f[i] &= ~4; ((M *)a)->t[i] = 0; } }
-if ((S(P(a, 0x1F0), 0xD04) & 8) && (S(a, 0) & 8)) func_80112E68(a); func_8011475C(a, dt); if (S(P(a, 0x1F0), 0xD04) & 0x800) func_80114B74(a, dt); else S(a, 0x394) = 1000;
+if ((S(P(a, 0x1F0), 0xD04) & 8) && (S(a, 0) & 8)) func_80112E68(a); updateCarTireMarks(a, dt); if (S(P(a, 0x1F0), 0xD04) & 0x800) updateSwayingAimTarget(a, dt); else S(a, 0x394) = 1000;
 *(I3 *)&v = *(I3 *)A(P(a, 0x1F4), 4); mls(&v.v, 0.6000000238418579f);
 i = 0; while (1) { if (!(i < 4)) break; { u8 *q = (u8 *)(i * 4 + (u32)a); if (P(q, 0x248)) { do { u.i = ((PH *)P(a, 0x1F4))->w[i].v; } while (0); e1(P(q, 0x248), P(a, 0x44)); e2(P(q, 0x248), &u.v); vq = &v.v; e3(P(q, 0x248), vq); } i++; } }
 if (U(P(a, 0x1F0), 0xAC4) > 400) S(a, 0) |= 0x200;

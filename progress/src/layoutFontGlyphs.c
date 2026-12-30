@@ -442,7 +442,7 @@ struct GolFontBase {
 extern "C" RenderTarget D_80082860;
 extern "C" RenderTarget D_80083738;
 extern "C" DrawSurface D_8009C070;
-extern "C" DrawSurface* bitmapInfo;
+extern "C" DrawSurface* gFontDrawSurface;
 extern "C" S32L func_800178D0(GolFontBase* self, U32L* a1, u8* a2, S32L stride, S32L arg4);
 extern "C" void func_800179CC(GolFontBase* self, void* arg2, GolSurfaceFormat* fmt);
 
@@ -461,7 +461,7 @@ extern "C" { void unpackGlyphPixels(void*,S32L*,u8*,S32L); S32L countGlyphColumn
     S32L* rowBuf = (S32L*)allocMemBlock(font->unk18 * 4);
 
     if (rowBuf == 0) fatalError(D_8003CA20, 0, 0, 0);
-    bitmapInfo->vf2(&surfAddr, &surfPitch, 1);
+    gFontDrawSurface->vf2(&surfAddr, &surfPitch, 1);
     unpackGlyphPixels(font, rowBuf, surfAddr, surfPitch);
     S32L firstRun = countGlyphColumns(font, rowBuf, surfAddr, surfPitch, 0);
     font->unk14 = firstRun;
@@ -479,6 +479,6 @@ extern "C" { void unpackGlyphPixels(void*,S32L*,u8*,S32L); S32L countGlyphColumn
         }
         x += font->unk24[i].unkA;
     }
-    bitmapInfo->vf3();
+    gFontDrawSurface->vf3();
     if (rowBuf != 0) freeMemBlock(rowBuf);
 }

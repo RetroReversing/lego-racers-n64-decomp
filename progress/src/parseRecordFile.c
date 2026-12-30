@@ -14,15 +14,15 @@ extern s32 readInt(TokenReader *), readBracketedInt(TokenReader *);
 extern NameEntry *findEntryByName(s32, char *);
 extern s32 lookupNameValue(s32, char *);
 extern char PARSE_ERROR_FILE[], RECORD_EXTENSION[];
-extern VSlot TOKEN_READER_VTABLE[];
-extern s32 storedWordG;
+extern VSlot sTokenReaderVtable[];
+extern s32 recordEntriesMemRegion;
 
 #define NEXT_TOKEN(r) (r)->vt[20].fn((char *)(r) + (r)->vt[20].thisOffset)
 #define SYNTAX_ERROR(r, code) (r)->vt[19].fn((char *)(r) + (r)->vt[19].thisOffset, code)
 #define READ_NAME(r, dst) NEXT_TOKEN(r); copyFixedString(dst, (r)->name, 8)
 #define OPEN_READER(r, bin, key) if (bin) { r = initDerivedObject(allocInMemRegion(0x654)); if (r == 0) fatalError(PARSE_ERROR_FILE, 0, 0, 0); setExtension(r, RECORD_EXTENSION); } else { r = newTokenReader(); if (r == 0) fatalError(PARSE_ERROR_FILE, 0, 0, 0); } r->vt[17].fn((char *)r + r->vt[17].thisOffset, key);
 
-static __inline__ TokenReader *newTokenReader(void) { TokenReader *r = allocInMemRegion(0x658); initBaseObject(r); r->vt = TOKEN_READER_VTABLE; return r; }
+static __inline__ TokenReader *newTokenReader(void) { TokenReader *r = allocInMemRegion(0x658); initBaseObject(r); r->vt = sTokenReaderVtable; return r; }
 
 /* Parses one record from a token stream: opens the reader (binary or text), reads the record's kind, name and entry table, and resolves each entry's id and value by name. */
 void parseRecordFile(ParsedRecord *rec, char *key, s32 idTable, s32 valueTable, s32 bin) {
@@ -45,7 +45,7 @@ void parseRecordFile(ParsedRecord *rec, char *key, s32 idTable, s32 valueTable, 
         case 0x30: {
             s32 i;
             rec->pendingEntryCount = readBracketedInt(r);
-            pushMemRegion(storedWordG);
+            pushMemRegion(recordEntriesMemRegion);
             rec->entries = allocMemBlock(rec->pendingEntryCount * 4);
             popMemRegion();
             if (rec->entries == 0) fatalError(PARSE_ERROR_FILE, 0, 0, 0);

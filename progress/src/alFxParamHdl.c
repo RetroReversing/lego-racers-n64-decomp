@@ -17,8 +17,8 @@ typedef struct AlFxBank {
 } AlFxBank;
 
 extern u8 *D_80030FA0;
-extern f64 D_80001680;
-extern f64 D_80001688;
+extern f64 kF64ParamDivisor6;
+extern f64 kF64U32WrapOffset;
 
 void initLowPassFilter(void *);
 
@@ -51,11 +51,11 @@ s32 alFxParamHdl(AlFxBank *bank, s32 id, s32 *src) {
         bank->params[id].rate = (f32)((f64)((f32)val / 1000.0f) * 2.0 / (f64)*(s32 *)(D_80030FA0 + 0x44));
         break;
     case 6: {
-        f64 t = (f64)(f32)val / D_80001680;
+        f64 t = (f64)(f32)val / kF64ParamDivisor6;
         s32 diff = bank->params[id].end - bank->params[id].start;
         f64 d = (f64)diff;
         if (diff < 0) {
-            d += D_80001688;
+            d += kF64U32WrapOffset;
         }
         bank->params[id].decay = (f32)(t * d);
         break;

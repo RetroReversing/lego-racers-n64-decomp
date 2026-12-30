@@ -19,15 +19,15 @@ M2C_UNK osRecvMesg(M2C_UNK *, M2C_UNK *, M2C_UNK);  /* extern */
 M2C_UNK osSendMesg(M2C_UNK *, M2C_UNK, M2C_UNK);    /* extern */
 extern s32 siAccessInited;
 extern M2C_UNK siAccessMsgBuf;
-extern M2C_UNK siAccessQueue;
+extern M2C_UNK gSiAccessQueue;
 
 /* Takes the PI access lock: on first use creates the access queue and posts one message so the first receive below succeeds. */ /* Takes the PI access lock: on first use creates the access queue and posts one message so the first receive below succeeds. */ void osSiGetAccess(void) {
     M2C_UNK msg;
 
     if (siAccessInited == 0) {
         siAccessInited = 1;
-        osCreateMesgQueue(&siAccessQueue, &siAccessMsgBuf, 1);
-        osSendMesg(&siAccessQueue, 0, 0);
+        osCreateMesgQueue(&gSiAccessQueue, &siAccessMsgBuf, 1);
+        osSendMesg(&gSiAccessQueue, 0, 0);
     }
-    osRecvMesg(&siAccessQueue, &msg, 1);
+    osRecvMesg(&gSiAccessQueue, &msg, 1);
 }

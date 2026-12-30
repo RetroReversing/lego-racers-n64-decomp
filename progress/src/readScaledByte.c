@@ -15,12 +15,12 @@ typedef s32 M2C_UNK32;
 #define M2C_OVERFLOW(a) (0)
 #endif
 
-extern f64 kByteScale;
+extern f64 kByteToFloatScale;
 
-/* Reads one byte from src, stores it scaled by kByteScale in obj+0x6C, sets obj+0x24 to that times obj+0x70, and returns the next byte's address. */ /* Reads one byte from src, stores it scaled by 1/64 in obj+0x6C, sets obj+0x24 to that times obj+0x70, and returns the next byte's address. */ void *readScaledByte(void *obj, u8 *src) {
+/* Reads one byte from src, stores it scaled by kByteToFloatScale in obj+0x6C, sets obj+0x24 to that times obj+0x70, and returns the next byte's address. */ /* Reads one byte from src, stores it scaled by 1/64 in obj+0x6C, sets obj+0x24 to that times obj+0x70, and returns the next byte's address. */ void *readScaledByte(void *obj, u8 *src) {
     f32 scaled;
 
-    scaled = (f32) ((f64) (f32) *src * kByteScale);
+    scaled = (f32) ((f64) (f32) *src * kByteToFloatScale);
     M2C_FIELD(obj, f32 *, 0x6C) = scaled;
     M2C_FIELD(obj, f32 *, 0x24) = (f32) (M2C_FIELD(obj, f32 *, 0x70) * scaled);
     return src + 1;

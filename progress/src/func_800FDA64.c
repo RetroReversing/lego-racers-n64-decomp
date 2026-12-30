@@ -16,12 +16,12 @@ extern f32 m2c_fbits;
 #endif
 
 M2C_UNK func_800FD8B4(s32);                         /* extern */
-M2C_UNK func_801006B8();                            /* extern */
+M2C_UNK releaseActorEffect();                            /* extern */
 M2C_UNK func_8011AD68(s32);                         /* extern */
 M2C_UNK func_80130F3C(s32);                         /* extern */
 
 void func_800FDA64(s32 arg0) {
-    func_801006B8();
+    releaseActorEffect();
     func_80130F3C(arg0 + 0x738);
     func_800FD8B4(arg0);
     func_8011AD68(arg0);

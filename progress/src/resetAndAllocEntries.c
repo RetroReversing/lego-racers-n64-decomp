@@ -4,7 +4,7 @@ void *allocMemBlock(u32);
 void fatalError(char *, s32, s32, s32);
 void *memset(void *, s32, u32);
 typedef struct { s16 d; s16 i; void *(*f)(); } VE;
-extern s32 D_8002FDE0; extern char D_80000C00[];
+extern s32 D_8002FDE0; extern char gEmptyStringC00[];
 typedef struct { u8 b[16]; } E;
 typedef struct { VE *vt; u8 ok; u8 p[3]; E *e; u8 q[8]; s32 n; } S;
 
@@ -15,7 +15,7 @@ s32 resetAndAllocEntries(S *owner, s32 n) {
     pushMemRegion(D_8002FDE0);
     owner->e = allocMemBlock(n * sizeof(E));
     popMemRegion();
-    if (owner->e == 0) fatalError(D_80000C00, 0, 0, 0);
+    if (owner->e == 0) fatalError(gEmptyStringC00, 0, 0, 0);
     memset(owner->e, 0, n * sizeof(E));
     owner->n = n;
     owner->ok = 1;

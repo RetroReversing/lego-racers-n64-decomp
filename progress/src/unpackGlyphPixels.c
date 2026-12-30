@@ -322,7 +322,7 @@ extern "C" {
 void qsort(void* base, S32L nmemb, S32L size, S32L (*compar)(const void*, const void*));
 int sprintf(char* dst, const char* fmt, ...);
 extern void* D_8006F620;
-extern const char D_80001530[];
+extern const char kF64Two32AlFx[];
 void pushMemRegion(void*);
 void popMemRegion(void);
 extern u8* D_8006F628;
@@ -441,7 +441,7 @@ struct GolFontBase {
 extern "C" RenderTarget D_80082860;
 extern "C" RenderTarget D_80083738;
 extern "C" DrawSurface D_8009C070;
-extern "C" DrawSurface* bitmapInfo;
+extern "C" DrawSurface* gFontDrawSurface;
 extern "C" S32L func_800178D0(GolFontBase* self, U32L* a1, u8* a2, S32L stride, S32L arg4);
 extern "C" void func_800179CC(GolFontBase* self, void* arg2, GolSurfaceFormat* fmt);
 extern "C" S32L func_80019648(GolFontBase* self, S32L* buf, u8* addr, S32L pitch, S32L x);
@@ -452,7 +452,7 @@ extern "C" { void *allocMemBlock(unsigned long); void freeMemBlock(void*); char 
 
 extern "C" void unpackGlyphPixels(GolFontBase* font, S32L* pixels, u8* src, S32L stride) {
     /* Unpacks one glyph column into pixels, one value per row: 4-bit glyphs keep the high nibble, other depths take the bitDepth-masked 32-bit read. */
-    u16 bitDepth = bitmapInfo->hdr.bitDepth;
+    u16 bitDepth = gFontDrawSurface->hdr.bitDepth;
     U32L i;
 
     if (bitDepth == 4) {

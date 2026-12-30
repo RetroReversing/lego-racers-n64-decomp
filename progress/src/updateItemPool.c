@@ -1,6 +1,6 @@
 typedef struct { u8 type; u8 pad; u16 x2, x4, state, prev, xa, cur, next; } Item;
 typedef struct { u8 p[0xDC]; u8 flags; u8 q[0xDC8 - 0xDD]; s32 frame; Item *items; Item **order; u8 r[0x40]; s32 count; } S;
-extern s32 vertexBuffer;
+extern s32 gItemPoolFrame;
 void splitAlignedQuads(S *);
 void quickSort(Item **, s32, s32, void *);
 void buildVertexBatches(S *, u32);
@@ -10,7 +10,7 @@ void compareFaceOrder(void);
 void updateItemPool(S *pool, u32 flags) {
     s32 i, n;
     for (i = pool->count; i < 0x672; i++) pool->order[i] = &pool->items[i];
-    vertexBuffer = pool->frame;
+    gItemPoolFrame = pool->frame;
     if (flags & 2) { splitAlignedQuads(pool); if (pool->flags & 1) return; }
     if (flags & 0x10) for (i = 0; i < pool->count; i++) if (pool->order[i]->state == 1) { Item *t; pool->count--; t = pool->order[i]; pool->order[i] = pool->order[pool->count]; pool->order[pool->count] = t; i--; }
     n = pool->count;

@@ -14,7 +14,7 @@ typedef s32 M2C_UNK32;
 
 s32 aiIsDmaBusy();                                /* extern */
 s32 osVirtualToPhysical(s32);                       /* extern */
-extern u8 aiLastBufferAligned;
+extern u8 gAiLastBufferAligned;
 
 /* Queues an audio buffer for DMA: returns -1 if the DMA is busy, otherwise programs the AI address and length registers and returns 0. */
 s32 osAiSetNextBuffer(s32 addr, s32 size) {
@@ -22,13 +22,13 @@ s32 osAiSetNextBuffer(s32 addr, s32 size) {
 
     if (aiIsDmaBusy() == 0) {
         dramAddr = addr;
-        if (aiLastBufferAligned != 0) {
+        if (gAiLastBufferAligned != 0) {
             dramAddr -= 0x2000;
         }
         if (!((addr + size) & 0x1FFF)) {
-            aiLastBufferAligned = 1;
+            gAiLastBufferAligned = 1;
         } else {
-            aiLastBufferAligned = 0;
+            gAiLastBufferAligned = 0;
         }
         AI_DRAM_ADDR_REG = osVirtualToPhysical(dramAddr);
         AI_LEN_REG = size;

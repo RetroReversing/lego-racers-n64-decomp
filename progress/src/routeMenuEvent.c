@@ -13,9 +13,9 @@ static __inline__ void st(P *p, s32 x, s32 y) { p->x = x; p->y = y; }
 static __inline__ P pr(R *r) { P p; p.x = r->x + r->w; p.y = r->y + r->h; return p; }
 /* Routes a menu event: first to the menu's own handler at its bottom-right corner, then, if that declines it, to the child chain at the same point relative to the chain's bounds. Returns 1 if handled. */
 s32 routeMenuEvent(S *menu, E *ev) {
-    void *menuData = &menu->m->l; C *child; void *menuAlias; P anchor, *chainBounds; R *rect; s32 x, y; menuAlias = menuData; child = findMenuChildHead(menuData);
+    void *menuData = &menu->m->l; C *child; void *menuAlias; P anchor, *gChainBounds; R *rect; s32 x, y; menuAlias = menuData; child = findMenuChildHead(menuData);
     rect = &menu->r; x = rect->x + rect->w; y = rect->y + rect->h; anchor.x = x; anchor.y = y;
-    if (ev->t) { if (a1(menu->m, menuData, ev, anchor.x, anchor.y)) return 1; if (child) { chainBounds = computeChainBounds(child); if (b1(child, ev, anchor.x - chainBounds->x, anchor.y - chainBounds->y)) return 1; } }
-    else { if (a2(menu->m, menuAlias, ev, anchor.x, anchor.y)) return 1; if (child) { chainBounds = computeChainBounds(child); if (b2(child, ev, anchor.x - chainBounds->x, anchor.y - chainBounds->y)) return 1; } }
+    if (ev->t) { if (a1(menu->m, menuData, ev, anchor.x, anchor.y)) return 1; if (child) { gChainBounds = computeChainBounds(child); if (b1(child, ev, anchor.x - gChainBounds->x, anchor.y - gChainBounds->y)) return 1; } }
+    else { if (a2(menu->m, menuAlias, ev, anchor.x, anchor.y)) return 1; if (child) { gChainBounds = computeChainBounds(child); if (b2(child, ev, anchor.x - gChainBounds->x, anchor.y - gChainBounds->y)) return 1; } }
     return 0;
 }

@@ -25,7 +25,7 @@ typedef struct
   u8 *detune;
   s32 wave_list;
 } MusPtrBank;
-extern f64 D_80000FE0;
+extern f64 kF64CentsPerSemitone;
 void addToNonZeroEntries(s32 *p, s32 a, s32 n);
 void osWritebackDCacheAll(void);
 
@@ -49,7 +49,7 @@ void relocateMusBank(unsigned int bankAddr, s32 waveBase)
   i = 0;
   if (bank->count > 0)
   {
-    centsPerSemitone = D_80000FE0;
+    centsPerSemitone = kF64CentsPerSemitone;
     do
     {
       p = bank->detune + (i * 4);

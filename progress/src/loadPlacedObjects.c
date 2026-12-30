@@ -6,7 +6,7 @@ typedef struct { s32 id; s32 unk4; s32 link; f32 pos[3]; s32 intA; s32 intB; f32
 typedef struct { s32 count; } NameTableRef;
 
 extern s32 ENTRY_MEM_REGION;
-extern char OBJECT_ERROR_FILE[];
+extern char gObjectErrorFileName[];
 void pushMemRegion(s32);
 void popMemRegion(void);
 void *allocMemBlock(u32);
@@ -44,7 +44,7 @@ void loadPlacedObjects(ObjectList *list, GolFileParser *parser, s32 mirrorY) {
     pushMemRegion(ENTRY_MEM_REGION);
     list->objects = allocObjectArray(list->count);
     popMemRegion();
-    if (!list->objects) fatalError(OBJECT_ERROR_FILE, 0, 0, 0);
+    if (!list->objects) fatalError(gObjectErrorFileName, 0, 0, 0);
     i = 0;
     while (1) {
         if (i >= list->count) break;

@@ -4,7 +4,7 @@ typedef struct { u16 *x0; u16 x4, x6, x8, xa; } Sub; typedef struct { char p[0x3
 typedef struct { char p[0xA18]; f32 xa18; char q[0xCCC-0xA1C]; s32 xccc; char r[0xCE0-0xCD0]; u8 nlaps; char t[3]; s32 lap; s32 xce8; u32 laps[5]; s32 xd00; u32 xd04; char u[0xD50-0xD08]; s32 item; char v[0xD7C-0xD54]; s32 xd7c; u32 xd80; } Race;
 typedef struct { O *o; void *x4; Res *res; void *names; Sub *text; Sub name; Font *f1, *f2; s32 x28; Race *race; s32 x30; s32 dt; u8 x38, x39, x3a, x3b, x3c; char x3d[9], x46[9], x4f[9], x58[9], x61[15]; s32 cd; s32 x74; f32 x78; s32 x7c, x80; u32 x84, x88; s32 x8c, x90; s32 p94[4];
  s32 xa4, xa8, xac, xb0, xb4, xb8, xbc, xc0, xc4, xc8, xcc, xd0, xd4, xd8, xdc, xe0, xe4, xe8; f32 xec, xf0, xf4, xf8; f32 pfc[4]; f32 x10c, x110, x114; s32 p118[9]; s32 x13c; } S;
-void setTextFromString(void *, Sub *); void measureTextWidth(Font *, Sub *, s32 *, s32 *); void func_8011947C(void *, s32); s32 copyNameToTable(void *, void *, u16); s32 sprintf(char *, const char *, ...);
+void setTextFromString(void *, Sub *); void measureTextWidth(Font *, Sub *, s32 *, s32 *); void sendCarEvent(void *, s32); s32 copyNameToTable(void *, void *, u16); s32 sprintf(char *, const char *, ...);
 void writeTimeString(S *, char *, u32); s32 drawLabel(S *, char *, s32, s32); void drawNeedleDial(S *); void drawRadarOverlay(S *); void drawMinimapOverlay(S *);
 extern void *D_800CCFCC[]; extern u16 D_800CCFEC[]; extern char D_800CCF70[], D_800CCF78[];
 #define DR(T, F, X, Y, A, B) ((void (*)(void *, Sub *, Font *, s32, s32, f32, f32, s32, s32))s->o->vt[27].f)((char *)s->o + s->o->vt[27].d, T, F, X, Y, A, B, 0, 0)
@@ -20,11 +20,11 @@ extern void *D_800CCFCC[]; extern u16 D_800CCFEC[]; extern char D_800CCF70[], D_
         if (n < 3) { setTextFromString(D_800CCFCC[2 - n], s->text); measureTextWidth(s->f2, s->text, &w, &h); f *= s->xf8; sx = s->x10c * f; sy = s->x114 * f;
             c.r = c.g = 255; c.a = 255; c.b = 0; w = sx * w; h = sy * h; s->f2->col = c;
             if (s->x13c) DR(s->text, s->f2, s->xa4 - ((u32)w >> 1), s->xc4 - ((u32)h >> 2), sx, sy);
-            c.b = 255; s->f2->col = c; if (cd == 1 || cd / 1000 != n) { if (s->x4) func_8011947C(s->x4, 0); }
+            c.b = 255; s->f2->col = c; if (cd == 1 || cd / 1000 != n) { if (s->x4) sendCarEvent(s->x4, 0); }
         } else if (n < 5) { if (n < 4) f = 1.8f; NAME(0x29); measureTextWidth(s->f2, &s->name, &w, &h); f *= s->xf8; sx = s->x10c * f; sy = s->x114 * f;
             c.r = c.g = 255; c.a = 255; c.b = 0; w = sx * w; h = sy * h; s->f2->col = c;
             if (s->x13c) DR(&s->name, s->f2, s->xa4 - ((u32)w >> 1), s->xc4 - ((u32)h >> 2), sx, sy);
-            c.b = 255; s->f2->col = c; if (s->x4 && n == 3 && cd / 1000 != n) func_8011947C(s->x4, 15);
+            c.b = 255; s->f2->col = c; if (s->x4 && n == 3 && cd / 1000 != n) sendCarEvent(s->x4, 15);
         } else s->cd = 0;
     } else if (cd < 0) { NAME(0x28); measureTextWidth(s->f2, &s->name, &w, &h); sx = s->x10c * s->xf8; sy = s->x114 * s->xf8; w = sx * w; h = sy * h;
         if (s->x13c) DR(&s->name, s->f2, s->xa4 - ((u32)w >> 1), s->xc4 - ((u32)h >> 2), sx, sy);

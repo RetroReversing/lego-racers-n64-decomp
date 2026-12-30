@@ -18,11 +18,11 @@ extern f32 m2c_fbits;
 
 void resetDerivedObjectState(void *); /* matched callee */
 M2C_UNK initBaseObject();                            /* extern */
-extern M2C_UNK D_80000B48;
+extern M2C_UNK gDerivedObjectRomVtable;
 
 /* Runs the base init, installs this type's vtable at 0x28, then calls resetDerivedObjectState. */ /* Runs the base object init, installs this type's vtable, and clears its state fields. Returns the object. */ s32 initDerivedObject(void *object) {
     initBaseObject();
-    M2C_FIELD(object, M2C_UNK **, 0x28) = &D_80000B48;
+    M2C_FIELD(object, M2C_UNK **, 0x28) = &gDerivedObjectRomVtable;
     resetDerivedObjectState(object);
     return (s32) object;
 }

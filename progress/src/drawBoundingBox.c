@@ -17,7 +17,7 @@ typedef struct BoxOwner {
     BoxDrawState *draw;
 } BoxOwner;
 
-extern s32 boxCorners;
+extern s32 gBoxCorners;
 
 /* Draws an object's bounding box: computes the corners, sets up the draw state, runs each queued draw command, then finishes the batch. */
 void drawBoundingBox(s32 ctx, BoxOwner *owner) {
@@ -28,7 +28,7 @@ void drawBoundingBox(s32 ctx, BoxOwner *owner) {
     computeBoxCorners();
     draw = owner->draw;
     state = owner->state;
-    collectBoxLeaves(draw, &boxCorners, 5);
+    collectBoxLeaves(draw, &gBoxCorners, 5);
     beginSegmentMotion(ctx, state);
     cmd = draw->cmds;
     if (cmd != NULL) {

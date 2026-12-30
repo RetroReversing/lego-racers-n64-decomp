@@ -15,7 +15,7 @@ extern f32 m2c_fbits;
 #define M2C_OVERFLOW(a) (0)
 #endif
 
-M2C_UNK func_80101D5C(void *);                      /* extern */
+M2C_UNK steerActorTurn(void *);                      /* extern */
 M2C_UNK func_80102070(void *);                      /* extern */
 
 void func_80102268(void *arg0, u32 arg1) {
@@ -28,6 +28,6 @@ void func_80102268(void *arg0, u32 arg1) {
         M2C_FIELD(arg0, u32 *, 0x64) = (u32) (temp_v1 - arg1);
     }
     M2C_FIELD(arg0, s32 *, 0x68) = (s32) (M2C_FIELD(arg0, s32 *, 0x68) + arg1);
-    func_80101D5C(arg0);
+    steerActorTurn(arg0);
     func_80102070(arg0);
 }

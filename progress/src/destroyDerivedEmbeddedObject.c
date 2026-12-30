@@ -18,10 +18,10 @@ extern f32 m2c_fbits;
 
 void resetRecordValuesHook(void); /* matched callee */
 M2C_UNK destroyEmbeddedObjectB(void *, M2C_UNK); /* extern */
-extern M2C_UNK recordVtable;
+extern M2C_UNK sDerivedRecordVtable;
 
 /* Destroys an object of a derived type: installs the derived vtable at +0x1C, runs the base destroy, then destroyEmbeddedObjectB. */ void destroyDerivedEmbeddedObject(void *object, M2C_UNK flags) {
-    M2C_FIELD(object, M2C_UNK **, 0x1C) = &recordVtable;
+    M2C_FIELD(object, M2C_UNK **, 0x1C) = &sDerivedRecordVtable;
     resetRecordValuesHook();
     destroyEmbeddedObjectB(object, flags);
 }

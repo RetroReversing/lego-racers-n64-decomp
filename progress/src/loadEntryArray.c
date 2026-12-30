@@ -11,7 +11,7 @@ typedef struct { char pad[0x28]; VE *vt; char p1[0x44-0x2C]; char buf[8]; } Rd;
 s32 readArrayCount(Rd *); s32 readInt(Rd *); void expectToken(Rd *, s32); void copyFixedString(void *, void *, s32);
 static __inline__ s32 rget(Rd *r) { return (s32)r->vt[20].f((u8 *)r + r->vt[20].d); }
 static __inline__ void rerr(Rd *r, s32 k) { r->vt[19].f((u8 *)r + r->vt[19].d, k); }
-typedef struct { u8 b[48]; } E; typedef struct S { s32 x0, x4, x8, xc, x10, x14, x18, x1c, x20; u8 p[64-0x24]; u32 n; u8 q[116-64-4]; E *e; } S; typedef struct { s32 a; s32 b[3]; S *s; s32 x24, x28, fl; } L; extern s32 ENTRY_MEM_REGION; extern char OBJECT_ERROR_FILE[]; void initDerivedPlacedObject(E *); void loadEntrySlot(E *, L *); f32 readFloat(Rd *);
+typedef struct { u8 b[48]; } E; typedef struct S { s32 x0, x4, x8, xc, x10, x14, x18, x1c, x20; u8 p[64-0x24]; u32 n; u8 q[116-64-4]; E *e; } S; typedef struct { s32 a; s32 b[3]; S *s; s32 x24, x28, fl; } L; extern s32 ENTRY_MEM_REGION; extern char gObjectErrorFileName[]; void initDerivedPlacedObject(E *); void loadEntrySlot(E *, L *); f32 readFloat(Rd *);
 static __inline__ u32 nx(Rd *r) { u32 t = rget(r); return t; }
 typedef struct { s32 n; } Tb; void *findNameTableEntry(Tb *, char *);
 static __inline__ void *fnd(Tb *t, char *n) { if (!t->n) return 0; return findNameTableEntry(t, n); }
@@ -21,7 +21,7 @@ static __inline__ E *vn(s32 n) { E *b, *p; s32 i; u8 *h = allocMemBlock(n * size
 /* Reads a counted table of tagged entries into a freshly allocated array, one record per entry. */
 void loadEntryArray(S *s, Rd *r) {
     u32 i, j, t; L l;
-    s->n = readArrayCount(r); pushMemRegion(ENTRY_MEM_REGION); s->e = vn(s->n); popMemRegion(); if (!s->e) fatalError(OBJECT_ERROR_FILE, 0, 0, 0);
+    s->n = readArrayCount(r); pushMemRegion(ENTRY_MEM_REGION); s->e = vn(s->n); popMemRegion(); if (!s->e) fatalError(gObjectErrorFileName, 0, 0, 0);
     i = 0;
     while (1) { if (i >= s->n) break;
         expectToken(r, 0x27); l.a = readInt(r); t = nx(r); l.fl = 0; if (t == 0x3C) { l.fl = 1; expectToken(r, 5); } else if (t != 5) rerr(r, 5); for (j = 0; j < 3; j++) l.b[j] = -1; l.s = s; l.x24 = -1; l.x28 = 0;

@@ -18,10 +18,10 @@ extern f32 m2c_fbits;
 
 void destroyObjectBlock(void *, s32); /* matched callee */
 M2C_UNK freeObjectList();                            /* extern */
-extern M2C_UNK objectListVtable;
+extern M2C_UNK sObjectListVtable;
 
 /* Destroys an object-list object: sets its vtable, frees its list entries, then runs the base destructor. */ void destroyObjectListObject(void *arg0, s32 arg1) {
-    M2C_FIELD(arg0, M2C_UNK **, 4) = &objectListVtable;
+    M2C_FIELD(arg0, M2C_UNK **, 4) = &sObjectListVtable;
     freeObjectList();
     destroyObjectBlock(arg0, arg1);
 }

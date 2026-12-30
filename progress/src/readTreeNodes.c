@@ -7,7 +7,7 @@ typedef struct { s16 vec[6]; u16 unkC; u16 unkE; u16 children[2]; } TreeNode;
 typedef struct { u32 count; TreeNode *nodes; } TreeTable;
 
 extern s32 treeMemRegion;
-extern char treeAllocErrorMsg[];
+extern char gTreeAllocErrorMsg[];
 s32 readArrayCount(void *);
 s32 readInt(void *);
 void pushMemRegion(s32), popMemRegion(void), fatalError(void *, s32, s32, s32), setVec3FromInts(void *, s32, s32, s32), expectToken(void *, s32);
@@ -27,7 +27,7 @@ void readTreeNodes(TreeTable *table, Reader *reader) {
     pushMemRegion(treeMemRegion);
     table->nodes = allocMemBlock(table->count * sizeof(TreeNode));
     popMemRegion();
-    if (!table->nodes) fatalError(treeAllocErrorMsg, 0, 0, 0);
+    if (!table->nodes) fatalError(gTreeAllocErrorMsg, 0, 0, 0);
     for (i = 0; i < table->count; i++) {
         s32 a, b;
         for (j = 0; j < 2; j++) {

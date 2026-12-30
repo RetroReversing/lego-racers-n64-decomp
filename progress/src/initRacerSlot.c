@@ -25,7 +25,7 @@ typedef struct RacerSlot {
 } RacerSlot;
 
 extern char D_800CCD10[], D_800CCD14[];
-extern s32 storedWordE;
+extern s32 gRacerSlotMemRegion;
 void releaseRacerSlot(RacerSlot *slot);
 void *allocInMemRegion(s32 size);
 void pushMemRegion(s32 region);
@@ -44,7 +44,7 @@ void initRacerSlot(RacerSlot *slot, s32 racerId, Object *owner, s32 flagA, s32 f
         releaseRacerSlot(slot);
 
     {
-        s32 region = storedWordE;
+        s32 region = gRacerSlotMemRegion;
         slot->owner = owner;
         pushMemRegion(region);
     }

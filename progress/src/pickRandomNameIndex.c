@@ -1,6 +1,6 @@
 typedef struct { char pad[0xd0]; s32 stringTable; } NameObjectHead;
 typedef struct { char c[40]; } NameEntry;
-extern u16 randomNameStringIds[];
+extern u16 sRandomNameStringIds[];
 extern u32 randomTableIndex;
 extern u16 randomTable[];
 NameEntry *findNameTableEntry(void *table, void *name);
@@ -30,7 +30,7 @@ s32 pickRandomNameIndex(char *obj) {
         *(u16 *)(obj + 0x4d48) = 0;
     } else {
         u32 roll = rnd() % 8;
-        copyNameToTable(((NameObjectHead *)obj)->stringTable, strBuf, randomNameStringIds[(u16)roll]);
+        copyNameToTable(((NameObjectHead *)obj)->stringTable, strBuf, sRandomNameStringIds[(u16)roll]);
     }
     copyBufferName(strBuf, nameBuf);
     index = nameTableIndex(obj + 0x4cf8, nameBuf);

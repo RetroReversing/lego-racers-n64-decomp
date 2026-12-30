@@ -19,11 +19,11 @@ extern f32 m2c_fbits;
 
 void clearBasicObjectCounters(void *); /* matched callee */
 M2C_UNK initBasicObject();                            /* extern */
-extern M2C_UNK gCountedBasicVtable;
+extern M2C_UNK gCountedBasicObjectVtable;
 
-/* Initializes a basic object, sets gCountedBasicVtable at +8, and clears its counters. Returns obj. */ void *initCountedBasicObject(void *obj) {
+/* Initializes a basic object, sets gCountedBasicObjectVtable at +8, and clears its counters. Returns obj. */ void *initCountedBasicObject(void *obj) {
     initBasicObject();
-    M2C_FIELD(obj, M2C_UNK **, 8) = &gCountedBasicVtable;
+    M2C_FIELD(obj, M2C_UNK **, 8) = &gCountedBasicObjectVtable;
     clearBasicObjectCounters(obj);
     return obj;
 }

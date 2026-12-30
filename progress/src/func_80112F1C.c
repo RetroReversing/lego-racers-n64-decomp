@@ -1,7 +1,0 @@
-#define P(p,o) (*(u8 **)((u8 *)(p) + (o)))
-typedef struct { f32 x, y, z; } V3; typedef struct { s32 x, y, z; } I3; typedef struct { s16 d; s16 i; void (*f)(void *, ...); } VE; typedef struct { s16 d; s16 i; s32 (*f)(void *, ...); } VS; typedef struct { s16 d; s16 i; u8 *(*f)(void *, ...); } VP;
-typedef struct { u8 p[0x1A8]; I3 v; u8 q[0x70]; } WP; typedef struct { u8 c[8]; } N8; typedef struct { u8 pad[0x248]; void *a[4]; N8 b[4]; s32 c[4]; u8 pad2[0xC]; void *x294; void *x298; } T;
-s32 func_80001AC8(void *, void *, s32); void func_800421EC(void *, void *); s32 func_80041F54(void *, void *); void *func_80041F74(void *, void *, s32, s32, s32); void func_80041634(void *, void *);
-static __inline__ void at(u8 *o, u8 *x) { VE *t; if (x) { t = (VE *)P(o, 0x24); t[0x12].f(o + t[0x12].d, x + 0x168); } }
-static __inline__ void sp(u8 *q, V3 *v) { if (q) func_80041634(q, v); }
-void func_80112F1C(T *a, u32 i, N8 *n) { V3 v; if (a->a[i]) { if (!func_80001AC8(&a->b[i], n, 8)) return; func_800421EC(a->x294, a->a[i]); a->a[i] = 0; } *(N8 *)(i * 8 + (u32)a + 0x258) = *n; if (func_80041F54(a->x294, n)) { a->a[i] = func_80041F74(a->x294, n, 0, 0, 0); a->c[i] = 1; } else if (func_80041F54(a->x298, n)) { a->a[i] = func_80041F74(a->x298, n, 0, 0, 0); a->c[i] = 0; } if (a->a[i]) { { u8 *w = P(a, 0x1F4); w += i * 0x70; *(I3 *)&v = *(I3 *)(w + 0x1A8); } at(P(a, 0x44), P(a->a[i], 0)); sp(P(a->a[i], 0), &v); } }

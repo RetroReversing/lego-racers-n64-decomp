@@ -18,10 +18,10 @@ extern f32 m2c_fbits;
 
 M2C_UNK initRangeObject(s32);                         /* extern */
 M2C_UNK resetLoadState(void *);  /* extern */
-extern M2C_UNK handleObjectVtable;
+extern M2C_UNK gHandleObjectVtable;
 
 /* Initialises a handle object: sets its vtable at +0x2A0, initialises the range object at +8, and resets its load state. */ void *initHandleObject(void *handle) {
-    M2C_FIELD(handle, M2C_UNK **, 0x2A0) = &handleObjectVtable;
+    M2C_FIELD(handle, M2C_UNK **, 0x2A0) = &gHandleObjectVtable;
     initRangeObject(handle + 8);
     resetLoadState(handle);
     return handle;

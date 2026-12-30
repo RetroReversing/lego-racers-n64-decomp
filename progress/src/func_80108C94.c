@@ -15,10 +15,10 @@ extern f32 m2c_fbits;
 #define M2C_OVERFLOW(a) (0)
 #endif
 
-M2C_UNK func_800FB6C8(void *);                      /* extern */
+M2C_UNK drawNamedPanel(void *);                      /* extern */
 
 void func_80108C94(void *arg0) {
     if (M2C_FIELD(arg0, s32 *, 0x3098) != 0) {
-        func_800FB6C8(arg0 + 0x302C);
+        drawNamedPanel(arg0 + 0x302C);
     }
 }

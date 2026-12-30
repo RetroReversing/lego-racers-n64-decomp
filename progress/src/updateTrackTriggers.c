@@ -11,8 +11,8 @@ typedef struct { s32 unk0, ownerId, unk8, state; char box[0x28]; Track *track; s
 extern void updateZoneHookIfMode3(TriggerObj *, u32), setBoxCenter(void *, Vec3 *), spawnNamedEffect(s32, char *, Vec3 *, s32, s32), updateEntriesById(s32, s32, s32, Vec3 *), func_80119590(s32, Marker *);
 extern Marker *allocSoundVoice(s32, s32);
 extern char effectName[];
-extern Vec3 emitterOffsets[];
-extern f32 triggerHi[], triggerLo[];
+extern Vec3 gEmitterOffsets[];
+extern f32 triggerHi[], sTrackTriggerLo[];
 #define VCALL1(p, k, a) (p)->vt[k].f((char *)(p) + (p)->vt[k].d, a)
 #define VCALL2(p, k, a, b) (p)->vt[k].f((char *)(p) + (p)->vt[k].d, a, b)
 static __inline__ void setMarkerRadii(Marker *m, f32 minSq, f32 maxSq) { m->radiusMinSq = minSq; m->radiusMaxSq = maxSq; }
@@ -46,8 +46,8 @@ void updateTrackTriggers(TriggerObj *o, u32 frameTime)
 
     if (o->effectTimer == 0) {
         for (i = 0; i < 3; i++) {
-            if (triggerLo[i] < progress && progress < triggerHi[i]) {
-                emitterOffset = emitterOffsets[i];
+            if (sTrackTriggerLo[i] < progress && progress < triggerHi[i]) {
+                emitterOffset = gEmitterOffsets[i];
                 if (o->mirrored) emitterOffset.y = -emitterOffset.y;
                 spawnNamedEffect(o->effectList, effectName, &emitterOffset, 0, 0);
                 o->effectTimer = 800;
@@ -60,8 +60,8 @@ void updateTrackTriggers(TriggerObj *o, u32 frameTime)
         i = 0;
         while (1) {
             if (i >= 3) break;
-            if (triggerLo[i] < progress && progress < triggerLo[i] + 10.0f) {
-                emitterOffset = emitterOffsets[i];
+            if (sTrackTriggerLo[i] < progress && progress < sTrackTriggerLo[i] + 10.0f) {
+                emitterOffset = gEmitterOffsets[i];
                 if (o->mirrored) emitterOffset.y = -emitterOffset.y;
                 updateEntriesById(o->ownerId, 0x2B, 0x2B, &emitterOffset);
                 o->markerTimer = 400;
@@ -72,7 +72,7 @@ void updateTrackTriggers(TriggerObj *o, u32 frameTime)
             }
             if (triggerHi[i] < progress && progress < triggerHi[i] + 10.0f) {
                 Marker *newMarker;
-                emitterOffset = emitterOffsets[i];
+                emitterOffset = gEmitterOffsets[i];
                 if (o->mirrored) emitterOffset.y = -emitterOffset.y;
                 updateEntriesById(o->ownerId, 0x2B, 0x2B, &emitterOffset);
                 o->markerTimer = 400;

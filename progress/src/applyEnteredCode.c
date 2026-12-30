@@ -1,4 +1,4 @@
-extern char *cheatCodeStrings[];
+extern char *gCheatCodeStrings[];
 s32 compareStrings(char *a, char *b);
 void copyStringToBuffer(void *src, char *dst);
 
@@ -13,7 +13,7 @@ void applyEnteredCode(char *state) {
     codeIndex = 0;
     enteredText[13] = 0;
     for (; codeIndex < 13; codeIndex++) {
-        if (!compareStrings(cheatCodeStrings[codeIndex], enteredText)) {
+        if (!compareStrings(gCheatCodeStrings[codeIndex], enteredText)) {
             if (codeIndex < 12) {
                 u32 optionBit = 1 << codeIndex;
                 if (OPTION_FLAGS & optionBit) OPTION_FLAGS &= ~optionBit;

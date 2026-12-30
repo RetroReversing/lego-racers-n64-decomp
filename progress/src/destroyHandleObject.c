@@ -18,10 +18,10 @@ extern f32 m2c_fbits;
 
 void freeHeapBlock(s32); /* matched callee */
 M2C_UNK releaseEntryHandle();        /* extern */
-extern M2C_UNK handleObjectVtable;
+extern M2C_UNK gHandleObjectVtable;
 
 /* Destroys a handle object: resets its vtable, releases the entry handle, and frees the block when bit 0 of flags is set. */ void destroyHandleObject(void *obj, s32 flags) {
-    M2C_FIELD(obj, M2C_UNK **, 0x2A0) = &handleObjectVtable;
+    M2C_FIELD(obj, M2C_UNK **, 0x2A0) = &gHandleObjectVtable;
     releaseEntryHandle();
     if (flags & 1) {
         freeHeapBlock((s32) obj);

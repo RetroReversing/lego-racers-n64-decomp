@@ -42,7 +42,7 @@ static __inline__ void hold(u8 *o, void *p) { W(o,0x8C) = (s32)p; VC(o,0x98,0xA8
 static __inline__ s32 gk(K *e) { return e->k; } typedef struct { u8 b[0xE2C]; } Q;
 static __inline__ s32 ff(u8 *q) { s32 g = 0; if (!(W(q,0xD04) & 0x10)) g = hasnt(q, 0x200000); return g; }
 s32 fatalError(); s32 isTableEntryValid(); s32 findNameTableEntry(); 
-X(updateCameraTransform) X(func_800FC358) X(mat3_to_quat) void quat_nlerp(void *, void *, f32, void *); X(quatToMat3) X(func_800FC16C) X(func_800FBFD8) X(normalizeVec2) f32 sinf32(f32); f32 cosf32(f32); f32 func_800FCB24(f32, f32); X(func_800FBDC0) X(func_800FC618)
+X(updateCameraTransform) X(updatePartSway) X(mat3_to_quat) void quat_nlerp(void *, void *, f32, void *); X(quatToMat3) X(func_800FC16C) X(func_800FBFD8) X(normalizeVec2) f32 sinf32(f32); f32 cosf32(f32); f32 func_800FCB24(f32, f32); X(func_800FBDC0) X(func_800FC618)
 typedef struct { s32 b[12]; } M12; typedef struct { s32 b[4]; } Q4;
 static __inline__ void addv(VF3 *a, VF3 *b, VF3 *r) { r->x = a->x + b->x; r->y = a->y + b->y; r->z = a->z + b->z; }
 static __inline__ void neg(VF3 *a) { a->x = -a->x; a->y = -a->y; a->z = -a->z; }
@@ -55,7 +55,7 @@ static __inline__ f32 mx3(f32 a, f32 b, f32 q) { f32 r = a; r += q * b; return r
 static __inline__ f32 mx4(f32 a, f32 b, f32 q) { f32 t = q * b; return a + t; }
 static __inline__ void ad(f32 *a, f32 b) { *a += b; }
 void func_800FCC78(u8 *a, f32 t) { VF3 d, dir, up, pos, e; f32 k, ang; if (!W(a,0xD4)) { F(u8,a,0) = 1; return; } if (W(W(a,0x148),0x24)) { updateCameraTransform(W(a,0x148)); return; } if (t <= 0.0f) { if (!(F(u8,a,0) & 1)) return; t = 0.0f; }
-F(u8,a,1) = F(u8,a,0); F(u8,a,0) = F(u8,a,0) & 0xF0; if (t > 100.0f) F(f32,a,0xCC) = 100.0f; else F(f32,a,0xCC) = t; W(a,0xD0) = (s32)F(f32,a,0xCC); func_800FC358(a);
+F(u8,a,1) = F(u8,a,0); F(u8,a,0) = F(u8,a,0) & 0xF0; if (t > 100.0f) F(f32,a,0xCC) = 100.0f; else F(f32,a,0xCC) = t; W(a,0xD0) = (s32)F(f32,a,0xCC); updatePartSway(a);
 if (F(u8,a,2)) { F(M12,a,0x88) = F(M12,a,0x48); F(Q4,a,0xB8) = F(Q4,a,0x78); }
 switch (F(u8,a,2)) { case 0: { VC(OB,0x24,0x10), a + 0xE4); if (F(f32,a,0xC8) == 0.0f) { mat3_to_quat(a + 0x88, a + 0xB8); mat3_to_quat(a + 8, a + 0x38); } F(f32,a,0xC8) = F(f32,a,0xC8) + F(f32,a,0xCC); if (F(f32,a,0xC8) > 2000.0f) { F(f32,a,0xC8) = 2000.0f; k = 1.0f; } else k = F(f32,a,0xC8) / 2000.0f;
 sub((VF3 *)(a + 0x2C), (VF3 *)(a + 0xAC), &d); scale(&d, k, &e); addv((VF3 *)(a + 0xAC), &e, (VF3 *)(a + 0x6C)); quat_nlerp(a + 0xB8, a + 0x38, k, a + 0x78); quatToMat3(a + 0x78, a + 0x48); func_800FC16C(a); func_800FBFD8(a); return; }

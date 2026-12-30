@@ -18,7 +18,7 @@ extern void pushMemRegion(s32), popMemRegion(void);
 extern void freeMeshParts(MeshData *);
 extern void readMeshPart(MeshPart *, TokenReader *);
 extern void initMeshPart(MeshPart *);
-extern s32 storedWordJ;
+extern s32 meshPartMemRegion;
 
 static __inline__ s32 *setArrayCount(s32 *block, s32 count) { block += 2; block[-2] = count; return block; }
 
@@ -53,7 +53,7 @@ void readMeshData(MeshData *mesh, TokenReader *reader) {
             break;
         case TOKEN_PART_LIST:
             mesh->partCount = readArrayCount(reader);
-            pushMemRegion(storedWordJ);
+            pushMemRegion(meshPartMemRegion);
             mesh->parts = allocPartArray(mesh->partCount);
             popMemRegion();
             for (i = 0; i < mesh->partCount; i++) readMeshPart(&mesh->parts[i], reader);

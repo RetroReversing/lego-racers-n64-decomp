@@ -17,11 +17,11 @@ extern f32 m2c_fbits;
 #endif
 
 M2C_UNK initObjectListBase();                            /* extern */
-extern M2C_UNK objectListVtable;
+extern M2C_UNK sObjectListVtable;
 
 /* Resets an object list to empty: sets its vtable and zeroes its count, buffer and head. */ s32 initObjectList(void *list) {
     initObjectListBase();
-    M2C_FIELD(list, M2C_UNK **, 4) = &objectListVtable;
+    M2C_FIELD(list, M2C_UNK **, 4) = &sObjectListVtable;
     M2C_FIELD(list, s32 *, 8) = 0;
     M2C_FIELD(list, s32 *, 0xC) = 0;
     M2C_FIELD(list, s32 *, 0x10) = 0;

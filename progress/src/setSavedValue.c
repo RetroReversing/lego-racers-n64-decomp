@@ -1,6 +1,6 @@
-extern s32 gSavedValue;
+extern s32 gSavedMemRegion;
 
-/* Stores value in gSavedValue. No direct callers are known, so the global's purpose is unconfirmed. */
+/* Stores value in gSavedMemRegion. No direct callers are known, so the global's purpose is unconfirmed. */
 void setSavedValue(s32 value) {
-    gSavedValue = value;
+    gSavedMemRegion = value;
 }

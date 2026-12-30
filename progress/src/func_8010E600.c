@@ -1,5 +1,3 @@
-/* identical to doNothing (matched), with its names changed by decompdecomp */
-/* Empty placeholder, used where a table entry needs a callback that does nothing. */
-void func_8010E600(void) {
-
+s32 func_8010E600(void *a) {
+    return *(s32 *)((u8 *)a + 0xD44);
 }

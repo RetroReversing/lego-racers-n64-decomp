@@ -1,4 +1,4 @@
-extern u8 gOrthoMtx[]; extern s32 gRenderMemSize; void memset(void *, s32, s32); void guOrtho(void *, f32, f32, f32, f32, f32, f32, f32);
+extern u8 gOrthoProjMtx[]; extern s32 gRenderMemSize; void memset(void *, s32, s32); void guOrtho(void *, f32, f32, f32, f32, f32, f32, f32);
 #define RS_WORD(o) *(s32 *)(state + (o))
 #define RS_FLOAT(o) *(f32 *)(state + (o))
 
@@ -15,6 +15,6 @@ void initRenderState(u8 *state) {
     memset(state + 0x1A40, 0, 0x1C00);
     memset(state + 0x1A00, 0, 0x38);
     RS_FLOAT(0x1BC) = 1.0f; RS_WORD(0x1C0) = 0; RS_WORD(0x1C4) = 0; RS_WORD(0x1C8) = 0; RS_WORD(0x1CC) = 0; RS_FLOAT(0x1D0) = 1.0f; RS_WORD(0x1D4) = 0; RS_WORD(0x1D8) = 0; RS_WORD(0x1DC) = 0; RS_WORD(0x1E0) = 0; RS_FLOAT(0x1E4) = 1.0f; RS_WORD(0x1E8) = 0; RS_WORD(0x1EC) = 0; RS_WORD(0x1F0) = 0; RS_WORD(0x1F4) = 0; RS_FLOAT(0x1F8) = 1.0f;
-    guOrtho(gOrthoMtx, -5.0f, 5.0f, -5.0f, 5.0f, 1.0f, 10.0f, 1.0f);
+    guOrtho(gOrthoProjMtx, -5.0f, 5.0f, -5.0f, 5.0f, 1.0f, 10.0f, 1.0f);
     gRenderMemSize = 0x37000;
 }

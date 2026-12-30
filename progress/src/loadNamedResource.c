@@ -6,7 +6,7 @@ typedef void (*Fn)(void *, f32);
 void pushMemRegion(s32); void popMemRegion(void); void *allocMemBlock(u32); void fatalError(char *, s32, s32, s32);
 extern char D_800407C0[], D_800407C8[];
 extern u8 D_800407D8[];
-extern s32 codeScreenRegionE;
+extern s32 gCodeScreenRegionE;
 void initStreamObject(GolStream *); char *appendString(char *, char *); s32 openGolStream(GolStream *, char *, s32, s32);
 s32 readAt__9GolStreamUlPvUlPl(GolStream *, u32, void *, u32, u32 *); void golStreamClose(GolStream *); void destroyGolStreamBase(GolStream *, s32);
 void copyFixedString(void *, void *, s32);
@@ -33,7 +33,7 @@ void loadNamedResource(Resource *resource, char *name) {
     alignedSize = stream.fileSize;
     resource->size = alignedSize;
     alignedSize += alignedSize & 1;
-    pushMemRegion(codeScreenRegionE);
+    pushMemRegion(gCodeScreenRegionE);
     resource->data = allocMemBlock(alignedSize);
     popMemRegion();
     if (!resource->data) {

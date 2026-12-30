@@ -9,7 +9,7 @@ typedef struct {
     s32 sequences[16][16];
     u32 sequenceLen[16];
 } GolParser;
-extern const s32 arrayTokenTypes[];
+extern const s32 gArrayTokenTypes[];
 
 /* Returns the next token of the current repeated run: a stored sequence, the 4-entry array,
  * or one token type repeated. Clears the run's mode flags once its count is used up. */
@@ -24,7 +24,7 @@ s32 nextRepeatedToken__13GolFileParser(GolParser *p) {
         p->pos = 0;
     } else if (p->inArrayMode) {
         u32 i = p->pos;
-        r = arrayTokenTypes[i];
+        r = gArrayTokenTypes[i];
         i++;
         p->pos = i;
         if (i < 4u) return r;

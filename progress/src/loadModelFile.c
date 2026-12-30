@@ -426,7 +426,7 @@ class OtherBird : public GolFileParser {
 extern "C" void fatalError(const char*,int,int,int);
 extern "C" { void *allocMemBlock(unsigned long); void freeMemBlock(void*); char *appendString(char*,const char*); }
 extern "C" {
-extern char D_8003C4D8[], D_8003CE30[], kEmptyFileName[], D_80000D80[], D_8003D208[], D_8003DA38[], kEmptyString[];
+extern char D_8003C4D8[], D_8003CE30[], kEmptyFileName[], kEmptyFatalMsg[], D_8003D208[], D_8003DA38[], kEmptyString[];
 }
 extern "C" void loadMaterialTable(void*,GolRenderDevice*,GolFileParser*);
 extern "C" f32 readFloat(void*);

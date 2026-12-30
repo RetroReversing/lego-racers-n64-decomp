@@ -223,8 +223,8 @@ struct GolImgFile {
 };
 extern "C" char* strcpy(char* dst, const char* src);
 extern "C" char* appendString(char* dst, const char* src);
-extern "C" const char D_80001620[];
-extern "C" const char D_80001628[];
+extern "C" const char kF64OneResultBias[];
+extern "C" const char kF64FracToU16Scale[];
 extern "C" const char D_800016A4[];
 class GolPaletteBase {
   public:

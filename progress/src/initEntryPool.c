@@ -28,7 +28,7 @@ void pushMemRegion(void *);
 void popMemRegion(void);
 void initPoolEntry(PoolEntry *);
 void buildFreeList(EntryPool *);
-extern void *auxMemRegion;
+extern void *gAuxMemRegion;
 extern char D_8003D6B0[];
 
 static __inline__ void setViewScale(ViewState *view, f32 x, f32 y) { view->scaleY = y; view->scaleX = x; }
@@ -54,7 +54,7 @@ void initEntryPool(EntryPool *pool, Factory *factory, s32 arg, u32 extra, u32 pe
     initViewState(view, pool->object, 9.999999933815813e+36f);
     pool->object->x34 = 0.015625f;
     setViewScale(view, 1.0f, -1.0f);
-    pushMemRegion(auxMemRegion);
+    pushMemRegion(gAuxMemRegion);
     {
         u32 k = pool->pendingEntryCount;
         PoolEntry *block = allocMemBlock(k * sizeof(PoolEntry));

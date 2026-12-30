@@ -12,7 +12,7 @@ s32 readArrayCount(Rd *); s32 readInt(Rd *); void expectToken(Rd *, s32); void c
 static __inline__ s32 rget(Rd *r) { return (s32)r->vt[20].f((u8 *)r + r->vt[20].d); }
 static __inline__ void rerr(Rd *r, s32 k) { r->vt[19].f((u8 *)r + r->vt[19].d, k); }
 
-typedef struct { u8 b[52]; } E; typedef struct S { s32 x0, x4, x8, xc, x10, x14, x18, x1c, x20; u8 p[80-0x24]; u32 n; u8 q[132-80-4]; E *e; } S; typedef struct { s32 a; s32 b[3]; S *s; void *x24; s32 x28, fl, x30; } L; extern s32 ENTRY_MEM_REGION; extern char OBJECT_ERROR_FILE[]; void createPlacedObject(E *); void bindStateToObject(E *, L *); f32 readFloat(Rd *);
+typedef struct { u8 b[52]; } E; typedef struct S { s32 x0, x4, x8, xc, x10, x14, x18, x1c, x20; u8 p[80-0x24]; u32 n; u8 q[132-80-4]; E *e; } S; typedef struct { s32 a; s32 b[3]; S *s; void *x24; s32 x28, fl, x30; } L; extern s32 ENTRY_MEM_REGION; extern char gObjectErrorFileName[]; void createPlacedObject(E *); void bindStateToObject(E *, L *); f32 readFloat(Rd *);
 static __inline__ u32 nx(Rd *r) { u32 t = rget(r); return t; }
 typedef struct { s32 n; } Tb; void *findNameTableEntry(Tb *, char *);
 static __inline__ void *fnd(Tb *t, char *n) { if (!t->n) return 0; return findNameTableEntry(t, n); }
@@ -22,7 +22,7 @@ static __inline__ E *vn(s32 n) { E *b, *p; s32 i; u8 *h = allocMemBlock(n * size
 /* Reads a count-prefixed list of entries from the parser into list->e, resolving each entry's named references against the name tables. */
 void golLoadEntryList(S *list, Rd *reader) {
     u32 i, j, tok; s32 useAlt; L ent; char name[8];
-    list->n = readArrayCount(reader); pushMemRegion(ENTRY_MEM_REGION); list->e = vn(list->n); popMemRegion(); if (!list->e) fatalError(OBJECT_ERROR_FILE, 0, 0, 0);
+    list->n = readArrayCount(reader); pushMemRegion(ENTRY_MEM_REGION); list->e = vn(list->n); popMemRegion(); if (!list->e) fatalError(gObjectErrorFileName, 0, 0, 0);
     i = 0;
     while (1) { if (i >= list->n) break;
         expectToken(reader, 0x27); ent.a = readInt(reader); tok = nx(reader); ent.fl = 0; if (tok == 0x3C) { ent.fl = 1; expectToken(reader, 5); } else if (tok != 5) rerr(reader, 5); for (j = 0; j < 3; j++) ent.b[j] = -1; useAlt = 0; ent.s = list; ent.x24 = 0; ent.x28 = 0; ent.x30 = 0;

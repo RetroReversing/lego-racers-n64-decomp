@@ -18,11 +18,11 @@ extern f32 m2c_fbits;
 
 void * initSceneObjectHeader(void *); /* matched callee */
 M2C_UNK resetRuntimeFields(void *);        /* extern */
-extern M2C_UNK gEntryVtable;
+extern M2C_UNK gRuntimeEntryVtable;
 
 /* Initialises an entry: scene-object header, vtable pointer at 0x10, then clears its runtime fields. */ void *initEntryBase(void *entry) {
     initSceneObjectHeader(entry);
-    M2C_FIELD(entry, M2C_UNK **, 0x10) = &gEntryVtable;
+    M2C_FIELD(entry, M2C_UNK **, 0x10) = &gRuntimeEntryVtable;
     resetRuntimeFields(entry);
     return entry;
 }

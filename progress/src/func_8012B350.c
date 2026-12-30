@@ -4,7 +4,7 @@ typedef struct { f32 x, y, z; } V;
 #define F(t,p,o) (*(t *)((u8 *)(p) + (o)))
 #define VC(o,k) (o)->vt[k].f((char *)(o) + (o)->vt[k].d
 #define GP static __inline__ void gp(O*o,V*v){ VC(o,2),v); }
-void func_801194C0(s32,s32,V*,f32,f32,f32,f32); void copyVec3(V*,V*);
+void sendCarEventAt(s32,s32,V*,f32,f32,f32,f32); void copyVec3(V*,V*);
 typedef struct E { u8 _p0[8]; s32 x8; u8 _p1[92]; } E;
 typedef struct R { s32 a; s32 b; s32 c; s32 d; s32 *p; } R;
 typedef struct A { u8 _p0[40]; E *x28; E *x2C; s32 *x30; u32 x34; u32 x38; u8 _p1[56]; u8 *x74; } A;

@@ -18,11 +18,11 @@ extern f32 m2c_fbits;
 
 void * initRecordBase(void *); /* matched callee */
 void resetRecordValues(void *); /* matched callee */
-extern M2C_UNK recordVtable;
+extern M2C_UNK sDerivedRecordVtable;
 
 /* Initializes a record with the derived vtable, then resets its values. */ void *initDerivedRecord(void *record) {
     initRecordBase(record);
-    M2C_FIELD(record, M2C_UNK **, 0x1C) = &recordVtable;
+    M2C_FIELD(record, M2C_UNK **, 0x1C) = &sDerivedRecordVtable;
     resetRecordValues(record);
     return record;
 }

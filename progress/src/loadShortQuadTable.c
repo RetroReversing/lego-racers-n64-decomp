@@ -2,7 +2,7 @@ void pushMemRegion(s32);
 void popMemRegion(void);
 void *allocMemBlock(u32);
 void fatalError(char *, s32, s32, s32);
-extern s32 treeMemRegion; extern char treeAllocErrorMsg[];
+extern s32 treeMemRegion; extern char gTreeAllocErrorMsg[];
 typedef struct { s16 a, b, c, d; } ShortQuad;
 typedef struct { u8 p[0xC]; u32 count; ShortQuad *quads; } QuadTable;
 u32 readArrayCount(void *);
@@ -16,7 +16,7 @@ void loadShortQuadTable(QuadTable *table, void *f) {
     pushMemRegion(treeMemRegion);
     table->quads = allocMemBlock(table->count * sizeof(ShortQuad));
     popMemRegion();
-    if (table->quads == 0) fatalError(treeAllocErrorMsg, 0, 0, 0);
+    if (table->quads == 0) fatalError(gTreeAllocErrorMsg, 0, 0, 0);
     for (i = 0; i < table->count; i++) {
         table->quads[i].a = readInt(f);
         table->quads[i].b = readInt(f);

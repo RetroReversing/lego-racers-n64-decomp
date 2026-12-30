@@ -22,10 +22,10 @@ extern f32 m2c_fbits;
 
 M2C_UNK destroyAttachedNodeWithResources(void *, M2C_UNK);             /* extern */
 M2C_UNK shutdownEntries();                            /* extern */
-extern M2C_UNK runStateVtable;
+extern M2C_UNK gRunStateVtable;
 
 /* Destructor: sets the vtable, shuts down its entries, then runs the base destroy. */ void destroyEntriesObject(void *object, M2C_UNK flags) {
-    M2C_FIELD(object, M2C_UNK **, 84) = &runStateVtable;
+    M2C_FIELD(object, M2C_UNK **, 84) = &gRunStateVtable;
     shutdownEntries();
     destroyAttachedNodeWithResources(object, flags);
 }

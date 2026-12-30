@@ -24,4 +24,4 @@ typedef int s32_bool;
 
 typedef struct BufferSlot { char b[28]; } BufferSlot;
 typedef struct BufferSlotSet { s32 unk0; s32 count; s32 unk8; BufferSlot *slots; } BufferSlotSet;
-extern s32 gBufferSlotMemRegion;
+extern s32 bufferSlotMemRegion;

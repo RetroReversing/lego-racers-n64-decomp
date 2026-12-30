@@ -12,12 +12,12 @@ s32 readArrayCount(Rd *); s32 readInt(Rd *); void expectToken(Rd *, s32); void c
 static __inline__ s32 rget(Rd *r) { return (s32)r->vt[20].f((u8 *)r + r->vt[20].d); }
 static __inline__ void rerr(Rd *r, s32 k) { r->vt[19].f((u8 *)r + r->vt[19].d, k); }
 static __inline__ u32 nx(Rd *r) { u32 t = rget(r); return t; }
-typedef struct { u8 b[36]; } E; typedef struct { u8 p[0x48]; u32 n; u8 q[0x34]; E *e; } S; typedef struct { s32 a; s32 b[3]; S *s; s32 k; } L; extern s32 ENTRY_MEM_REGION; extern char OBJECT_ERROR_FILE[]; void initNoopSlotObject(E *); void setSlotEntry(E *, L *);
+typedef struct { u8 b[36]; } E; typedef struct { u8 p[0x48]; u32 n; u8 q[0x34]; E *e; } S; typedef struct { s32 a; s32 b[3]; S *s; s32 k; } L; extern s32 ENTRY_MEM_REGION; extern char gObjectErrorFileName[]; void initNoopSlotObject(E *); void setSlotEntry(E *, L *);
 static __inline__ E *vn(s32 n) { E *b, *p; s32 i; u8 *h = allocMemBlock(n * sizeof(E) + 8); h = h + 8; ((s32 *)h)[-2] = n; b = (E *)h; p = b; i = n - 1; if (i >= 0) { do { initNoopSlotObject(p); p++; i--; } while (i != -1); } return b; }
 /* Reads a count-prefixed table of slot entries from the text reader. Each entry starts with an id, then a braced block of slot fields; the entry is filled in from that data. */
 void parseSlotEntryArray(S *table, Rd *reader) {
     u32 idx, slot, token; L desc;
-    table->n = readArrayCount(reader); pushMemRegion(ENTRY_MEM_REGION); table->e = vn(table->n); popMemRegion(); if (!table->e) fatalError(OBJECT_ERROR_FILE, 0, 0, 0);
+    table->n = readArrayCount(reader); pushMemRegion(ENTRY_MEM_REGION); table->e = vn(table->n); popMemRegion(); if (!table->e) fatalError(gObjectErrorFileName, 0, 0, 0);
     idx = 0;
     while (1) { if (idx >= table->n) break;
         expectToken(reader, 0x27); desc.a = readInt(reader); expectToken(reader, 5); for (slot = 0; slot < 3; slot++) desc.b[slot] = -1; desc.s = table; desc.k = 1;

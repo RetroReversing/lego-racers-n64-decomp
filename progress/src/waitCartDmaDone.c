@@ -17,9 +17,9 @@ extern f32 m2c_fbits;
 #endif
 
 s32 osRecvMesg(void *, void *, s32); /* matched callee */
-extern M2C_UNK cartDmaMesgQueue;
+extern M2C_UNK gCartDmaMesgQueue;
 
 /* Blocks until the cart DMA message queue delivers a completion message. */ s32 waitCartDmaDone(void) {
-    osRecvMesg(&cartDmaMesgQueue, NULL, 1);
+    osRecvMesg(&gCartDmaMesgQueue, NULL, 1);
     return 0;
 }

@@ -20,7 +20,7 @@ typedef struct {
     u8 aux[4];
 } Surface;
 
-extern s32 aux2MemRegion;
+extern s32 gAux2MemRegion;
 extern char D_8003D9A0[];
 void initColorTable(void *, ImageHeader *);
 
@@ -39,7 +39,7 @@ void allocSurfaceBuffer(Surface *s, s32 reserved, ImageHeader *h, s32 w, s32 ht)
         initColorTable(s->aux, h);
     }
     s->pitch = (u32)(w * h->bitsPerPixel + 7) >> 3;
-    pushMemRegion(aux2MemRegion);
+    pushMemRegion(gAux2MemRegion);
     s->buf = allocMemBlock(s->pitch * ht);
     popMemRegion();
     if (s->buf == 0) {

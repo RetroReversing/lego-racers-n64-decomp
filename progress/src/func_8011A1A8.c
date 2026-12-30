@@ -8,4 +8,4 @@ typedef struct { s16 d; s16 i; void (*f)(); } VV;
 #define VC(o,vo,k) VT(o,vo)[k].f((u8*)(o) + VT(o,vo)[k].d
 typedef struct { s32 x, y, z; } I3;
 typedef struct { f32 x, y, z; } V3;
-void func_80102DA0(); void func_8011A1A8(u8 *a, s32 b, s32 c, s32 d) { func_80102DA0(a, b, c, d, 1, 0); S(a,0x22C) = 0; S(a,0x23C) = 0; }
+void stepBouncingObject(); void func_8011A1A8(u8 *a, s32 b, s32 c, s32 d) { stepBouncingObject(a, b, c, d, 1, 0); S(a,0x22C) = 0; S(a,0x23C) = 0; }

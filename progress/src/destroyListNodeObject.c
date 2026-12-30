@@ -18,10 +18,10 @@ extern f32 m2c_fbits;
 
 void clearRecordAndRuntime(s32); /* matched callee */
 M2C_UNK destroyRuntimeObject(void *, M2C_UNK); /* extern */
-extern M2C_UNK gNamedEntryVtable;
+extern M2C_UNK sNamedEntryVtable;
 
 /* Destroys a list node object: resets its vtable, unlinks and frees the node, then runs the base destructor with flags. */ void destroyListNodeObject(void *object, M2C_UNK flags) {
-    M2C_FIELD(object, M2C_UNK **, 0x10) = &gNamedEntryVtable;
+    M2C_FIELD(object, M2C_UNK **, 0x10) = &sNamedEntryVtable;
     clearRecordAndRuntime((s32) object);
     destroyRuntimeObject(object, flags);
 }

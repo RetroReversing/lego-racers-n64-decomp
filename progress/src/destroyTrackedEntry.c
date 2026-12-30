@@ -18,10 +18,10 @@ extern f32 m2c_fbits;
 
 M2C_UNK releaseEntryBase(M2C_UNK **, M2C_UNK); /* extern */
 M2C_UNK releaseTrackedEntry();        /* extern */
-extern M2C_UNK altCounterVtable;
+extern M2C_UNK gAltCounterVtable;
 
 /* Sets the tracked-entry vtable, releases the tracked resources, then runs the base destructor. */ void destroyTrackedEntry(M2C_UNK **entry, M2C_UNK flags) {
-    *entry = &altCounterVtable;
+    *entry = &gAltCounterVtable;
     releaseTrackedEntry();
     releaseEntryBase(entry, flags);
 }

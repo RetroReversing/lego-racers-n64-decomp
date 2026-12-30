@@ -1,4 +1,4 @@
-extern char sceneObjectVtbl[];
+extern char gSceneObjectVtable[];
 extern char buildRingArc[];
 
 typedef struct SubObject {
@@ -41,7 +41,7 @@ SceneObject *initSceneBase(SceneObject *p) {
     ChildSlot *e;
 
     initSceneObjectBase(p);
-    p->vt = sceneObjectVtbl;
+    p->vt = gSceneObjectVtable;
     constructRangeObject(p->x660);
     initActorObject(p->x758);
     {

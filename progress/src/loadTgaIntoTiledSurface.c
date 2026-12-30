@@ -333,7 +333,7 @@ static inline void tileDims(TiledSurface* ts, U32L row, U32L col, S32L* w, S32L*
 extern "C" void fatalError(const char*,int,int,int);
 extern "C" { void *allocMemBlock(unsigned long); void freeMemBlock(void*); char *appendString(char*,const char*); }
 extern "C" {
-extern char D_8003C4D8[], D_8003CE30[], kEmptyFileName[], D_80000D80[], D_8003D208[], D_8003DA38[], kEmptyString[];
+extern char D_8003C4D8[], D_8003CE30[], kEmptyFileName[], kEmptyFatalMsg[], D_8003D208[], D_8003DA38[], kEmptyString[];
 }
 extern "C" {
 void imgSetupConvert(void*,GolSurfaceFormat*,u8*); void imgBuildPalette(void*,GolPaletteBase*,u8*); void imgConvertRow(void*,u8*,u8*,GolSurfaceFormat*); void imgReplicateRowX(void*,u8*,S32L,S32L,S32L);

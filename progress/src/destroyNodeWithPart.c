@@ -20,10 +20,10 @@ extern f32 m2c_fbits;
 void destroyNodePart(void *, s32); /* matched callee */
 void destroyNodeObject(void *, s32); /* matched callee */
 M2C_UNK detachNodeIfNegativeState();              /* extern */
-extern M2C_UNK nodeBaseVtable;
+extern M2C_UNK gNodeBaseVtable;
 
 /* Points the node at the base vtable, detaches it if its state is negative, destroys its part 2, then destroys the node object. */ void destroyNodeWithPart(void *node, s32 flags) {
-    M2C_FIELD(node, M2C_UNK **, 84) = &nodeBaseVtable;
+    M2C_FIELD(node, M2C_UNK **, 84) = &gNodeBaseVtable;
     detachNodeIfNegativeState();
     destroyNodePart(node + 448, 2);
     destroyNodeObject(node, flags);

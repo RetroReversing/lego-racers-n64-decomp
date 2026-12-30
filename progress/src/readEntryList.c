@@ -16,7 +16,7 @@ typedef struct { u8 b[100]; } ListEntry;
 typedef struct EntryList { s32 x0, x4, x8, xc, x10, x14, x18, x1c, x20; u8 p[52-0x24]; u32 n; u8 q[104-52-4]; ListEntry *e; } EntryList;
 typedef struct { s32 id; s32 links[3]; EntryList *list; s32 x24, x28; void *x2c; s32 x30; char name[8]; f32 pos[3], rot[6]; s32 x60, fl, x68; } ParsedEntry;
 extern s32 ENTRY_MEM_REGION;
-extern char OBJECT_ERROR_FILE[];
+extern char gObjectErrorFileName[];
 void initPlacedObjectWithMotion(ListEntry *);
 void initMaterialSlot(ListEntry *, ParsedEntry *);
 f32 readFloat(Rd *);
@@ -40,7 +40,7 @@ void readEntryList(EntryList *list, Rd *parser, s32 mirror) {
     pushMemRegion(ENTRY_MEM_REGION);
     list->e = allocEntries(list->n);
     popMemRegion();
-    if (!list->e) fatalError(OBJECT_ERROR_FILE, 0, 0, 0);
+    if (!list->e) fatalError(gObjectErrorFileName, 0, 0, 0);
 
     entryIdx = 0;
     while (1) {

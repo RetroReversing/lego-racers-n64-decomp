@@ -18,11 +18,11 @@ extern f32 m2c_fbits;
 #endif
 
 M2C_UNK initObjectBaseFields();        /* extern */
-extern M2C_UNK altCounterVtable;
+extern M2C_UNK gAltCounterVtable;
 
 /* Sets up a counter object with the alternate vtable: base setup, then both counters cleared. */ s32 initAltCounterObject(void *obj) {
     initObjectBaseFields();
-    M2C_FIELD(obj, M2C_UNK **, 0) = &altCounterVtable;
+    M2C_FIELD(obj, M2C_UNK **, 0) = &gAltCounterVtable;
     M2C_FIELD(obj, s32 *, 0x10) = 0;
     M2C_FIELD(obj, s32 *, 0x14) = 0;
     return (s32) obj;

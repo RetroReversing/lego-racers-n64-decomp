@@ -20,10 +20,10 @@ extern f32 m2c_fbits;
 
 void clearEntryFields(void *); /* matched callee */
 M2C_UNK freeHeapBlock(void *);                      /* extern */
-extern M2C_UNK gObjectBaseVtable;
+extern M2C_UNK sObjectBaseVtable;
 
 /* Sets the entry's vtable, clears its fields, and frees the entry if flag bit 0 is set. */ void releaseEntryBase(void *entry, s32 flags) {
-    M2C_FIELD(entry, M2C_UNK **, 0) = &gObjectBaseVtable;
+    M2C_FIELD(entry, M2C_UNK **, 0) = &sObjectBaseVtable;
     clearEntryFields(entry);
     if (flags & 1) {
         freeHeapBlock(entry);

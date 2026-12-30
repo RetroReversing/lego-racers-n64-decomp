@@ -5,8 +5,8 @@ typedef struct { VE e[60]; } VT;
 void fatalError(const char *, s32, s32, s32);
 void *allocMemBlock(u32); void freeMemBlock(void *);
 #define W(c) while (({ int z_ = (c); z_; }))
-typedef struct { char p[0xc]; u16 n; } S; typedef struct { char p[0x90]; S *b, *a; } T; extern u16 D_80000C90[]; u16 *getStringTableEntry(S *, u16);
-static __inline__ u16 *em(void) { return D_80000C90; }
+typedef struct { char p[0xc]; u16 n; } S; typedef struct { char p[0x90]; S *b, *a; } T; extern u16 gEmptyStringEntry[]; u16 *getStringTableEntry(S *, u16);
+static __inline__ u16 *em(void) { return gEmptyStringEntry; }
 
 /* Returns the string-table entry at the given index for a device key; the key's high nibble picks which of the device's two tables to read, and an unknown kind or out-of-range index yields the empty string. */
 u16 *getInputStringEntry(T *device, s32 key) {

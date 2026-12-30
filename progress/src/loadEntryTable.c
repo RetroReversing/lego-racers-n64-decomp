@@ -10,7 +10,7 @@ extern void pushMemRegion(s32), popMemRegion(void), fatalError(void *, s32, s32,
 extern GolParser *initDerivedObject(void *);
 extern VtEntry entryParserVtable[];
 extern char D_800CB380[], D_800CB384[];
-extern s32 gOverlayWord;
+extern s32 gOverlayEntryMemRegion;
 extern void clearEntryTable(EntryTable *), initEntry(GolEntry *, s32, s32, s32, s32, s32, s32, s32);
 extern void constructEntry(GolEntry *);
 
@@ -56,7 +56,7 @@ void loadEntryTable(EntryTable *table, s32 kind, s32 groupId, s32 resource, s32 
     if (table->count) {
         expectToken(parser, 8);
         expectToken(parser, 5);
-        pushMemRegion(gOverlayWord);
+        pushMemRegion(gOverlayEntryMemRegion);
         table->entries = allocEntries(table->count);
         popMemRegion();
         if (table->entries == 0) fatalError(D_800CB380, 0, 0, 0);

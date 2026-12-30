@@ -1,5 +1,5 @@
 extern u8 gObjectDerivedVtable[];
-extern u8 gObjectBaseVtable[];
+extern u8 sObjectBaseVtable[];
 typedef struct BaseObject { void *vt; s32 base[3]; s32 a, b, c, d, e; } BaseObject;
 BaseObject *initObjectBaseFields(BaseObject *obj);
 

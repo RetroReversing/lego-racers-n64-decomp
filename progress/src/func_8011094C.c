@@ -25,13 +25,13 @@ static __inline__ void vl(u8 *o, f32 v) { F(o, 4) = v; }
 static __inline__ void xy(u8 *p, f32 x, f32 y) { F(p, 0x2C) = x; F(p, 0x30) = y; }
 typedef struct { u8 p[0xE2C]; } E; static __inline__ f32 pl(f32 *p, V3 *v) { return p[0] * v->x + p[1] * v->y + p[2] * v->z + p[3]; }
 typedef struct { E *e; f32 b; f32 k; } R; extern R D_80132C20[]; extern f32 D_80132C10; typedef struct { u8 p[0x140]; E *e; u32 n; } T;
-f32 func_8010E0B8(E *); f32 *func_800F2328(void *, u8); void func_8010E274(E *, u32);
+f32 func_8010E0B8(E *); f32 *func_800F2328(void *, u8); void setRacerPlace(E *, u32);
 void func_8011094C(T *a) { V v, w, d; u32 i, j, k, m, b; E *e = a->e; f32 f, best, h;
 for (i = 0; i < a->n; i++, e++) { D_80132C20[i].e = e; D_80132C20[i].k = func_8010E0B8(e); }
 for (i = 0; i < a->n - 1; i++) { f = D_80132C20[i].k; b = i; for (j = i + 1; j < a->n; j++) if (D_80132C20[j].k < f) { f = D_80132C20[j].k; b = j; } if (i < b) { f32 f; f = D_80132C20[i].k; D_80132C20[i].k = D_80132C20[b].k; D_80132C20[b].k = f; e = D_80132C20[i].e; D_80132C20[i].e = D_80132C20[b].e; D_80132C20[b].e = e; } }
 i = 0; while (1) { u8 *s; if (!(i < a->n - 1)) break; j = i + 1; while (D_80132C20[i].k == D_80132C20[j].k) { if (!(j < a->n)) break; j++; } s = P(D_80132C20[i].e, 0xCC4); if (i + 1 < j) { if (s) {
 m = i; while (1) { if (!(m < j)) break; gp(P(D_80132C20[m].e, 0x5C), &v.v); best = 9.999999933815813e+36f; k = 0; while (1) { if (!(k < 4)) break; { u8 c = B(s + k, 0x20); if (c != 0xFF) { f32 *p = func_800F2328(P(a, 0x148), c); h = pl(p, &v.v); if (h < best) best = h; } } k++; } D_80132C20[m].b = best; m++; }
 for (m = i; m < j; m++) { best = D_80132C20[m].b; b = m; for (k = m + 1; k < j; k++) if (D_80132C20[k].b > best) { best = D_80132C20[k].b; b = k; } if (m < b) { f = D_80132C20[m].k; D_80132C20[m].k = D_80132C20[b].k; D_80132C20[b].k = f; h = D_80132C20[m].b; D_80132C20[m].b = D_80132C20[b].b; D_80132C20[b].b = h; e = D_80132C20[m].e; D_80132C20[m].e = D_80132C20[b].e; D_80132C20[b].e = e; } } } } i++; }
-i = 0; while (1) { if (!(i < a->n)) break; { E *q = D_80132C20[i].e; if (!(S(q, 0xD04) & 0x1000)) func_8010E274(q, a->n - i); } i++; }
+i = 0; while (1) { if (!(i < a->n)) break; { E *q = D_80132C20[i].e; if (!(S(q, 0xD04) & 0x1000)) setRacerPlace(q, a->n - i); } i++; }
 if (P(a, 0x16C) && P(a, 0x170)) { E *e = 0; gp(P(P(a, 0x170), 0x5C), &v.v); best = 9.999999933815813e+36f; i = 0; while (1) { if (!(i < a->n)) break; { u8 *q = (u8 *)&a->e[i]; if (q != P(a, 0x170)) { gp(P(q, 0x5C), &w.v); h = dst(&v.v, &w.v); if (h < best) { best = h; e = &a->e[i]; } } } i++; }
 if (best < D_80132C10) { gp(P(e, 0x5C), &v.v); *(I3 *)&d = *(I3 *)A(e, 0x400); ps(P(a, 0x16C), &v.v); d.v.x *= 2.0f; d.v.y *= 2.0f; d.v.z *= 2.0f; dr(P(a, 0x16C), &d.v); f = F(e, 0xA04) / 0.17000000178813934f * 0.5f; f = F(e, 0xD4C) * f + 0.4000000059604645f; if (f < 0.0f) f = 0.0f; else if (f > 1.0f) f = 1.0f; if (U(e, 0xD48) > 50) f += 0.20000000298023224f; vl(P(a, 0x16C), f); if (!on(P(a, 0x16C))) go(P(a, 0x16C), 1); } else if (on(P(a, 0x16C))) off(P(a, 0x16C)); } }

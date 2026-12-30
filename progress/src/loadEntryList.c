@@ -11,7 +11,7 @@ typedef struct { char pad[0x28]; VE *vt; char p1[0x44-0x2C]; char buf[8]; } Rd;
 s32 readArrayCount(Rd *); s32 readInt(Rd *); void expectToken(Rd *, s32); void copyFixedString(void *, void *, s32);
 static __inline__ s32 rget(Rd *r) { return (s32)r->vt[20].f((u8 *)r + r->vt[20].d); }
 static __inline__ void rerr(Rd *r, s32 k) { r->vt[19].f((u8 *)r + r->vt[19].d, k); }
-typedef struct { s32 a[3]; s32 i; } E; typedef struct { u8 p[0x1C]; s32 n; E *e; s32 *f; } S; extern s32 storedWordI; extern char D_800CA7F0[], D_800CA7F4[]; void freeMemBlock(void *); s32 readBracketedInt(void *); void setEntryName(E *, char *); s32 compareEntryNames(); void quickSort(void *, s32, s32, void *); void buildNameRemap(S *);
+typedef struct { s32 a[3]; s32 i; } E; typedef struct { u8 p[0x1C]; s32 n; E *e; s32 *f; } S; extern s32 memRegionIdI; extern char D_800CA7F0[], D_800CA7F4[]; void freeMemBlock(void *); s32 readBracketedInt(void *); void setEntryName(E *, char *); s32 compareEntryNames(); void quickSort(void *, s32, s32, void *); void buildNameRemap(S *);
 typedef struct { u8 p[0x28]; VE *vt; u8 q[0x62C]; } P; void *allocInMemRegion(u32); P *initDerivedObject(void *); void initBaseObject(P *); void setExtension(P *, char *);
 extern VE D_800CA800[]; static __inline__ P *mk(P *p) { initBaseObject(p); p->vt = D_800CA800; return p; }
 
@@ -23,7 +23,7 @@ void loadEntryList(S *list, char *fileName, s32 isBinary) {
     else { file = mk(allocInMemRegion(0x658)); if (!file) fatalError(D_800CA7F0, 0, 0, 0); }
     file->vt[17].f((u8 *)file + file->vt[17].d, fileName); if (!(*(s32 *)(file->p + 4) & 1)) fatalError(D_800CA7F0, 0, 0, 0);
     if (rget((Rd *)file) != 0x2D) rerr((Rd *)file, 0x13);
-    list->n = readBracketedInt(file); pushMemRegion(storedWordI); list->e = allocMemBlock(list->n * 16); list->f = allocMemBlock(list->n * 4); popMemRegion();
+    list->n = readBracketedInt(file); pushMemRegion(memRegionIdI); list->e = allocMemBlock(list->n * 16); list->f = allocMemBlock(list->n * 4); popMemRegion();
     if (!list->e) fatalError(D_800CA7F0, 0, 0, 0); if (!list->f) fatalError(D_800CA7F0, 0, 0, 0);
     i = 0; while (1) { if (i >= list->n) break; list->e[i].i = i; rget((Rd *)file); setEntryName(&list->e[i], ((Rd *)file)->buf); i++; }
     quickSort(list->e, list->n, 16, compareEntryNames); if (rget((Rd *)file) != 6) rerr((Rd *)file, 6);

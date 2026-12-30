@@ -322,7 +322,7 @@ extern "C" {
 void qsort(void* base, S32L nmemb, S32L size, S32L (*compar)(const void*, const void*));
 int sprintf(char* dst, const char* fmt, ...);
 extern void* D_8006F620;
-extern const char D_80001530[];
+extern const char kF64Two32AlFx[];
 void func_8004B3BC(void*);
 void func_8004B390(void);
 extern u8* D_8006F628;

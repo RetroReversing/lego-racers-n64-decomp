@@ -1,2 +1,2 @@
-typedef struct { s16 d, i; void (*f)(); } VE; extern VE rangeObjectSubtypeVtable[]; typedef struct { u8 p[0x24]; VE *vt; u8 q[0x68]; s32 a[3]; } S; void initRangeObject(S *);
-/* Initialises a range object as the subtype: base init, the subtype vtable, and three cleared per-axis values. */ S *initRangeObjectSubtype(S *obj) { u32 i; initRangeObject(obj); obj->vt = rangeObjectSubtypeVtable; for (i = 0; i < 3; i++) obj->a[i] = 0; return obj; }
+typedef struct { s16 d, i; void (*f)(); } VE; extern VE gRangeObjectSubtypeVtable[]; typedef struct { u8 p[0x24]; VE *vt; u8 q[0x68]; s32 a[3]; } S; void initRangeObject(S *);
+/* Initialises a range object as the subtype: base init, the subtype vtable, and three cleared per-axis values. */ S *initRangeObjectSubtype(S *obj) { u32 i; initRangeObject(obj); obj->vt = gRangeObjectSubtypeVtable; for (i = 0; i < 3; i++) obj->a[i] = 0; return obj; }

@@ -20,7 +20,7 @@ static __inline__ void adv(V3 *d, V3 *a, V3 *b) { d->x = a->x + b->x; d->y = a->
 static __inline__ f32 dst(V3 *a, V3 *b) { f32 x = a->x - b->x, y = a->y - b->y, z = a->z - b->z; return x * x + y * y + z * z; }
 static __inline__ void st(V3 *v, f32 x, f32 y, f32 z) { v->x = x; v->y = y; v->z = z; }
 static __inline__ void st3(void *v, f32 x, f32 y, f32 z) { F(v, 0) = x; F(v, 4) = y; F(v, 8) = z; }
-extern u32 D_80132258; void func_80065C74(void *, s32); void func_8010CE78(void *, s32); void func_800F4F34(void *); void func_800F4F94(void *); void *func_801117C0(void *, V3 *, f32, f32); void func_80003C98(V3 *, V3 *); void func_80065D84(void *, s32, s32, f32, s32, s32, s32);
+extern u32 D_80132258; void func_80065C74(void *, s32); void playCarIdleSoundIfReady(void *, s32); void func_800F4F34(void *); void func_800F4F94(void *); void *func_801117C0(void *, V3 *, f32, f32); void func_80003C98(V3 *, V3 *); void func_80065D84(void *, s32, s32, f32, s32, s32, s32);
 static __inline__ void v4(u8 *o, s32 k) { VE *t = (VE *)P(o, 0x24); t[4].f(o + t[4].d, k); }
 static __inline__ s32 cu(u8 *o) { s32 r; if (S(o, 0x5C) & 0x20000) r = H(o, 0xD8); else r = H(o, 0xBC); return r; }
 static __inline__ void an(u8 *o, s32 k) { H(o, 0xD8) = k; S(o, 0x5C) &= 0xFFB1FFFF; S(o, 0x5C) |= 0x100000; S(o, 0x5C) |= 0x400000; }
@@ -32,7 +32,7 @@ static __inline__ void kr(void *a, s32 k, s32 t) { S(a, 0x3A0) = t; func_80065C7
 static __inline__ void kt(void *a, s32 k) { S(a, 0x3A0) = (u16)(rnd() % 1000) + 5000; func_80065C74(P(a, 0x48), k); }
 void func_801140B4(void *a, u32 dt) { V u, w, p1, p2, p3, d; u8 *e = P(a, 0x1F0) + 0xC70; f32 x = F(e, 0xC), sp = F(P(a, 0x1F4), 0x61C); s32 c = cu(P(a, 0x48)), fl = S(a, 0x39C), k; v4(P(a, 0x48), dt); S(a, 0x39C) = 0; if (dt < U(a, 0x3A0)) S(a, 0x3A0) -= dt; else S(a, 0x3A0) = 0;
 if (U(P(a, 0x1F0), 0xCE4) >= D_80132258) { if (S(P(a, 0x1F0), 0xD00) == 1) { if (c == 0xD || c == 0xF || c == 0xE) return; if (!(rnd() & 1)) func_80065C74(P(a, 0x48), 0xD); else { func_80065C74(P(a, 0x48), 0xE); an(P(a, 0x48), 0xF); } } else { if ((u32)(c - 0xB) < 2) return; func_80065C74(P(a, 0x48), 0xB); an(P(a, 0x48), 0xC); } return; }
-if (F(a, 0x3A4) > 0.05000000074505806f && sp < 0.009999999776482582f && c) { func_8010CE78(P(a, 0x1F0), 0); func_80065C74(P(a, 0x48), 0); an(P(a, 0x48), 9); F(a, 0x3A4) = 0.0f; if (P(P(a, 0x1F0), 0x14)) func_800F4F34(P(P(a, 0x1F0), 0x14)); return; }
+if (F(a, 0x3A4) > 0.05000000074505806f && sp < 0.009999999776482582f && c) { playCarIdleSoundIfReady(P(a, 0x1F0), 0); func_80065C74(P(a, 0x48), 0); an(P(a, 0x48), 9); F(a, 0x3A4) = 0.0f; if (P(P(a, 0x1F0), 0x14)) func_800F4F34(P(P(a, 0x1F0), 0x14)); return; }
 F(a, 0x3A4) = sp; if (fl & 1) { func_80065C74(P(a, 0x48), 1); an(P(a, 0x48), 9); return; } if (fl & 2) { func_80065C74(P(a, 0x48), 0xA); an(P(a, 0x48), 9); if (P(P(a, 0x1F0), 0x14)) func_800F4F94(P(P(a, 0x1F0), 0x14)); return; }
 if ((u32)c < 2 || c == 0xA || c == 0xD || c == 0xF || c == 0xC) return; if (F(e, 0x10) < 0.0f && sp < 0.0f) { if ((u32)(c - 2) < 2) return; func_80065C74(P(a, 0x48), 2); an(P(a, 0x48), 3); return; }
 if (c == 3) { func_80065C74(P(a, 0x48), 4); an(P(a, 0x48), 9); return; } if (c == 7 || c == 0x10 || c == 8 || c == 0x11) return;

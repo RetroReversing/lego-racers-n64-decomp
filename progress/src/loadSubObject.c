@@ -22,7 +22,7 @@ M2C_UNK fatalError(M2C_UNK *, M2C_UNK, M2C_UNK, M2C_UNK); /* extern */
 M2C_UNK popMemRegion();                            /* extern */
 M2C_UNK pushMemRegion(s32);                         /* extern */
 void *allocInMemRegion(M2C_UNK);                       /* extern */
-extern M2C_UNK treeAllocErrorMsg;
+extern M2C_UNK gTreeAllocErrorMsg;
 extern s32 treeMemRegion;
 
 /* Loads a sub-object into the owner: releases any previous one, allocates and constructs a new one in the tree memory region, then loads the record into it. */ void loadSubObject(void *owner, void *record) {
@@ -38,7 +38,7 @@ extern s32 treeMemRegion;
     M2C_FIELD(owner, s32 *, 8) = constructSubObject(allocInMemRegion(0xC));
     popMemRegion();
     if (M2C_FIELD(owner, s32 *, 8) == 0) {
-        fatalError(&treeAllocErrorMsg, 0, 0, 0);
+        fatalError(&gTreeAllocErrorMsg, 0, 0, 0);
     }
     subObject = M2C_FIELD(owner, s32 *, 8);
     subObjectVt = M2C_FIELD(subObject, M2C_UNK **, 8);

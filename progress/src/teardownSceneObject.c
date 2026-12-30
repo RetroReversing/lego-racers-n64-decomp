@@ -1,4 +1,4 @@
-extern char sceneObjectVtbl[];
+extern char gSceneObjectVtable[];
 void shutdownSceneObject(SceneObject *);
 void destroyDetachedNode(void *, s32);
 void destroyCompositeEntryObject(void *, s32);
@@ -10,7 +10,7 @@ void destroySceneObjectBase(SceneObject *, s32);
 void teardownSceneObject(SceneObject *obj, s32 fl) {
     SceneSlot *b;
 
-    obj->vt = sceneObjectVtbl;
+    obj->vt = gSceneObjectVtable;
     shutdownSceneObject(obj);
     destroyDetachedNode(obj->unk1860, 2);
     b = obj->e;

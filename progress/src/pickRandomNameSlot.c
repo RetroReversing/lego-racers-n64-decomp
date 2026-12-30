@@ -5,7 +5,7 @@ typedef struct { char c[40]; } EN;
 typedef struct { char pad[0xd0]; s32 nameId; } NameOwner;
 extern u32 randomTableIndex;
 extern u16 randomTable[];
-extern u16 randomNameIds[];
+extern u16 gRandomNameIds[];
 EN *findNameTableEntry(void *, void *);
 void initItemB(void *);
 void copyNameToTable(s32, void *, u16);
@@ -32,7 +32,7 @@ s32 pickRandomNameSlot(char *owner) {
     initItemB(stringBuf);
     {
         u16 choice = rnd() % 7;
-        copyNameToTable(((NameOwner *)owner)->nameId, stringBuf, randomNameIds[choice]);
+        copyNameToTable(((NameOwner *)owner)->nameId, stringBuf, gRandomNameIds[choice]);
     }
     copyBufferName(stringBuf, nameBuf);
     slot = nameSlotIndex(owner + 0x368, nameBuf);

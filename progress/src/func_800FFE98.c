@@ -17,7 +17,7 @@ extern f32 m2c_fbits;
 
 void broadcastIdEvent(void *, s32, s32); /* matched callee */
 void notifyEntriesById(void *, s32, s32); /* matched callee */
-M2C_UNK func_801006B8(void *);                      /* extern */
+M2C_UNK releaseActorEffect(void *);                      /* extern */
 
 void func_800FFE98(void *arg0, s32 arg1, void *arg2) {
     s32 var_v1;
@@ -27,7 +27,7 @@ void func_800FFE98(void *arg0, s32 arg1, void *arg2) {
         var_v1 = M2C_FIELD(arg2, s32 *, 0x34) == M2C_FIELD(arg0, s32 *, 0x728);
     }
     if (var_v1 != 0) {
-        func_801006B8(arg0);
+        releaseActorEffect(arg0);
     }
     if (M2C_FIELD(arg2, s32 *, 8) & 4) {
         broadcastIdEvent(M2C_FIELD(arg0, M2C_UNK **, 0x6E0), M2C_FIELD(arg2, s32 *, 0x10), arg1 + 0xC);

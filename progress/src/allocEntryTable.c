@@ -2,7 +2,7 @@ typedef signed int s32;
 typedef unsigned int u32;
 typedef struct { char p[0x244]; } Entry;
 typedef struct { s32 field0; Entry *entries; s32 paramA; s32 paramB; s32 reserved[3]; u32 count; s32 x20; } EntryTable;
-extern void *entryTableMemRegionB;
+extern void *entryTableArrayMemRegion;
 extern char D_800CBD60[];
 extern void freeEntryTable(EntryTable *);
 extern void linkEntryList(EntryTable *);
@@ -39,7 +39,7 @@ void allocEntryTable(EntryTable *table, s32 n, s32 a, s32 b) {
     }
     table->count = n;
     table->x20 = 0;
-    pushMemRegion(entryTableMemRegionB);
+    pushMemRegion(entryTableArrayMemRegion);
     table->entries = newEntries(table->count);
     popMemRegion();
     if (table->entries == 0) {

@@ -53363,5 +53363,70 @@
   "score_before": 160,
   "score_after": 0,
   "handoff_inputs": "33652adaca028c5b81bf418fce3900293a5f2719c07b35fe0cafa7c8c623b5af:aeb55a81c90c99c3edc9cc8867a3b1125b63a04aafa4c93eed7c78d8c1b150c3:6f11e158ac83ff39ea7a0a8dd797913930a06550524fe82a23157991ecf6b951"
+ },
+ {
+  "function": "updateBounceEffect",
+  "text": "Renamed func_80122330 to updateBounceEffect (the function is still not readable). Its locals and params (a, p, s, w, v, z, d, e, o) can't be renamed with polish_function: it refuses every local rename here, and a full make_readable rewrite with the same prefix was refused with 57 regalloc rows and reordered calls. Next step: start from the current C and make a smaller make_readable change, or split the prefix macros (VC/S/F, the VEC helper block) out of the way before renaming. Callees: func_8012CC64 wraps startBounceTween (matched) and pushes the body onto a list at +0x1940; spawnNamedEffect is the effect pool spawner.",
+  "by": "claude-haiku-200",
+  "created_at": 1798581809.901837,
+  "score_before": 0,
+  "score_after": 0
+ },
+ {
+  "function": "loadImageRecord",
+  "text": "[Released without compiling it once; notes not checked by a compile.] Not started. Its claimed C is macro-heavy (VC/VS/F/W wrappers, several with unbalanced-looking parens) and it's a file-parsing function: it reads a token stream into a name, a string table entry and a point list, then loads a BMP into a surface. A readable rewrite needs the parser token names (expectToken/readInt/readFloat/readArrayCount) identified first, and a full preamble is sent with each make_readable. Suggest doing its file's sibling func_80100D90 first to pin the token constants.",
+  "by": "claude-haiku-200",
+  "created_at": 1798584449.2756171,
+  "score_before": 0,
+  "score_after": 0
+ },
+ {
+  "function": "updateCarRaceStart",
+  "text": "[Released without compiling it once; notes not checked by a compile.] Not started. A state machine (switch on a->x4) with 8 callees to name first (func_8010D31C, func_8010D3E0, func_8010E59C, func_80115BE8, func_8011947C, func_801194C0, func_8011CD30, func_8013083C), plus helpers cf/sh/ud/gp/v1-v3/cp/sm/sv. Needs its prelude kept intact.",
+  "by": "claude-haiku-200",
+  "created_at": 1798589209.6878898,
+  "score_before": 0,
+  "score_after": 0
+ },
+ {
+  "function": "updateActorTilt",
+  "text": "[Released without compiling it once; notes not checked by a compile.] Physics/steering update over a car object: builds a rotation from quaternion at 0x744, applies a timed angular velocity (0x7C8/0x7CC/0x7D0, counter 0x5E0), and a second timer at 0x5E4 for 0x7C0/0x7C4. Needs names for the callees (quatToMat3, rotateVectorAroundAxis, the vtable slots 0x24 and 0xC) and for the 0x6AC flag bits before a readable rewrite. Not attempted.",
+  "by": "claude-haiku-200",
+  "created_at": 1798589770.097718,
+  "score_before": 0,
+  "score_after": 0
+ },
+ {
+  "function": "updateSpawnState",
+  "text": "[Released without compiling it once; notes not checked by a compile.] A switch on the state word at +4 (cases 2, 3, 4). Case 2 sets up a child object at +0x30/+0x34/+0x38 and a timer of 15000. Cases 3 and 4 just advance the state. I could not tell what the actor is, so I did not name the function. Next step: identify what the callers pass in, then name the function and its locals.",
+  "by": "claude-haiku-200",
+  "created_at": 1798590500.862565,
+  "score_before": 0,
+  "score_after": 0
+ },
+ {
+  "function": "runRaceSession",
+  "text": "[Released without compiling it once; notes not checked by a compile.] Dense macro-heavy state machine on the object at a+0x3300 (cases 1-5 call func_80107568/730/930/C0C/F60). Callers: updateSlotSelection, func_80100A24. Needs read of the case helpers before naming the state field; no edits made.",
+  "by": "claude-haiku-200",
+  "created_at": 1798590894.391218,
+  "score_before": 0,
+  "score_after": 0
+ },
+ {
+  "function": "updatePulseEffectSlot",
+  "text": "[Released without compiling it once; notes not checked by a compile.] Not started. Large pulse/effect routine with many struct fields (E, G, a+0x6AC flags, a+0x6DC sub-object) and callees func_8010023C, func_801005C8, func_80112F1C, func_801130B0 still unnamed. Read those callees and name the E/G structs in the header first, then make_readable.",
+  "by": "claude-haiku-200",
+  "created_at": 1798594764.963737,
+  "score_before": 0,
+  "score_after": 0
+ },
+ {
+  "function": "handleCarHitState",
+  "text": "Readable pass incomplete. Renamed: func_8012537C -> handleCarHitState, func_8010CE78 -> playCarIdleSoundIfReady, func_8010E380 -> playCarRandomSound, func_8010D174 -> takeTrackedCarObject, func_8010D574 -> resetCarEffectPool, func_80115B7C -> setEffectSlotParams, D_800CE974 -> effectNameLightHit (\"lghthit\"), D_800CEA00 -> defaultObjectBlob. polish_function with local renames hung for 15+ min (no result). Locals a/b/o/m etc. still generic. Try make_readable or a smaller polish; note the 'x' field-style local and the VC macro text in the claim C look truncated.",
+  "by": "claude-haiku-200",
+  "created_at": 1798603250.522381,
+  "score_before": 0,
+  "score_after": 0,
+  "handoff_inputs": "18e6d3360d6b7ea2957b38b38eabaf6820a7a298e53f37a52efa530dcb1b7576:aeb55a81c90c99c3edc9cc8867a3b1125b63a04aafa4c93eed7c78d8c1b150c3:e7b808d4b58817a247f3fdc32fe97ab3fe5f938969818cc419343771d2ef2643"
  }
 ]

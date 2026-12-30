@@ -18,11 +18,11 @@ extern f32 m2c_fbits;
 
 void resetEntryRuntimeFields(void *); /* matched callee */
 M2C_UNK initEntryBase();              /* extern */
-extern M2C_UNK gNamedEntryVtable;
+extern M2C_UNK sNamedEntryVtable;
 
 /* Initializes an entry as a base object, installs the named-entry vtable, and resets its runtime fields. */ void *initEntryWithVtable(void *entry) {
     initEntryBase();
-    M2C_FIELD(entry, M2C_UNK **, 0x10) = &gNamedEntryVtable;
+    M2C_FIELD(entry, M2C_UNK **, 0x10) = &sNamedEntryVtable;
     resetEntryRuntimeFields(entry);
     return entry;
 }

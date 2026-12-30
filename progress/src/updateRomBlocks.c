@@ -21,7 +21,7 @@ M2C_UNK osRecvMesg(M2C_UNK *, M2C_UNK *, M2C_UNK); /* extern */
 extern void **romBlockUsedList;
 extern void **romBlockFreeList;
 extern s32 dmaPendingCount;
-extern M2C_UNK dmaMesgQueue;
+extern M2C_UNK gRomDmaMesgQueue;
 
 /* Drains finished DMA messages, then ages each ROM block: blocks whose count reaches zero move from the used list to the free list. */ void updateRomBlocks(void) {
     M2C_UNK msg;
@@ -34,7 +34,7 @@ extern M2C_UNK dmaMesgQueue;
 
     if (dmaPendingCount != 0) {
         do {
-            osRecvMesg(&dmaMesgQueue, &msg, 0);
+            osRecvMesg(&gRomDmaMesgQueue, &msg, 0);
             pending = dmaPendingCount - 1;
             dmaPendingCount = pending;
         } while (pending != 0);

@@ -16,12 +16,12 @@ extern f32 m2c_fbits;
 #define M2C_OVERFLOW(a) (0)
 #endif
 
-M2C_UNK func_8011E144(s32);                         /* extern */
+M2C_UNK resetActorContact(s32);                         /* extern */
 M2C_UNK func_8011F4B0(s32);                         /* extern */
 
 /* Ends an impact effect: clears its active flags, releases its handle, and clears its timer field. */ void endImpactEffect(void *effect) {
     M2C_FIELD(effect, s32 *, 0x14) = (s32) (M2C_FIELD(effect, s32 *, 0x14) & ~4);
-    func_8011E144(M2C_FIELD(effect, s32 *, 0));
+    resetActorContact(M2C_FIELD(effect, s32 *, 0));
     M2C_FIELD(effect, s32 *, 0x2C) = 0;
     M2C_FIELD(effect, s32 *, 0x14) = (s32) (M2C_FIELD(effect, s32 *, 0x14) & ~8);
     func_8011F4B0(M2C_FIELD(effect, s32 *, 0));

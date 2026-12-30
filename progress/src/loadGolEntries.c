@@ -17,7 +17,7 @@ typedef struct { s32 n; } Tb; void *findNameTableEntry(Tb *, char *);
 static __inline__ void *fnd(Tb *t, char *n) { if (!t->n) return 0; return findNameTableEntry(t, n); }
 static __inline__ char *gs(Rd *r) { rget(r); return r->buf; }
 #define gn(r,n) copyFixedString(n, gs(r), 8)
-extern s32 ENTRY_MEM_REGION; extern char OBJECT_ERROR_FILE[];
+extern s32 ENTRY_MEM_REGION; extern char gObjectErrorFileName[];
 typedef struct { u8 b[52]; } E; typedef struct { u8 p[0xB0]; Tb b0; u8 q[8]; Tb bc; u8 r[8]; Tb c8; } Rs; typedef struct { u8 p[0xEC]; VE *vt; } Ow; typedef struct S { Rs *x0, *x4; s32 x8; Ow *xc; u8 p[44 - 0x10]; u32 n; u8 q[48]; E *e; } S; typedef struct { u8 p[0x6C]; s32 x6c; u8 q[8]; s32 x78; } It; typedef struct { s32 a; s32 b[3]; S *s; void *x24; s32 x28, x2c, x30, x34, x38, x3c, fl, x44, x48; } L; void initGolEntry(E *); void initRecordFromSource(E *, L *);
 static __inline__ u8 *a8(u32 n) { u8 *h = allocMemBlock(n + 8); h = h + 8; return h; }
 static __inline__ E *vn(s32 n) { E *b, *p; s32 i; u8 *h = allocMemBlock(n * sizeof(E) + 8); h = h + 8; ((s32 *)h)[-2] = n; b = (E *)h; p = b; i = n - 1; if (i >= 0) { do { initGolEntry(p); i--; p++; } while (i != -1); } return b; }
@@ -25,7 +25,7 @@ static __inline__ E *vn(s32 n) { E *b, *p; s32 i; u8 *h = allocMemBlock(n * size
 /* Reads a scene's GolFileParser entry list: allocates one entry per record, then fills each from its property tokens (name references, int fields, flags, sub-blocks) up to the end token. */
 void loadGolEntries(S *list, Rd *reader) {
     u32 i, j, tok; L entry; char name[8];
-    ex(reader, 7); list->n = readInt(reader); ex(reader, 8); ex(reader, 5); pushMemRegion(ENTRY_MEM_REGION); list->e = vn(list->n); popMemRegion(); if (!list->e) fatalError(OBJECT_ERROR_FILE, 0, 0, 0);
+    ex(reader, 7); list->n = readInt(reader); ex(reader, 8); ex(reader, 5); pushMemRegion(ENTRY_MEM_REGION); list->e = vn(list->n); popMemRegion(); if (!list->e) fatalError(gObjectErrorFileName, 0, 0, 0);
     i = 0;
     while (1) { if (i >= list->n) break;
         if (rget(reader) != 0x27) rerr(reader, 0); entry.a = readInt(reader); tok = nx(reader); entry.fl = 0; if (tok == 0x3C) { entry.fl = 1; if (rget(reader) != 5) rerr(reader, 5); } else if (tok != 5) rerr(reader, 5); for (j = 0; j < 3; j++) entry.b[j] = -1; entry.s = list; entry.x24 = 0; entry.x28 = 0; entry.x2c = 0; entry.x30 = -1; entry.x34 = -1; entry.x3c = 0; entry.x38 = 0; entry.x44 = 0; entry.x48 = 0;

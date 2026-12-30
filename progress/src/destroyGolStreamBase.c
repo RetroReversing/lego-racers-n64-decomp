@@ -18,10 +18,10 @@ extern f32 m2c_fbits;
 
 M2C_UNK destroyStreamBase(void *, M2C_UNK);             /* extern */
 M2C_UNK golStreamClose();                            /* extern */
-extern M2C_UNK streamObjectVtable;
+extern M2C_UNK gStreamObjectVtable;
 
 /* Destructor: points the stream's vtable at the base class, closes the GOL stream, then runs destroyStreamBase with flags. */ void destroyGolStreamBase(void *stream, M2C_UNK flags) {
-    M2C_FIELD(stream, M2C_UNK **, 0x28) = &streamObjectVtable;
+    M2C_FIELD(stream, M2C_UNK **, 0x28) = &gStreamObjectVtable;
     golStreamClose();
     destroyStreamBase(stream, flags);
 }

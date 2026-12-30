@@ -191,7 +191,7 @@ extern const char D_80004320[] = "file %s\n";
 extern "C" void fatalError(const char*,int,int,int);
 extern "C" { void *allocMemBlock(unsigned long); void freeMemBlock(void*); char *appendString(char*,const char*); }
 extern "C" {
-extern char D_8003C4D8[], D_8003CE30[], kEmptyFileName[], D_80000D80[], D_8003D208[], D_8003DA38[], kEmptyString[];
+extern char D_8003C4D8[], D_8003CE30[], kEmptyFileName[], kEmptyFatalMsg[], D_8003D208[], D_8003DA38[], kEmptyString[];
 }
 extern "C" S32L openGolStream(void*, const char*, S32L, S32L);
 extern "C" S32L openGolStream(void*, const char*, S32L, S32L);

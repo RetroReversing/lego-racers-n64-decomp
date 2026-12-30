@@ -12,7 +12,7 @@ typedef struct ObjectWithSlots {
     u8 subB[4];
 } ObjectWithSlots;
 
-extern u8 sObjectVtable[];
+extern u8 sGolObjectVtable[];
 void clearObjectBaseState(ObjectWithSlots *o);
 void releaseObjectBlock(void *, s32);
 void destroyObjectWithBlock(void *, s32);
@@ -23,7 +23,7 @@ void destroyObjectBase(ObjectWithSlots *o, s32 flags);
 void destroyObjectWithSlots(ObjectWithSlots *o, s32 flags) {
     Slot *b, *e;
 
-    o->vtable = sObjectVtable;
+    o->vtable = sGolObjectVtable;
     clearObjectBaseState(o);
     releaseObjectBlock(o->subB, 2);
     destroyObjectWithBlock(o->subA, 2);

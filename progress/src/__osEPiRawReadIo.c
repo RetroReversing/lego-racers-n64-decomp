@@ -11,7 +11,7 @@
 /* identical to func_8000A850 in DR.MARIO 64 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_80043C30 in TARZAN (local match library) (matched), with its names changed by decompdecomp */
 /* identical to piReadDomainWord in TWINE (local match library) (matched), with its names changed by decompdecomp */
-extern s32 piDomainShadow[];
+extern s32 gPiDomainShadow[];
 extern s32 D_A0000000;
 /* Waits for PI DMA idle, syncs the device's PI domain timing, then reads a word from cart space at dev->address | offset. */ /* Waits for PI DMA idle, syncs the device's PI domain timing, then reads a word from cart space at dev->address | offset. */ s32 __osEPiRawReadIo(u8 *dev, s32 offset, s32 *outWord) {
     u8 *timing;
@@ -24,7 +24,7 @@ extern s32 D_A0000000;
         } while (*(vu32 *)0xA4600010 & 3);
     }
     domainIndex = dev[9];
-    cachedTiming = (u8 *)piDomainShadow[domainIndex];
+    cachedTiming = (u8 *)gPiDomainShadow[domainIndex];
     if (cachedTiming[4] != dev[4]) {
         timing = cachedTiming;
         if (domainIndex == 0) {

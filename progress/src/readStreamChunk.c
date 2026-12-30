@@ -1,5 +1,5 @@
 extern s32 gEventPending;
-extern u8 cartDmaIoMesg[], cartDmaMesgQueue[];
+extern u8 gCartDmaIoMesg[], gCartDmaMesgQueue[];
 void func_8001A750(void *, s32);
 void func_80016A80(void *, s32, s32, u32, void *, s32, void *);
 s32 func_8001DC80(void *, void *, s32);
@@ -26,7 +26,7 @@ s32 readStreamChunk(u8 *stream, void *buf, s32 size, s32 *outActual) {
         for (;;) {}
     }
     func_8001A750(buf, nbytes);
-    func_80016A80(cartDmaIoMesg, 0, 0, *(s32 *)(stream + 0x2C) + *(s32 *)(stream + 8), buf, nbytes, cartDmaMesgQueue);
-    func_8001DC80(cartDmaMesgQueue, NULL, 1);
+    func_80016A80(gCartDmaIoMesg, 0, 0, *(s32 *)(stream + 0x2C) + *(s32 *)(stream + 8), buf, nbytes, gCartDmaMesgQueue);
+    func_8001DC80(gCartDmaMesgQueue, NULL, 1);
     return 0;
 }

@@ -53,19 +53,19 @@ class GolStringTable {
     u8 isLoaded();
 };
 extern "C" {
-extern S32L gCachedWord;
+extern S32L gCodeMemRegion;
 void popMemRegion(void);
 void pushMemRegion(S32L);
 }
 extern "C" void fatalError(const char*,int,int,int);
 extern "C" { void *allocMemBlock(unsigned long); void freeMemBlock(void*); char *appendString(char*,const char*); }
 extern "C" {
-extern char D_8003C4D8[], D_8003CE30[], kEmptyFileName[], D_80000D80[], D_8003D208[], D_8003DA38[], kEmptyString[];
+extern char D_8003C4D8[], D_8003CE30[], kEmptyFileName[], kEmptyFatalMsg[], D_8003D208[], D_8003DA38[], kEmptyString[];
 }
 extern "C" S32L openGolStream(void*, const char*, S32L, S32L);
 extern "C" void destroyGolStreamBase(void*, S32L);
-extern "C" { void initStreamObject(void*); extern char D_80000DB0[]; }
-struct FW { U32L a[10]; void *vt; U32L b; FW() { initStreamObject(this); vt = D_80000DB0; } ~FW() { destroyGolStreamBase(this, 2); } };
+extern "C" { void initStreamObject(void*); extern char streamFwVtbl[]; }
+struct FW { U32L a[10]; void *vt; U32L b; FW() { initStreamObject(this); vt = streamFwVtbl; } ~FW() { destroyGolStreamBase(this, 2); } };
 
 /* Loads a string table from a file: a u16 entry count, a table of u16 indices, then a u16 data block. Returns 1 on success, 0 on a read error. */
 extern "C" S32L loadStringTable(GolStringTable* t, const char* filename) {
@@ -100,7 +100,7 @@ extern "C" S32L loadStringTable(GolStringTable* t, const char* filename) {
 
     dataCount = buf[0] | (buf[1] << 8);
 
-    pushMemRegion(gCachedWord);
+    pushMemRegion(gCodeMemRegion);
     t->indices = (u16*)allocMemBlock((t->count) * sizeof(u16));
     t->data = (u16*)allocMemBlock((dataCount) * sizeof(u16));
     popMemRegion();
@@ -108,7 +108,7 @@ extern "C" S32L loadStringTable(GolStringTable* t, const char* filename) {
     offset = 4;
 
     if (t->indices == 0 || t->data == 0) {
-        fatalError(D_80000D80,0,0,0);
+        fatalError(kEmptyFatalMsg,0,0,0);
     }
 
     if (((GolStream*)&file)->GolStream::readAt(offset, t->indices, t->count * 2, &bytesRead)) {

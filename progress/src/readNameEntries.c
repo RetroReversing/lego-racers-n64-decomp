@@ -3,7 +3,7 @@ typedef struct { VE e[21]; } VT;
 typedef struct { u8 pad[0x28]; VT *vt; u8 p2[0x18]; char name[8]; } FileParser;
 typedef struct { char c[9]; } NameSlot;
 typedef struct { u8 pad[0x18]; u32 count; void **entries; NameSlot *names; } NameTable;
-extern s32 gOverlayMode;
+extern s32 gOverlayMemRegion;
 extern char D_800CB640[];
 u32 readArrayCount(FileParser *);
 void expectToken(FileParser *, s32);
@@ -17,7 +17,7 @@ void copyFixedString(void *, void *, s32);
 void readNameEntries(NameTable *table, FileParser *parser) {
     u32 i;
     table->count = readArrayCount(parser);
-    pushMemRegion(gOverlayMode);
+    pushMemRegion(gOverlayMemRegion);
     table->entries = allocMemBlock(table->count * 4);
     table->names = allocMemBlock(table->count * 9);
     popMemRegion();

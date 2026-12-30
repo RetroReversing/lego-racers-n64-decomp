@@ -223,8 +223,8 @@ struct GolImgFile {
 };
 extern "C" char* strcpy(char* dst, const char* src);
 extern "C" char* appendString(char* dst, const char* src);
-extern "C" const char D_80001620[];
-extern "C" const char D_80001628[];
+extern "C" const char kF64OneResultBias[];
+extern "C" const char kF64FracToU16Scale[];
 extern "C" const char D_800016A4[];
 class GolPaletteBase {
   public:
@@ -241,7 +241,7 @@ extern ColorRGBA D_80070AF0;
 extern "C" void fatalError(const char*,int,int,int);
 extern "C" { void *allocMemBlock(unsigned long); void freeMemBlock(void*); char *appendString(char*,const char*); }
 extern "C" {
-extern char D_8003C4D8[], D_8003CE30[], kEmptyFileName[], D_80000D80[], D_8003D208[], D_8003DA38[], kEmptyString[];
+extern char D_8003C4D8[], D_8003CE30[], kEmptyFileName[], kEmptyFatalMsg[], D_8003D208[], D_8003DA38[], kEmptyString[];
 }
 extern "C" {
 void imgSetupConvert(void*,GolSurfaceFormat*,u8*); void imgBuildPalette(void*,GolPaletteBase*,u8*); void imgConvertRow(void*,u8*,u8*,GolSurfaceFormat*); void imgReplicateRowX(void*,u8*,S32L,S32L,S32L);

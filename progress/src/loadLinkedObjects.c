@@ -6,7 +6,7 @@ typedef struct { s32 id; s32 slot[3]; ListS *list; void *refA, *target; s32 para
 typedef struct { s32 count; } NameTableRef;
 
 extern s32 ENTRY_MEM_REGION;
-extern char OBJECT_ERROR_FILE[];
+extern char gObjectErrorFileName[];
 void pushMemRegion(s32);
 void popMemRegion(void);
 void *allocMemBlock(u32);
@@ -33,7 +33,7 @@ static __inline__ LinkedObject *allocLinkedObjects(s32 n) { LinkedObject *b, *p;
  * a value, and two named references (offset 212 of owner2; offset 188 of owner0, else owner1). */
 void loadLinkedObjects(ListS *list, GolFileParser *parser) {
     u32 i, j, t; LinkParams l; char nm[8];
-    list->count = readArrayCount(parser); pushMemRegion(ENTRY_MEM_REGION); list->objects = allocLinkedObjects(list->count); popMemRegion(); if (!list->objects) fatalError(OBJECT_ERROR_FILE, 0, 0, 0);
+    list->count = readArrayCount(parser); pushMemRegion(ENTRY_MEM_REGION); list->objects = allocLinkedObjects(list->count); popMemRegion(); if (!list->objects) fatalError(gObjectErrorFileName, 0, 0, 0);
     i = 0;
     while (1) { if (i >= list->count) break;
         expectToken(parser, 0x27); l.id = readInt(parser); t = nextUnsignedToken(parser); l.flags = 0; if (t == 0x3C) { l.flags = 1; expectToken(parser, 5); } else if (t != 5) parseError(parser, 5); for (j = 0; j < 3; j++) l.slot[j] = -1; l.list = list; l.refA = 0; l.target = 0; l.param2c = 0;

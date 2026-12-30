@@ -22,7 +22,7 @@ static __inline__ void ps(u8 *o, V3 *p) { *(I3 *)(o + 0x14) = *(I3 *)p; }
 static __inline__ void dr(u8 *o, V3 *p) { F(o, 0x20) = p->x; F(o, 0x24) = p->y; F(o, 0x28) = p->z; }
 static __inline__ void vl(u8 *o, f32 v) { F(o, 4) = v; }
 static __inline__ void xy(u8 *p, f32 x, f32 y) { F(p, 0x2C) = x; F(p, 0x30) = y; }
-void func_801194C0(void *, s32, void *, f32, f32, f32, f32);
+void sendCarEventAt(void *, s32, void *, f32, f32, f32, f32);
 extern f32 D_8002D2B0[]; static __inline__ f32 cs(s32 i) { return D_8002D2B0[(i - 0x100) & 0x3FF]; }
 void func_8007F790(void *, f32); void func_80119590(void *, void *); u8 *func_8011953C(void *, s32);
 static __inline__ s32 air(u8 *a, u8 *q) { return F(q, 0x62C) != 0.0f || (S(a, 0xC84) & 1); }
@@ -38,4 +38,4 @@ v = F(a, 0xD4C); if (v < 0.0f) v = 0.0f; else if (v > 1.0f) v = 1.0f; ps(P(a, 0x
 v = F(a, 0xA04) / 0.17000000178813934f * 0.5f; v = F(a, 0xD4C) * v + 0.4000000059604645f; if (U(a, 0xD48) > 50) v += 0.10000000149011612f; if (v < 0.0f) v = 0.0f; else if (v > 1.0f) v = 1.0f; ps(P(a, 0xD98), &p.v); dr(P(a, 0xD98), &d.v);  vl(P(a, 0xD98), v);
 v = F(a, 0xA04) / 0.17000000178813934f * 0.6000000238418579f; v = F(a, 0xD4C) * v + 0.4000000059604645f; if (v < 0.0f) v = 0.0f; else if (v > 1.0f) v = 1.0f; ps(P(a, 0xD9C), &p.v); dr(P(a, 0xD9C), &d.v);  vl(P(a, 0xD9C), v); }
 } { if (P(a, 0xDA0)) { u8 *q = A(a, 0x3FC); if (c1(q)) { func_80119590(P(a, 4), P(a, 0xDA0)); P(a, 0xDA0) = 0; } else { ps(P(a, 0xDA0), &p.v); dr(P(a, 0xDA0), &d.v);  vl(P(a, 0xDA0), 1.0f - (0.17000000178813934f - F(a, 0xA04))); } }
-else { u8 *q = A(a, 0x3FC); if (c2(q)) { func_801194C0(P(a, 4), 2, &p.v, 30.0f, 300.0f, 1.0f, 1.0f); P(a, 0xDA0) = func_8011953C(P(a, 4), 3); if (P(a, 0xDA0)) { xy(P(a, 0xDA0), 900.0f, 90000.0f); ps(P(a, 0xDA0), &p.v); dr(P(a, 0xDA0), &d.v);  vl(P(a, 0xDA0), 1.0f - (0.17000000178813934f - F(a, 0xA04))); go(P(a, 0xDA0), 1); } } } } }
+else { u8 *q = A(a, 0x3FC); if (c2(q)) { sendCarEventAt(P(a, 4), 2, &p.v, 30.0f, 300.0f, 1.0f, 1.0f); P(a, 0xDA0) = func_8011953C(P(a, 4), 3); if (P(a, 0xDA0)) { xy(P(a, 0xDA0), 900.0f, 90000.0f); ps(P(a, 0xDA0), &p.v); dr(P(a, 0xDA0), &d.v);  vl(P(a, 0xDA0), 1.0f - (0.17000000178813934f - F(a, 0xA04))); go(P(a, 0xDA0), 1); } } } } }

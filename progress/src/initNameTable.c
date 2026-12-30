@@ -9,7 +9,7 @@ typedef struct { s32 unk0, unk4, countOverride; char *fileName; s32 useParser; }
 typedef struct { char base[0x28]; VtblTable *vtbl; char pad2c[4]; s32 unk30; s32 unk34; s32 intValue; s32 unk3c; f32 floatValue; char str[8]; } GolFileParser;
 extern char D_8003BF90[], D_8003BF94[];
 extern VtblTable D_8003BFB8;
-extern void *levelObjectMemRegion;
+extern void *sLevelObjectMemRegion;
 void fatalError(const char *, s32, s32, s32);
 void *allocMemBlock(u32);
 void *allocInMemRegion(u32);
@@ -110,7 +110,7 @@ void initNameTable(GolNameTable *t, NameTableInit *q) {
     if (q->countOverride == -1) t->recordCount = n;
     else t->recordCount = q->countOverride;
     if (t->recordCount != 0) {
-        pushMemRegion(levelObjectMemRegion);
+        pushMemRegion(sLevelObjectMemRegion);
         {
             u32 m = t->recordCount;
             NameRecord *b = allocMemBlock(m * sizeof(NameRecord));

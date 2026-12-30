@@ -10,7 +10,7 @@ extern void expectToken(Parser *, s32), copyFixedString(char *, char *, s32), re
 extern void initPathEntry(void *, s32, s32, f32), setBoundRadius(void *, f32), func_80117938(void *, void *, f32, f32, f32, f32);
 extern s32 readInt(Parser *), strncmp(char *, char *, s32);
 extern f32 readFloat(Parser *);
-extern char pathSpecialPrefix[];
+extern char gPathSpecialPrefix[];
 static __inline__ NamedObject *findNamedObject(char *name, NameTable *table) { if (table->n == 0) return 0; return findNameTableEntry(table, name); }
 /* Loads one scene object entry from the parser: looks up its named object, stores its speed and bounds, and registers the entry's collision volume. */
 void loadSceneObjectEntry(PathEntry *entry, SceneData *scene, Parser *p) {
@@ -24,7 +24,7 @@ void loadSceneObjectEntry(PathEntry *entry, SceneData *scene, Parser *p) {
     p->vt[20].f((char *)p + p->vt[20].d);
     copyFixedString(name, p->stringValue, 8);
     entry->x1e8 = findNamedObject(name, &scene->x10->t);
-    if (strncmp(name, pathSpecialPrefix, 2) == 0) entry->x200 = 1;
+    if (strncmp(name, gPathSpecialPrefix, 2) == 0) entry->x200 = 1;
     entry->x8 = readInt(p);
     speed = readFloat(p);
     entry->x1f4 = readFloat(p);

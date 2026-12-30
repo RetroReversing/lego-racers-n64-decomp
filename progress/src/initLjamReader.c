@@ -20,7 +20,7 @@ extern f32 m2c_fbits;
 M2C_UNK fatalError(M2C_UNK *, M2C_UNK, M2C_UNK, M2C_UNK); /* extern */
 s32 memcmp(M2C_UNK *, M2C_UNK *, M2C_UNK);          /* extern */
 extern M2C_UNK kEmptyErrorMsg;
-extern M2C_UNK sLjamMagic;
+extern M2C_UNK gLjamFileMagic;
 extern M2C_UNK sLjamHeaderBuf;
 
 /* Starts an LJAM reader on a file: reads the first 4 bytes and fatals unless they are the LJAM magic */ void initLjamReader(void *reader, void *file) {
@@ -33,7 +33,7 @@ extern M2C_UNK sLjamHeaderBuf;
     if (M2C_FIELD(fileVt, s32 (**)(void *, M2C_UNK, M2C_UNK *, M2C_UNK, M2C_UNK *), 0x54)(file + M2C_FIELD(fileVt, s16 *, 0x50), 0, &sLjamHeaderBuf, 4, &bytesRead) != 0) {
         fatalError(&kEmptyErrorMsg, 0, 0, 0);
     }
-    if (memcmp(&sLjamHeaderBuf, &sLjamMagic, 4) != 0) {
+    if (memcmp(&sLjamHeaderBuf, &gLjamFileMagic, 4) != 0) {
         fatalError(&kEmptyErrorMsg, 0, 0, 0);
     }
 }

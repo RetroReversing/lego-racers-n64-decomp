@@ -10,14 +10,14 @@ typedef struct { s16 d; s16 i; s32 (*f)(); } VE;
 #define VCO(o,off,k) F(VE*,o,off)[k].f((char*)(o) + F(VE*,o,off)[k].d
 typedef struct { u8 b[4]; } C4; typedef struct { u8 b[8]; } C8; typedef struct { s32 x, y; } W2; typedef struct { s32 x, y, z; } W3; typedef struct { s32 x, y, z, w; } W4; typedef struct { f32 x, y, z; } V3;
 
-typedef struct { u8 p[0x20]; u32 *c; u8 p2[0x14]; s32 x38; } O; extern O *gCmdState; extern s32 lookupBase, pendingLookupCount, entryBase, pendingEntryCount, gCmdCount;
+typedef struct { u8 p[0x20]; u32 *c; u8 p2[0x14]; s32 x38; } O; extern O *gCmdState; extern s32 lookupBase, gPendingLookupIdCount, entryBase, pendingEntryCount, gCmdCount;
 /* If there are pending entries, appends two command words: one for the pending lookup range and one for the pending entry range, then clears both pending counts. */
 void flushPendingRanges(void) {
     s32 entries = pendingEntryCount;
     if (entries) {
-        s32 cmdLookup, cmdEntry, lookupStart, entryStart, lookups = pendingLookupCount;
+        s32 cmdLookup, cmdEntry, lookupStart, entryStart, lookups = gPendingLookupIdCount;
         O *cmd = gCmdState;
-        pendingLookupCount = 0;
+        gPendingLookupIdCount = 0;
         pendingEntryCount = 0;
         cmdLookup = gCmdCount++;
         cmd->c[cmdLookup] = 0;

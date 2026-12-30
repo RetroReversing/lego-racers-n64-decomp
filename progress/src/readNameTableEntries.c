@@ -4,7 +4,7 @@ typedef struct { s32 unk[9]; u32 count; NameEntry *entries; } NameTableData;
 typedef struct { char pad[0x28]; VTableEntry *vtbl; char gap[0x18]; char stringValue[1]; } Parser;
 
 extern char D_800CB640[];
-extern void *gOverlayMode;
+extern void *gOverlayMemRegion;
 extern void readNameEntryBody(NameEntry *, NameTableData *, Parser *), allocNameTableEntries(NameTableData *, u32), addName(NameTableData *, char *, NameEntry *), copyFixedString(char *, char *, s32);
 extern void pushMemRegion(void *), popMemRegion(void), fatalError(void *, s32, s32, s32), expectToken(void *, s32);
 extern s32 readArrayCount(void *);
@@ -37,7 +37,7 @@ void readNameTableEntries(NameTableData *table, Parser *p) {
     u32 i;
 
     allocNameTableEntries(table, table->count = readArrayCount(p));
-    pushMemRegion(gOverlayMode);
+    pushMemRegion(gOverlayMemRegion);
     table->entries = allocNameEntries(table->count);
     popMemRegion();
     if (table->entries == 0) {

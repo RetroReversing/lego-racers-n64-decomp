@@ -17,16 +17,16 @@ extern f32 m2c_fbits;
 #define M2C_OVERFLOW(a) (0)
 #endif
 
-extern s32 gCachedWord;
+extern s32 gCodeMemRegion;
 
-/* Releases obj's current binding if it has one, then arms obj and returns 1 unless the global gCachedWord is -1. */ s32 armObject(void *obj) {
+/* Releases obj's current binding if it has one, then arms obj and returns 1 unless the global gCodeMemRegion is -1. */ s32 armObject(void *obj) {
     void *owner;
 
     if (M2C_FIELD(obj, u8 *, 0) != 0) {
         owner = M2C_FIELD(obj, M2C_UNK **, 0x10);
         M2C_FIELD(owner, M2C_UNK (**)(void *), 0x14)(obj + M2C_FIELD(owner, s16 *, 0x10));
     }
-    if (gCachedWord == -1) {
+    if (gCodeMemRegion == -1) {
         return 0;
     }
     M2C_FIELD(obj, u8 *, 0) = 1U;

@@ -18,9 +18,9 @@ static __inline__ void adv(V3 *d, V3 *a, V3 *b) { d->x = a->x + b->x; d->y = a->
 static __inline__ f32 dst(V3 *a, V3 *b) { f32 x = a->x - b->x, y = a->y - b->y, z = a->z - b->z; return x * x + y * y + z * z; }
 static __inline__ void st(V3 *v, f32 x, f32 y, f32 z) { v->x = x; v->y = y; v->z = z; }
 static __inline__ void st3(void *v, f32 x, f32 y, f32 z) { F(v, 0) = x; F(v, 4) = y; F(v, 8) = z; }
-void func_801194C0(void *, s32, void *, f32, f32, f32, f32);
+void sendCarEventAt(void *, s32, void *, f32, f32, f32, f32);
 typedef struct { f32 m[9]; } M3; extern u8 D_800CDBD8[];
-void func_8010D6A0(void *); void func_800FE2A8(void *); void func_800FE318(void *); void func_800FDFFC(void *, V3 *); void func_80003C98(V3 *, V3 *); void func_800F4F64(void *); void func_80041F74(void *, void *, void *, s32, s32); void func_8010CE78(void *, s32); void func_8010C9E8(void *, V3 *); void func_8010D780(void *, void *, s32); void func_8010D9E8(void *);
+void func_8010D6A0(void *); void func_800FE2A8(void *); void func_800FE318(void *); void func_800FDFFC(void *, V3 *); void func_80003C98(V3 *, V3 *); void func_800F4F64(void *); void func_80041F74(void *, void *, void *, s32, s32); void playCarIdleSoundIfReady(void *, s32); void func_8010C9E8(void *, V3 *); void func_8010D780(void *, void *, s32); void releaseTrackResources(void *);
 static __inline__ s32 is2(u8 *p) { return S(p, 0xD08) == 2; }
 static __inline__ s32 bt2(u8 *p, u8 *q) { return !is2(p) || !is2(q); }
 static __inline__ s32 fst(u8 *p, u8 *q) { return F(p, 0x608) > F(q, 0x608); }
@@ -42,9 +42,9 @@ num = -dotv(&d.v, &n.v) * 1.75f; den = dotv(&n.v, &n.v) * (F(s2, 0xC8) + F(s3, 0
 crs(&c1.v, &n1.v, (V3 *)A(s4, 0x10)); xf(&w.v, &c1.v, &m1.m); crs(&c1.v, &w.v, &n1.v); crs(&c2.v, &n2.v, (V3 *)A(s4, 0x10)); xf(&w.v, &c2.v, &m1.m); crs(&c2.v, &w.v, &n2.v); adv(&c1.v, &c1.v, &c2.v); den += dotv(&c1.v, (V3 *)A(s4, 0x10));
 *(I3 *)&d = *(I3 *)A(s6, 0x9F8); num /= den; v8(s1, &n.v, num); t = (s32)s1; if (P(s6, 0x14)) func_800F4F64(P(s6, 0x14));
 if (s5) { u8 *s0 = A(s5, 0x3FC); v8(s0, &n.v, -num); if (P(s5, 0x14)) func_800F4F64(P(s5, 0x14));
-if (bt2(s6, s5)) { if (fst((u8 *)t, s0)) { if (b44(s6, s5)) { gv(&e.v, (u8 *)t); func_80003C98(&e.v, &e.v); if (rnd() & 1) func_801194C0(P(a, 4), 0x37, A(s4, 4), 30.0f, 300.0f, 1.0f, 1.0f); else func_801194C0(P(a, 4), 0x18, A(s4, 4), 30.0f, 300.0f, 1.0f, 1.0f); S(s6, 0xD44) = 250; S(s5, 0xD44) = 250; } w1(P(a, 0x2AC), D_800CDBD8, (V3 *)A(s4, 4), 0, 0); func_8010CE78(s5, 0); } else func_8010CE78(s6, 0); }
+if (bt2(s6, s5)) { if (fst((u8 *)t, s0)) { if (b44(s6, s5)) { gv(&e.v, (u8 *)t); func_80003C98(&e.v, &e.v); if (rnd() & 1) sendCarEventAt(P(a, 4), 0x37, A(s4, 4), 30.0f, 300.0f, 1.0f, 1.0f); else sendCarEventAt(P(a, 4), 0x18, A(s4, 4), 30.0f, 300.0f, 1.0f, 1.0f); S(s6, 0xD44) = 250; S(s5, 0xD44) = 250; } w1(P(a, 0x2AC), D_800CDBD8, (V3 *)A(s4, 4), 0, 0); playCarIdleSoundIfReady(s5, 0); } else playCarIdleSoundIfReady(s6, 0); }
 else { if (F(s6, 0x4D8) == 1.0f) S(s6, 0xD40) = 750; if (F(s5, 0x4D8) == 1.0f) S(s5, 0xD40) = 750; }
 if (b1(s6, s5)) { s32 m = S(s6, 0xD64); if (m == 1) { f32 f; gd(&g.v, P(s5, 0x5C)); f = dotv(&g.v, &n2.v); if (f < 0.699999988079071f && f > -0.699999988079071f) { n2.v.x *= 200.0f; n2.v.y *= 200.0f; n2.v.z *= 200.0f; func_8010C9E8(s5, &n2.v); } } else if (m == 2) v10(A(s5, 0x3FC), 1.0f, 0.009f, 0); else if (m == 3) v10(A(s5, 0x3FC), 2.0f, 0.009f, 0); }
 if (b1(s5, s6)) { s32 m = S(s5, 0xD64); if (m == 1) { f32 f; gd(&g.v, P(s6, 0x5C)); f = dotv(&g.v, &n1.v); if (f < 0.699999988079071f && f > -0.699999988079071f) { n1.v.x *= 200.0f; n1.v.y *= 200.0f; n1.v.z *= 200.0f; func_8010C9E8(s6, &n1.v); } } else if (m == 2) v10(A(s6, 0x3FC), 1.0f, 0.009f, 0); else if (m == 3) v10(A(s6, 0x3FC), 2.0f, 0.009f, 0); }
 
-if (b8(s6, s5)) { func_8010D780(s5, A(s6, 0x2B4), S(s6, 0xD74)); func_8010D9E8(s6); } else if (b8(s5, s6)) { func_8010D780(s6, A(s5, 0x2B4), S(s5, 0xD74)); func_8010D9E8(s5); } S(s6, 0xD04) |= 0x10000000; S(s5, 0xD04) |= 0x10000000; } } }
+if (b8(s6, s5)) { func_8010D780(s5, A(s6, 0x2B4), S(s6, 0xD74)); releaseTrackResources(s6); } else if (b8(s5, s6)) { func_8010D780(s6, A(s5, 0x2B4), S(s5, 0xD74)); releaseTrackResources(s5); } S(s6, 0xD04) |= 0x10000000; S(s5, 0xD04) |= 0x10000000; } } }

@@ -21,7 +21,7 @@ typedef struct {
 } Voice;
 
 extern VoiceHw *gVoiceHw;
-extern u16 sMasterVolume0, sMasterVolume1;
+extern u16 sMasterVolume0, sMasterVolumeGroup1;
 extern s32 D_80038E98;
 void setVoiceVolume(void *, s16, s32);
 void setVoicePan(void *, u8);
@@ -36,7 +36,7 @@ void updateVoiceVolumeAndPan(Voice *voice, s32 voiceIndex) {
     scaled *= voice->sampleVolume;
     value = (u32)scaled >> 13;
     if (value > 0x7fff) value = 0x7fff;
-    if (voice->volumeGroup == 0) value *= sMasterVolume1; else value *= sMasterVolume0;
+    if (voice->volumeGroup == 0) value *= sMasterVolumeGroup1; else value *= sMasterVolume0;
     value >>= 15;
     if (voice->fadeLeft != -1) value = value * voice->fadeLeft / voice->fadeTotal;
     if (value != voice->lastVolume) {

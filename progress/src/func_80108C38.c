@@ -18,14 +18,14 @@ extern f32 m2c_fbits;
 M2C_UNK drawFadeQuadList(void *, s32);              /* extern */
 M2C_UNK func_80108C94(void *);                      /* extern */
 M2C_UNK func_80109068(void *);                      /* extern */
-M2C_UNK func_801160F4(s32, M2C_UNK);                /* extern */
+M2C_UNK drawRankedEntryList(s32, M2C_UNK);                /* extern */
 
 void func_80108C38(void *arg0) {
     s32 temp_a0;
 
     temp_a0 = M2C_FIELD(arg0, s32 *, 0x18);
     if ((temp_a0 != 0) && (M2C_FIELD(arg0, s32 *, 0x330C) != 0)) {
-        func_801160F4(temp_a0, 1);
+        drawRankedEntryList(temp_a0, 1);
     }
     func_80109068(arg0);
     drawFadeQuadList(arg0 + 0x27D0, M2C_FIELD(arg0, s32 *, 0x14));

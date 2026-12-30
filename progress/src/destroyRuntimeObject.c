@@ -18,10 +18,10 @@ extern f32 m2c_fbits;
 
 void destroyRuntimeBase(void *, s32); /* matched callee */
 void resetRuntimeState(void); /* matched callee */
-extern M2C_UNK gEntryVtable;
+extern M2C_UNK gRuntimeEntryVtable;
 
 /* Points the object at its runtime vtable, resets its runtime state, then runs the base destructor. */ void destroyRuntimeObject(void *obj, s32 flags) {
-    M2C_FIELD(obj, M2C_UNK **, 0x10) = &gEntryVtable;
+    M2C_FIELD(obj, M2C_UNK **, 0x10) = &gRuntimeEntryVtable;
     resetRuntimeState();
     destroyRuntimeBase(obj, flags);
 }

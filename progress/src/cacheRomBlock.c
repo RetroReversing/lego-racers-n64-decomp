@@ -5,7 +5,7 @@ extern void *D_80038F4C, *D_80038F48;
 extern DmaMsg *dmaQueue;
 extern RomBlock *romBlockFreeList, *romBlockUsedList;
 extern s32 romBlockSize, dmaPendingCount;
-extern char dmaMesgQueue[];
+extern char gRomDmaMesgQueue[];
 s32 osEPiStartDma(void *, DmaMsg *, s32);
 // Returns the cached RAM block for a ROM address range; if it is not cached, starts a PI DMA into a free block.
 RomBlock *cacheRomBlock(u32 romAddr, s32 length) {
@@ -50,7 +50,7 @@ RomBlock *cacheRomBlock(u32 romAddr, s32 length) {
     {
         DmaMsg *msg = &dmaQueue[dmaPendingCount++];
         msg->pri = 0;
-        msg->q = dmaMesgQueue;
+        msg->q = gRomDmaMesgQueue;
         msg->dram = block->b;
         msg->dev = block->c;
         msg->size = romBlockSize;

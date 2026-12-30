@@ -19,10 +19,10 @@ extern f32 m2c_fbits;
 s32 osRecvMesg(void *, void *, s32); /* matched callee */
 M2C_UNK osSendMesg(M2C_UNK *, M2C_UNK *, M2C_UNK); /* extern */
 extern M2C_UNK D_800877F4;
-extern M2C_UNK audioCmdQueue;
+extern M2C_UNK gAudioCmdQueue;
 extern M2C_UNK audioReplyQueue;
 
 /* Posts the task message to the sound task queue, then blocks until the task signals completion. */ void sendTaskAndWait(void) {
-    osSendMesg(&audioCmdQueue, &D_800877F4, 1);
+    osSendMesg(&gAudioCmdQueue, &D_800877F4, 1);
     osRecvMesg(&audioReplyQueue, NULL, 1);
 }

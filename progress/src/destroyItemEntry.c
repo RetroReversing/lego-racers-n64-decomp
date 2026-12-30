@@ -18,11 +18,11 @@ extern f32 m2c_fbits;
 
 M2C_UNK freeItemArrays();                            /* extern */
 M2C_UNK destroyEntryBase(void *, M2C_UNK);             /* extern */
-extern M2C_UNK gCountedBasicVtable;
+extern M2C_UNK gCountedBasicObjectVtable;
 
 /* Destructor for an item entry: installs the item vtable at +8, frees the item arrays, then runs the base destructor. */
 void destroyItemEntry(void *entry, M2C_UNK flags) {
-    M2C_FIELD(entry, M2C_UNK **, 8) = &gCountedBasicVtable;
+    M2C_FIELD(entry, M2C_UNK **, 8) = &gCountedBasicObjectVtable;
     freeItemArrays();
     destroyEntryBase(entry, flags);
 }

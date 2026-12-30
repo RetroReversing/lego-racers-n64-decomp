@@ -32,9 +32,9 @@
 /* identical to advanceOscillator in BLUES BROTHERS 2000 (local match library) (matched), with its names changed by decompdecomp */
 /* identical to func_800482EC in BATTLEZONE (local match library) (matched), with its names changed by decompdecomp */
 /* identical to advanceOscillator in PENNY RACERS (local match library) (matched), with its names changed by decompdecomp */
-extern f64 D_80001698;
-extern f64 D_800016A0;
-extern f64 D_800016A8;
+extern f64 kF64OscPhaseWrapLimit;
+extern f64 kF64OscPhasePeriod;
+extern f64 kF64OscFoldOne;
 /* Advances an oscillator's phase by speed * frames (offset 0x10 speed, 0x14 phase), wraps it past 2.0, folds it to |phase| - 1, and returns amplitude (0x1C) times that value. */ f32 advanceOscillator(void *osc, s32 frames)
 {
   f32 folded;
@@ -43,11 +43,11 @@ extern f64 D_800016A8;
   f64 phaseD;
   phase = (*((f32 *) (((char *) osc) + 0x14))) + ((*((f32 *) (((char *) osc) + 0x10))) * ((f32) frames));
   phaseD = (f64) phase;
-  wrapLimit = D_80001698;
+  wrapLimit = kF64OscPhaseWrapLimit;
   *((f32 *) (((char *) osc) + 0x14)) = phase;
   if (wrapLimit < phaseD)
   {
-    phase = (f32) (phaseD - D_800016A0);
+    phase = (f32) (phaseD - kF64OscPhasePeriod);
   }
   folded = phase;
   *((f32 *) (((char *) osc) + 0x14)) = phase;
@@ -55,6 +55,6 @@ extern f64 D_800016A8;
   {
     folded = -phase;
   }
-  phase = ((f64) folded) - D_800016A8;
+  phase = ((f64) folded) - kF64OscFoldOne;
   return (*((f32 *) (((char *) osc) + 0x1C))) * ((f32) phase);
 }

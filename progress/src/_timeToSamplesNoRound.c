@@ -44,9 +44,9 @@ typedef s32 M2C_UNK32;
 #define M2C_OVERFLOW(a) (0)
 #endif
 
-extern f64 D_800016B0;
-extern f64 D_800016B8;
+extern f64 kF64TimeToSamplesDivisor;
+extern f64 kF64HalfRoundBias;
 
 /* Converts a time to a sample count using the stream's rate at offset 0x44, without rounding. */ s32 _timeToSamplesNoRound(void *stream, s32 time) {
-    return (s32) (f32) (((f64) ((f32) time * (f32) M2C_FIELD(stream, s32 *, 0x44)) / D_800016B0) + D_800016B8);
+    return (s32) (f32) (((f64) ((f32) time * (f32) M2C_FIELD(stream, s32 *, 0x44)) / kF64TimeToSamplesDivisor) + kF64HalfRoundBias);
 }

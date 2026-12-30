@@ -1,27 +1,13 @@
-#ifndef M2C_DEFINES
-#define M2C_DEFINES
-typedef s32 M2C_UNK;
-typedef s8 M2C_UNK8;
-typedef s16 M2C_UNK16;
-typedef s32 M2C_UNK32;
-#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
-#define M2C_BITWISE(type, expr) ((type)(expr))
-#define M2C_BITS_F32(expr) (m2c_bits = (u32)(expr), *(f32 *)&m2c_bits)
-extern u32 m2c_bits;
-#define M2C_PTR_FROM_F32(type, expr) ((type)(m2c_fbits = (expr), *(u32 *)&m2c_fbits))
-extern f32 m2c_fbits;
-#define M2C_ERROR(desc) (0)
-#define M2C_CARRY 0
-#define M2C_OVERFLOW(a) (0)
-#endif
-
-void func_801257F4(void *arg0) {
-    M2C_FIELD(arg0, s32 *, 0x38) = 0;
-    M2C_FIELD(arg0, s32 *, 0x70) = 0;
-    M2C_FIELD(arg0, s32 *, 0x78) = 0;
-    M2C_FIELD(arg0, s32 *, 0x7C) = 0;
-    M2C_FIELD(arg0, s8 *, 0x80) = 0;
-    M2C_FIELD(arg0, s32 *, 0x2C) = 0;
-    M2C_FIELD(arg0, s32 *, 0x30) = 0;
-    M2C_FIELD(arg0, s32 *, 0x34) = 0;
+void func_801257F4(u8 *o) {
+    *(s32 *)(o + 0x3C) = 0;
+    *(s32 *)(o + 0x40) = 0;
+    *(s32 *)(o + 0x44) = 0;
+    *(s32 *)(o + 0x38) = 0;
+    *(s32 *)(o + 0x70) = 0;
+    *(s32 *)(o + 0x78) = 0;
+    *(s32 *)(o + 0x7C) = 0;
+    *(u8 *)(o + 0x80) = 0;
+    *(s32 *)(o + 0x2C) = 0;
+    *(s32 *)(o + 0x30) = 0;
+    *(s32 *)(o + 0x34) = 0;
 }

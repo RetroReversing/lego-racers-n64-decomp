@@ -1,4 +1,4 @@
-extern s32 piDomainShadow[];
+extern s32 gPiDomainShadow[];
 
 /* Writes one word to a PI device address. Waits for any pending PI DMA or IO to finish, then
    reprograms the domain's timing registers when the handle's cached values differ. */
@@ -12,7 +12,7 @@ s32 __osEPiRawWriteIo(u8 *piHandle, s32 devOffset, s32 *data) {
         } while (PI_STATUS_REG & 3);
     }
     domain = piHandle[9];
-    domainTiming = (u8 *)(unsigned long)piDomainShadow[domain];
+    domainTiming = (u8 *)(unsigned long)gPiDomainShadow[domain];
     if (domainTiming[4] != piHandle[4]) {
         cache = domainTiming;
         if (domain == 0) {

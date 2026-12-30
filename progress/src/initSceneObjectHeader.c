@@ -17,10 +17,10 @@ extern f32 m2c_fbits;
 #endif
 
 void clearEntryHeader(void *); /* matched callee */
-extern M2C_UNK gSceneObjectVtable;
+extern M2C_UNK sSceneObjectVtable;
 
 /* Sets the scene object's vtable at 0x10, clears its record header, and returns the object. */ void *initSceneObjectHeader(void *obj) {
-    M2C_FIELD(obj, M2C_UNK **, 0x10) = &gSceneObjectVtable;
+    M2C_FIELD(obj, M2C_UNK **, 0x10) = &sSceneObjectVtable;
     clearEntryHeader(obj);
     return obj;
 }
