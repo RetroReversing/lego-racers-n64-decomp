@@ -345,9 +345,9 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_displayNameBuffer` | 2 | 256 bytes | 0 | 30: [buildStreamPath](../progress/src/buildStreamPath.c "[[buildStreamPath]]"), [setDisplayName](../progress/src/setDisplayName.c "[[setDisplayName]]"), [loadEntryGcFile](../progress/src/loadEntryGcFile.c "[[loadEntryGcFile]]"), [initNamedObject](../progress/src/initNamedObject.c "[[initNamedObject]]"), [createMissingSlotEntries](../progress/src/createMissingSlotEntries.c "[[createMissingSlotEntries]]"), … |
 | `S_splitAlignedQuads_arg0` | 60 | 3,980 bytes | 0 | 29: [splitAlignedQuads](../progress/src/splitAlignedQuads.c "[[splitAlignedQuads]]"), [updateItemPool](../progress/src/updateItemPool.c "[[updateItemPool]]"), [resetIndexState](../progress/src/resetIndexState.c "[[resetIndexState]]"), [addSortedEntry](../progress/src/addSortedEntry.c "[[addSortedEntry]]"), [setSceneSlot](../progress/src/setSceneSlot.c "[[setSceneSlot]]"), … |
 | `S_setupRacerObjectBase_arg0` | 32 | 164 bytes | 0 | 28: [setupRacerObjectBase](../progress/src/setupRacerObjectBase.c "[[setupRacerObjectBase]]"), [destroyBufferedBaseObject](../progress/src/destroyBufferedBaseObject.c "[[destroyBufferedBaseObject]]"), [resetObjectBuffers](../progress/src/resetObjectBuffers.c "[[resetObjectBuffers]]"), [releaseBufferedState](../progress/src/releaseBufferedState.c "[[releaseBufferedState]]"), [destroySessionObject](../progress/src/destroySessionObject.c "[[destroySessionObject]]"), … |
-| `S_func_80104E4C_arg1` | 36 | 4,796 bytes | 0 | 26: `func_80104A58`, `func_80104E4C`, `func_80104F9C`, [func\_8010518C](../progress/src/func_8010518C.c "[[func_8010518C]]"), `func_80105348`, … |
+| `S_attachRacerToOwner_arg1` | 36 | 4,796 bytes | 0 | 26: [runRaceSession](../progress/src/runRaceSession.c "[[runRaceSession]]"), [attachRacerToOwner](../progress/src/attachRacerToOwner.c "[[attachRacerToOwner]]"), [setupRaceVoices](../progress/src/setupRaceVoices.c "[[setupRaceVoices]]"), `func_8010518C`, [loadCommonGameData](../progress/src/loadCommonGameData.c "[[loadCommonGameData]]"), … |
 | `S_D_80039120` | 19 | 80 bytes | 0 | 26: [synInit](../progress/src/synInit.c "[[synInit]]"), [initReverbPoolSlot](../progress/src/initReverbPoolSlot.c "[[initReverbPoolSlot]]"), [setupReverbFx](../progress/src/setupReverbFx.c "[[setupReverbFx]]"), [applyReverbPreset](../progress/src/applyReverbPreset.c "[[applyReverbPreset]]"), [buildVoiceMixCommands](../progress/src/buildVoiceMixCommands.c "[[buildVoiceMixCommands]]"), … |
-| `S_func_8013083C_arg1` | 20 | 188 bytes | 0 | 25: [forwardMatchingEntries](../progress/src/forwardMatchingEntries.c "[[forwardMatchingEntries]]"), [notifyItemsById](../progress/src/notifyItemsById.c "[[notifyItemsById]]"), [updateRacerFrame](../progress/src/updateRacerFrame.c "[[updateRacerFrame]]"), [setupViewSlots](../progress/src/setupViewSlots.c "[[setupViewSlots]]"), [func\_800FC85C](../progress/src/func_800FC85C.c "[[func_800FC85C]]"), … |
+| `S_snapCarToGround_arg1` | 20 | 188 bytes | 0 | 25: [forwardMatchingEntries](../progress/src/forwardMatchingEntries.c "[[forwardMatchingEntries]]"), [notifyItemsById](../progress/src/notifyItemsById.c "[[notifyItemsById]]"), [updateRacerFrame](../progress/src/updateRacerFrame.c "[[updateRacerFrame]]"), [setupViewSlots](../progress/src/setupViewSlots.c "[[setupViewSlots]]"), [func\_800FC85C](../progress/src/func_800FC85C.c "[[func_800FC85C]]"), … |
 | `S_D_800CAF20` | 12 | 168 bytes | 0 | 24: [parseResourceEntry](../progress/src/parseResourceEntry.c "[[parseResourceEntry]]"), [loadObjectDefinition](../progress/src/loadObjectDefinition.c "[[loadObjectDefinition]]"), [parseEntityTable](../progress/src/parseEntityTable.c "[[parseEntityTable]]"), [parseRecordBlock](../progress/src/parseRecordBlock.c "[[parseRecordBlock]]"), [readNameIdTable](../progress/src/readNameIdTable.c "[[readNameIdTable]]"), … |
 | `S_initGameSession_arg0` | 50 | 18,512 bytes | 0 | 23: [runCodeEntryScreen](../progress/src/runCodeEntryScreen.c "[[runCodeEntryScreen]]"), [initGameSession](../progress/src/initGameSession.c "[[initGameSession]]"), [destroyGameObject](../progress/src/destroyGameObject.c "[[destroyGameObject]]"), [clearSessionRefs](../progress/src/clearSessionRefs.c "[[clearSessionRefs]]"), [loadCodeRecordView](../progress/src/loadCodeRecordView.c "[[loadCodeRecordView]]"), … |
 | `S_randomTable` | 2 | 2 bytes | 0 | 22: [stepTrailEmitter](../progress/src/stepTrailEmitter.c "[[stepTrailEmitter]]"), [tryPlacePieceRandomized](../progress/src/tryPlacePieceRandomized.c "[[tryPlacePieceRandomized]]"), [initPlacedObject](../progress/src/initPlacedObject.c "[[initPlacedObject]]"), [emitterUpdate](../progress/src/emitterUpdate.c "[[emitterUpdate]]"), [initEntry](../progress/src/initEntry.c "[[initEntry]]"), … |
@@ -357,30 +357,31 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_doubleObjectBoundingRadius_arg1` | 50 | 372 bytes | 3 | 18: [setupMenuSlot](../progress/src/setupMenuSlot.c "[[setupMenuSlot]]"), [stepMenuSelection](../progress/src/stepMenuSelection.c "[[stepMenuSelection]]"), [initRangeSlots](../progress/src/initRangeSlots.c "[[initRangeSlots]]"), [scaleSegmentRects](../progress/src/scaleSegmentRects.c "[[scaleSegmentRects]]"), [doubleObjectBoundingRadius](../progress/src/doubleObjectBoundingRadius.c "[[doubleObjectBoundingRadius]]"), … |
 | `S_D_8003E178` | 10 | 168 bytes | 0 | 18: [loadTrackDataFile](../progress/src/loadTrackDataFile.c "[[loadTrackDataFile]]"), [readNameListCompact](../progress/src/readNameListCompact.c "[[readNameListCompact]]"), [readNameList](../progress/src/readNameList.c "[[readNameList]]"), [loadTrackNameTable](../progress/src/loadTrackNameTable.c "[[loadTrackNameTable]]"), [readNameListAlt](../progress/src/readNameListAlt.c "[[readNameListAlt]]"), … |
 | `S_readNameListCompact_arg1` | 4 | 68 bytes | 0 | 18: [loadTrackDataFile](../progress/src/loadTrackDataFile.c "[[loadTrackDataFile]]"), [readNameListCompact](../progress/src/readNameListCompact.c "[[readNameListCompact]]"), [readNameList](../progress/src/readNameList.c "[[readNameList]]"), [loadTrackNameTable](../progress/src/loadTrackNameTable.c "[[loadTrackNameTable]]"), [readNameListAlt](../progress/src/readNameListAlt.c "[[readNameListAlt]]"), … |
-| `S_updateTrackPoint_arg1` | 22 | 596 bytes | 1 | 16: [updateTrackPoint](../progress/src/updateTrackPoint.c "[[updateTrackPoint]]"), [stepTrackFollower](../progress/src/stepTrackFollower.c "[[stepTrackFollower]]"), [emitTrailCurve](../progress/src/emitTrailCurve.c "[[emitTrailCurve]]"), `func_80119A2C`, [func\_80124340](../progress/src/func_80124340.c "[[func_80124340]]"), … |
+| `S_updateTrackPoint_arg1` | 22 | 596 bytes | 1 | 16: [updateTrackPoint](../progress/src/updateTrackPoint.c "[[updateTrackPoint]]"), [stepTrackFollower](../progress/src/stepTrackFollower.c "[[stepTrackFollower]]"), [emitTrailCurve](../progress/src/emitTrailCurve.c "[[emitTrailCurve]]"), [emitArcTrail](../progress/src/emitArcTrail.c "[[emitArcTrail]]"), [func\_80124340](../progress/src/func_80124340.c "[[func_80124340]]"), … |
 | `S_setCameraLookAt_arg0` | 15 | 288 bytes | 0 | 16: [setCameraLookAt](../progress/src/setCameraLookAt.c "[[setCameraLookAt]]"), [setCameraViewport](../progress/src/setCameraViewport.c "[[setCameraViewport]]"), [setCameraAspect](../progress/src/setCameraAspect.c "[[setCameraAspect]]"), [setObjectWords24And28](../progress/src/setObjectWords24And28.c "[[setObjectWords24And28]]"), [clearObjectWords24And28](../progress/src/clearObjectWords24And28.c "[[clearObjectWords24And28]]"), … |
 | `S_gMemHeapPool` | 9 | 468 bytes | 0 | 16: [initMemoryRegions](../progress/src/initMemoryRegions.c "[[initMemoryRegions]]"), [setCommandEntry](../progress/src/setCommandEntry.c "[[setCommandEntry]]"), [initCommandEntry](../progress/src/initCommandEntry.c "[[initCommandEntry]]"), [clearPoolEntry](../progress/src/clearPoolEntry.c "[[clearPoolEntry]]"), [allocFromHeap](../progress/src/allocFromHeap.c "[[allocFromHeap]]"), … |
 | `S_releaseListsAndFreeBlock_arg0` | 36 | 144 bytes | 0 | 15: [loadObjectLists](../progress/src/loadObjectLists.c "[[loadObjectLists]]"), [loadPlacedObjects](../progress/src/loadPlacedObjects.c "[[loadPlacedObjects]]"), [loadGolEntries](../progress/src/loadGolEntries.c "[[loadGolEntries]]"), [loadSceneEntryList](../progress/src/loadSceneEntryList.c "[[loadSceneEntryList]]"), [readEntryList](../progress/src/readEntryList.c "[[readEntryList]]"), … |
 | `S_flushObjectNodes_arg0` | 22 | 168 bytes | 0 | 15: [flushObjectNodes](../progress/src/flushObjectNodes.c "[[flushObjectNodes]]"), [drainNodeList](../progress/src/drainNodeList.c "[[drainNodeList]]"), [clearNodeFlags](../progress/src/clearNodeFlags.c "[[clearNodeFlags]]"), [advancePlayback](../progress/src/advancePlayback.c "[[advancePlayback]]"), [setNodeRect](../progress/src/setNodeRect.c "[[setNodeRect]]"), … |
 | `S_staticObjectRecord` | 46 | 6,104 bytes | 0 | 14: [initStateDefaults](../progress/src/initStateDefaults.c "[[initStateDefaults]]"), [destroyObjectRecord](../progress/src/destroyObjectRecord.c "[[destroyObjectRecord]]"), [beginLoadJob](../progress/src/beginLoadJob.c "[[beginLoadJob]]"), [runLoaderLoop](../progress/src/runLoaderLoop.c "[[runLoaderLoop]]"), [initRenderSurface](../progress/src/initRenderSurface.c "[[initRenderSurface]]"), … |
 | `S_initSoundEntry_arg0` | 41 | 1,868 bytes | 0 | 14: [initSoundEntry](../progress/src/initSoundEntry.c "[[initSoundEntry]]"), [placeWidgetInColumn](../progress/src/placeWidgetInColumn.c "[[placeWidgetInColumn]]"), [layoutWidgetParts](../progress/src/layoutWidgetParts.c "[[layoutWidgetParts]]"), [positionWidgetBelow](../progress/src/positionWidgetBelow.c "[[positionWidgetBelow]]"), [layoutWidget](../progress/src/layoutWidget.c "[[layoutWidget]]"), … |
+| `S_initActorWithTable_arg0` | 36 | 424 bytes | 0 | 14: [initActorWithTable](../progress/src/initActorWithTable.c "[[initActorWithTable]]"), [resetActorStateFields](../progress/src/resetActorStateFields.c "[[resetActorStateFields]]"), [func\_80121140](../progress/src/func_80121140.c "[[func_80121140]]"), [func\_80121184](../progress/src/func_80121184.c "[[func_80121184]]"), [func\_801211CC](../progress/src/func_801211CC.c "[[func_801211CC]]"), … |
 | `S_runCodeEntryScreen_arg0` | 16 | 264 bytes | 0 | 14: [loadCodeRecordView](../progress/src/loadCodeRecordView.c "[[loadCodeRecordView]]"), [loadNamedEntryPanel](../progress/src/loadNamedEntryPanel.c "[[loadNamedEntryPanel]]"), [setupViewFromOwner](../progress/src/setupViewFromOwner.c "[[setupViewFromOwner]]"), [startSceneGroup](../progress/src/startSceneGroup.c "[[startSceneGroup]]"), [initCodeRecordParts](../progress/src/initCodeRecordParts.c "[[initCodeRecordParts]]"), … |
-| `S_initLayoutElement_arg1` | 15 | 304 bytes | 0 | 14: [initLayoutElement](../progress/src/initLayoutElement.c "[[initLayoutElement]]"), [loadImageRecord](../progress/src/loadImageRecord.c "[[loadImageRecord]]"), [func\_80104270](../progress/src/func_80104270.c "[[func_80104270]]"), `func_80104A58`, `func_80104E4C`, … |
+| `S_initLayoutElement_arg1` | 15 | 304 bytes | 0 | 14: [initLayoutElement](../progress/src/initLayoutElement.c "[[initLayoutElement]]"), [loadImageRecord](../progress/src/loadImageRecord.c "[[loadImageRecord]]"), [func\_80104270](../progress/src/func_80104270.c "[[func_80104270]]"), [runRaceSession](../progress/src/runRaceSession.c "[[runRaceSession]]"), [attachRacerToOwner](../progress/src/attachRacerToOwner.c "[[attachRacerToOwner]]"), … |
 | `S_gObjectReaderVtable` | 10 | 168 bytes | 0 | 14: [loadObjectLists](../progress/src/loadObjectLists.c "[[loadObjectLists]]"), [loadPlacedObjects](../progress/src/loadPlacedObjects.c "[[loadPlacedObjects]]"), [loadGolEntries](../progress/src/loadGolEntries.c "[[loadGolEntries]]"), [loadSceneEntryList](../progress/src/loadSceneEntryList.c "[[loadSceneEntryList]]"), [readEntryList](../progress/src/readEntryList.c "[[readEntryList]]"), … |
 | `S_initFlaggedChildObject_arg0` | 8 | 28 bytes | 0 | 14: [rebuildSubObject](../progress/src/rebuildSubObject.c "[[rebuildSubObject]]"), [initFlaggedChildObject](../progress/src/initFlaggedChildObject.c "[[initFlaggedChildObject]]"), [constructSubObject](../progress/src/constructSubObject.c "[[constructSubObject]]"), [initSubObject](../progress/src/initSubObject.c "[[initSubObject]]"), [createChildByKind](../progress/src/createChildByKind.c "[[createChildByKind]]"), … |
 | `S_tryPlacePieceRandomized_arg1` | 6 | 24 bytes | 0 | 14: [tryPlacePieceRandomized](../progress/src/tryPlacePieceRandomized.c "[[tryPlacePieceRandomized]]"), [checkPieceFit](../progress/src/checkPieceFit.c "[[checkPieceFit]]"), [buildPieceGeometry](../progress/src/buildPieceGeometry.c "[[buildPieceGeometry]]"), [queuePieceDraw](../progress/src/queuePieceDraw.c "[[queuePieceDraw]]"), [computePieceBounds](../progress/src/computePieceBounds.c "[[computePieceBounds]]"), … |
 | `S_setupTrackCamera_arg0` | 33 | 716 bytes | 0 | 13: [setupTrackCamera](../progress/src/setupTrackCamera.c "[[setupTrackCamera]]"), [refreshTrackCamera](../progress/src/refreshTrackCamera.c "[[refreshTrackCamera]]"), [setupCameraView](../progress/src/setupCameraView.c "[[setupCameraView]]"), [bindPartSlots](../progress/src/bindPartSlots.c "[[bindPartSlots]]"), [loadTrackCameraRecord](../progress/src/loadTrackCameraRecord.c "[[loadTrackCameraRecord]]"), … |
 | `S_createNamedEntry_arg0` | 30 | 120 bytes | 0 | 13: [createNamedEntry](../progress/src/createNamedEntry.c "[[createNamedEntry]]"), [addNamedPart](../progress/src/addNamedPart.c "[[addNamedPart]]"), [createMissingSlotEntries](../progress/src/createMissingSlotEntries.c "[[createMissingSlotEntries]]"), [isPartInBounds](../progress/src/isPartInBounds.c "[[isPartInBounds]]"), [mergeNewPartSlots](../progress/src/mergeNewPartSlots.c "[[mergeNewPartSlots]]"), … |
 | `S_buildMeshDisplayList_arg1` | 25 | 6,656 bytes | 0 | 13: [buildMeshDisplayList](../progress/src/buildMeshDisplayList.c "[[buildMeshDisplayList]]"), [buildMeshGfx](../progress/src/buildMeshGfx.c "[[buildMeshGfx]]"), [runPartCommands](../progress/src/runPartCommands.c "[[runPartCommands]]"), [drawModelInstance](../progress/src/drawModelInstance.c "[[drawModelInstance]]"), [setObjectFrame](../progress/src/setObjectFrame.c "[[setObjectFrame]]"), … |
-| `S_func_801084A4_arg0` | 24 | 13,144 bytes | 0 | 13: `func_801084A4`, [func\_801088B8](../progress/src/func_801088B8.c "[[func_801088B8]]"), [func\_8010891C](../progress/src/func_8010891C.c "[[func_8010891C]]"), [func\_80108980](../progress/src/func_80108980.c "[[func_80108980]]"), [func\_801089E4](../progress/src/func_801089E4.c "[[func_801089E4]]"), … |
-| `S_func_80101588_arg0` | 14 | 2,436 bytes | 0 | 13: [func\_80101588](../progress/src/func_80101588.c "[[func_80101588]]"), [func\_80101600](../progress/src/func_80101600.c "[[func_80101600]]"), `func_80101740`, `func_801018E0`, [func\_80101B84](../progress/src/func_80101B84.c "[[func_80101B84]]"), … |
-| `S_func_8010EFE8_arg1` | 10 | 44 bytes | 0 | 13: [func\_80101588](../progress/src/func_80101588.c "[[func_80101588]]"), [func\_80101600](../progress/src/func_80101600.c "[[func_80101600]]"), `func_80101740`, `func_801018E0`, [func\_80101B84](../progress/src/func_80101B84.c "[[func_80101B84]]"), … |
+| `S_updateAndDrawSceneObjects_arg0` | 24 | 13,144 bytes | 0 | 13: [updateAndDrawSceneObjects](../progress/src/updateAndDrawSceneObjects.c "[[updateAndDrawSceneObjects]]"), [func\_801088B8](../progress/src/func_801088B8.c "[[func_801088B8]]"), [func\_8010891C](../progress/src/func_8010891C.c "[[func_8010891C]]"), [func\_80108980](../progress/src/func_80108980.c "[[func_80108980]]"), [func\_801089E4](../progress/src/func_801089E4.c "[[func_801089E4]]"), … |
+| `S_func_80101588_arg0` | 14 | 2,436 bytes | 0 | 13: [func\_80101588](../progress/src/func_80101588.c "[[func_80101588]]"), [func\_80101600](../progress/src/func_80101600.c "[[func_80101600]]"), [collectSweepPairs](../progress/src/collectSweepPairs.c "[[collectSweepPairs]]"), [sortEntryListByMin](../progress/src/sortEntryListByMin.c "[[sortEntryListByMin]]"), [func\_80101B84](../progress/src/func_80101B84.c "[[func_80101B84]]"), … |
+| `S_func_8010EFE8_arg1` | 10 | 44 bytes | 0 | 13: [func\_80101588](../progress/src/func_80101588.c "[[func_80101588]]"), [func\_80101600](../progress/src/func_80101600.c "[[func_80101600]]"), [collectSweepPairs](../progress/src/collectSweepPairs.c "[[collectSweepPairs]]"), [sortEntryListByMin](../progress/src/sortEntryListByMin.c "[[sortEntryListByMin]]"), [func\_80101B84](../progress/src/func_80101B84.c "[[func_80101B84]]"), … |
 | `S___osRunningThread` | 2 | 284 bytes | 0 | 13: `__osDisableInt`, [osJamMesg](../progress/src/osJamMesg.c "[[osJamMesg]]"), `func_8001D310`, `__osEnqueueAndYield`, `.L8001DAEC`, … |
 | `S___osRunningThread_0` | 60 | 432 bytes | 0 | 12: [osJamMesg](../progress/src/osJamMesg.c "[[osJamMesg]]"), `func_8001D310`, `__osEnqueueAndYield`, `.L8001DAEC`, [osRecvMesg](../progress/src/osRecvMesg.c "[[osRecvMesg]]"), … |
-| `S_func_801204A0_arg1` | 60 | 6,504 bytes | 0 | 12: [func\_801204A0](../progress/src/func_801204A0.c "[[func_801204A0]]"), [func\_80120518](../progress/src/func_80120518.c "[[func_80120518]]"), `func_80123418`, `func_80123540`, `func_80124394`, … |
-| `S_func_80112D40_arg0` | 40 | 996 bytes | 0 | 12: `func_80112D40`, `func_8011312C`, `func_801131F8`, [func\_80113318](../progress/src/func_80113318.c "[[func_80113318]]"), [updateVehicleSteering](../progress/src/updateVehicleSteering.c "[[updateVehicleSteering]]"), … |
-| `S_func_801227D0_arg0` | 16 | 101 bytes | 0 | 12: `func_801227D0`, [func\_8012280C](../progress/src/func_8012280C.c "[[func_8012280C]]"), [func\_80122854](../progress/src/func_80122854.c "[[func_80122854]]"), `func_80122874`, [func\_80122BD0](../progress/src/func_80122BD0.c "[[func_80122BD0]]"), … |
-| `S_func_8011AC18_arg1` | 14 | 88 bytes | 0 | 12: [updateChaseRacer](../progress/src/updateChaseRacer.c "[[updateChaseRacer]]"), `func_800FDD2C`, `func_800FDFFC`, [updateActorMotion](../progress/src/updateActorMotion.c "[[updateActorMotion]]"), `func_800FF448`, … |
+| `S_func_801204A0_arg1` | 60 | 6,504 bytes | 0 | 12: [func\_801204A0](../progress/src/func_801204A0.c "[[func_801204A0]]"), [func\_80120518](../progress/src/func_80120518.c "[[func_80120518]]"), [startOwnerView](../progress/src/startOwnerView.c "[[startOwnerView]]"), [stopOwnerView](../progress/src/stopOwnerView.c "[[stopOwnerView]]"), [setupActorView](../progress/src/setupActorView.c "[[setupActorView]]"), … |
+| `S_updateCarTireSmoke_arg0` | 40 | 996 bytes | 0 | 12: [updateCarTireSmoke](../progress/src/updateCarTireSmoke.c "[[updateCarTireSmoke]]"), [ensureCarDustEffect](../progress/src/ensureCarDustEffect.c "[[ensureCarDustEffect]]"), [ensureCarSmokeEffect](../progress/src/ensureCarSmokeEffect.c "[[ensureCarSmokeEffect]]"), [func\_80113318](../progress/src/func_80113318.c "[[func_80113318]]"), [updateVehicleSteering](../progress/src/updateVehicleSteering.c "[[updateVehicleSteering]]"), … |
+| `S_initBoundElement_arg0` | 16 | 101 bytes | 0 | 12: [initBoundElement](../progress/src/initBoundElement.c "[[initBoundElement]]"), [func\_8012280C](../progress/src/func_8012280C.c "[[func_8012280C]]"), [func\_80122854](../progress/src/func_80122854.c "[[func_80122854]]"), [resetBoundState](../progress/src/resetBoundState.c "[[resetBoundState]]"), [func\_80122BD0](../progress/src/func_80122BD0.c "[[func_80122BD0]]"), … |
+| `S_initEntryFromSource_arg1` | 14 | 88 bytes | 0 | 12: [updateChaseRacer](../progress/src/updateChaseRacer.c "[[updateChaseRacer]]"), [updateActorFrame](../progress/src/updateActorFrame.c "[[updateActorFrame]]"), [moveActorOnSurface](../progress/src/moveActorOnSurface.c "[[moveActorOnSurface]]"), [updateActorMotion](../progress/src/updateActorMotion.c "[[updateActorMotion]]"), [updateActorTilt](../progress/src/updateActorTilt.c "[[updateActorTilt]]"), … |
 | `S_emitNodeCommandList_arg0` | 9 | 76 bytes | 0 | 12: [scaleMatrixForPart](../progress/src/scaleMatrixForPart.c "[[scaleMatrixForPart]]"), [emitNodeCommandList](../progress/src/emitNodeCommandList.c "[[emitNodeCommandList]]"), [buildMeshDisplayList](../progress/src/buildMeshDisplayList.c "[[buildMeshDisplayList]]"), [buildModelDisplayList](../progress/src/buildModelDisplayList.c "[[buildModelDisplayList]]"), [buildPartDisplayList](../progress/src/buildPartDisplayList.c "[[buildPartDisplayList]]"), … |
 | `S_unlinkLargeNodeFromList_arg1` | 69 | 6,716 bytes | 0 | 11: [unlinkLargeNodeFromList](../progress/src/unlinkLargeNodeFromList.c "[[unlinkLargeNodeFromList]]"), [initGolObjectBase](../progress/src/initGolObjectBase.c "[[initGolObjectBase]]"), [destroyObjectBase](../progress/src/destroyObjectBase.c "[[destroyObjectBase]]"), [clearObjectLists](../progress/src/clearObjectLists.c "[[clearObjectLists]]"), [initGolRenderObject](../progress/src/initGolRenderObject.c "[[initGolRenderObject]]"), … |
 | `S_initRangeAndPoolState_arg0` | 48 | 328 bytes | 0 | 11: [resetEntryPoolState](../progress/src/resetEntryPoolState.c "[[resetEntryPoolState]]"), [initEntryPool](../progress/src/initEntryPool.c "[[initEntryPool]]"), [releaseEntryPool](../progress/src/releaseEntryPool.c "[[releaseEntryPool]]"), [requestPoolReset](../progress/src/requestPoolReset.c "[[requestPoolReset]]"), [resetPoolIfFlagged](../progress/src/resetPoolIfFlagged.c "[[resetPoolIfFlagged]]"), … |
@@ -408,19 +409,18 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_initObjectEntries_arg0` | 12 | 20,572 bytes | 0 | 9: [initObjectEntries](../progress/src/initObjectEntries.c "[[initObjectEntries]]"), [initSceneObjects](../progress/src/initSceneObjects.c "[[initSceneObjects]]"), [initMenuControls](../progress/src/initMenuControls.c "[[initMenuControls]]"), [initMenuScene](../progress/src/initMenuScene.c "[[initMenuScene]]"), [refreshPanelWidgets](../progress/src/refreshPanelWidgets.c "[[refreshPanelWidgets]]"), … |
 | `S_D_800CB650` | 10 | 168 bytes | 0 | 9: [readLevelRecordFields](../progress/src/readLevelRecordFields.c "[[readLevelRecordFields]]"), [parseRecordEntry](../progress/src/parseRecordEntry.c "[[parseRecordEntry]]"), [readEntryRecord](../progress/src/readEntryRecord.c "[[readEntryRecord]]"), [parseNamedRecord](../progress/src/parseNamedRecord.c "[[parseNamedRecord]]"), [readNameEntryBody](../progress/src/readNameEntryBody.c "[[readNameEntryBody]]"), … |
 | `S_updateSelectedEntry_arg0` | 10 | 14,148 bytes | 0 | 9: [updateSelectedEntry](../progress/src/updateSelectedEntry.c "[[updateSelectedEntry]]"), [reloadPanelState](../progress/src/reloadPanelState.c "[[reloadPanelState]]"), [loadSelectedTrackRecords](../progress/src/loadSelectedTrackRecords.c "[[loadSelectedTrackRecords]]"), [refreshEntryItems](../progress/src/refreshEntryItems.c "[[refreshEntryItems]]"), [loadMatchingSlot](../progress/src/loadMatchingSlot.c "[[loadMatchingSlot]]"), … |
-| `S_func_8010AB60_arg1` | 4 | 332 bytes | 0 | 9: [func\_8010E468](../progress/src/func_8010E468.c "[[func_8010E468]]"), [func\_8010E4E8](../progress/src/func_8010E4E8.c "[[func_8010E4E8]]"), [func\_8010E530](../progress/src/func_8010E530.c "[[func_8010E530]]"), `func_8010E59C`, [func\_8010E5B4](../progress/src/func_8010E5B4.c "[[func_8010E5B4]]"), … |
+| `S_initRaceHudElements_arg1` | 4 | 332 bytes | 0 | 9: [func\_8010E468](../progress/src/func_8010E468.c "[[func_8010E468]]"), [func\_8010E4E8](../progress/src/func_8010E4E8.c "[[func_8010E4E8]]"), [func\_8010E530](../progress/src/func_8010E530.c "[[func_8010E530]]"), [setCarReadyFlag](../progress/src/setCarReadyFlag.c "[[setCarReadyFlag]]"), [func\_8010E5B4](../progress/src/func_8010E5B4.c "[[func_8010E5B4]]"), … |
 | `S_isTableEntryValid_arg0` | 3 | 18,348 bytes | 0 | 9: [isTableEntryValid](../progress/src/isTableEntryValid.c "[[isTableEntryValid]]"), [isTableEntryDone](../progress/src/isTableEntryDone.c "[[isTableEntryDone]]"), [sendTwoWordRequest](../progress/src/sendTwoWordRequest.c "[[sendTwoWordRequest]]"), [sendPakRequest](../progress/src/sendPakRequest.c "[[sendPakRequest]]"), [sendPakRequestAndWait](../progress/src/sendPakRequestAndWait.c "[[sendPakRequestAndWait]]"), … |
 | `S_forwardIfActive_arg0` | 3 | 16 bytes | 0 | 9: [forwardIfActive](../progress/src/forwardIfActive.c "[[forwardIfActive]]"), [forwardIfInactive](../progress/src/forwardIfInactive.c "[[forwardIfInactive]]"), [broadcastEventById](../progress/src/broadcastEventById.c "[[broadcastEventById]]"), [dispatchIdEvent](../progress/src/dispatchIdEvent.c "[[dispatchIdEvent]]"), [markEntryPtrsById](../progress/src/markEntryPtrsById.c "[[markEntryPtrsById]]"), … |
 | `S_initPhasedObject_arg0` | 53 | 720 bytes | 0 | 8: [initPhasedObject](../progress/src/initPhasedObject.c "[[initPhasedObject]]"), [resetPhasedObjectState](../progress/src/resetPhasedObjectState.c "[[resetPhasedObjectState]]"), [initRangedObject](../progress/src/initRangedObject.c "[[initRangedObject]]"), [resetRangedFields](../progress/src/resetRangedFields.c "[[resetRangedFields]]"), [setupNodeObject](../progress/src/setupNodeObject.c "[[setupNodeObject]]"), … |
 | `S_resetTableSlot_arg0` | 31 | 168 bytes | 0 | 8: [resetLoadedTables](../progress/src/resetLoadedTables.c "[[resetLoadedTables]]"), [readNameEntryBody](../progress/src/readNameEntryBody.c "[[readNameEntryBody]]"), [loadRecordArrayCounted](../progress/src/loadRecordArrayCounted.c "[[loadRecordArrayCounted]]"), [readRecordArrayBlock](../progress/src/readRecordArrayBlock.c "[[readRecordArrayBlock]]"), [readObjectDefList](../progress/src/readObjectDefList.c "[[readObjectDefList]]"), … |
 | `S_createPanelObject_arg0` | 29 | 1,856 bytes | 0 | 8: [createPanelObject](../progress/src/createPanelObject.c "[[createPanelObject]]"), [parseNameTripleSection](../progress/src/parseNameTripleSection.c "[[parseNameTripleSection]]"), [parseNamePair](../progress/src/parseNamePair.c "[[parseNamePair]]"), [parseNameIntSection](../progress/src/parseNameIntSection.c "[[parseNameIntSection]]"), [parseFaceTable](../progress/src/parseFaceTable.c "[[parseFaceTable]]"), … |
 | `S_updateCameraController_arg0` | 28 | 684 bytes | 0 | 8: [updateCameraController](../progress/src/updateCameraController.c "[[updateCameraController]]"), [updateEasedPosition](../progress/src/updateEasedPosition.c "[[updateEasedPosition]]"), [beginAscend](../progress/src/beginAscend.c "[[beginAscend]]"), [beginDescend](../progress/src/beginDescend.c "[[beginDescend]]"), [easeAngleToTarget](../progress/src/easeAngleToTarget.c "[[easeAngleToTarget]]"), … |
-| `S_func_80102D64_arg0` | 24 | 576 bytes | 0 | 8: `func_80102D64`, `func_80102DA0`, `func_801031A8`, `func_80103468`, `func_801035DC`, … |
+| `S_initShotFromTemplate_arg0` | 24 | 576 bytes | 0 | 8: [initShotFromTemplate](../progress/src/initShotFromTemplate.c "[[initShotFromTemplate]]"), [stepBouncingObject](../progress/src/stepBouncingObject.c "[[stepBouncingObject]]"), [steerBodyToPoint](../progress/src/steerBodyToPoint.c "[[steerBodyToPoint]]"), [launchArcToPoint](../progress/src/launchArcToPoint.c "[[launchArcToPoint]]"), [setMoveTarget](../progress/src/setMoveTarget.c "[[setMoveTarget]]"), … |
 | `S_submitEntryState_arg0` | 22 | 17,840 bytes | 0 | 8: [setupCameraView](../progress/src/setupCameraView.c "[[setupCameraView]]"), [bindPartSlots](../progress/src/bindPartSlots.c "[[bindPartSlots]]"), [submitEntryState](../progress/src/submitEntryState.c "[[submitEntryState]]"), [setupLinkedObject](../progress/src/setupLinkedObject.c "[[setupLinkedObject]]"), [updateCameraView](../progress/src/updateCameraView.c "[[updateCameraView]]"), … |
 | `S_applySubObjectRect_arg0` | 22 | 552 bytes | 0 | 8: [applySubObjectRect](../progress/src/applySubObjectRect.c "[[applySubObjectRect]]"), [updateSubObjectLayout](../progress/src/updateSubObjectLayout.c "[[updateSubObjectLayout]]"), [applySubObjectLayout](../progress/src/applySubObjectLayout.c "[[applySubObjectLayout]]"), [clampRectToBounds](../progress/src/clampRectToBounds.c "[[clampRectToBounds]]"), [processGridCells](../progress/src/processGridCells.c "[[processGridCells]]"), … |
-| `S_func_80121140_arg0` | 21 | 424 bytes | 0 | 8: [func\_80121140](../progress/src/func_80121140.c "[[func_80121140]]"), [func\_80121184](../progress/src/func_80121184.c "[[func_80121184]]"), [func\_801211CC](../progress/src/func_801211CC.c "[[func_801211CC]]"), [func\_801211EC](../progress/src/func_801211EC.c "[[func_801211EC]]"), [func\_80121E40](../progress/src/func_80121E40.c "[[func_80121E40]]"), … |
 | `S_updateImpactTimers_arg0` | 20 | 84 bytes | 0 | 8: [updateImpactTimers](../progress/src/updateImpactTimers.c "[[updateImpactTimers]]"), [updateImpactState](../progress/src/updateImpactState.c "[[updateImpactState]]"), [updateImpactResponse](../progress/src/updateImpactResponse.c "[[updateImpactResponse]]"), [applyImpactSpeedLimit](../progress/src/applyImpactSpeedLimit.c "[[applyImpactSpeedLimit]]"), [endImpactEffect](../progress/src/endImpactEffect.c "[[endImpactEffect]]"), … |
-| `S_func_80102DA0_arg2` | 18 | 3,432 bytes | 0 | 8: `func_80102DA0`, `func_801031A8`, `func_801035DC`, `func_8010D174`, `func_80121034`, … |
+| `S_stepBouncingObject_arg2` | 18 | 3,432 bytes | 0 | 8: [stepBouncingObject](../progress/src/stepBouncingObject.c "[[stepBouncingObject]]"), [steerBodyToPoint](../progress/src/steerBodyToPoint.c "[[steerBodyToPoint]]"), [setMoveTarget](../progress/src/setMoveTarget.c "[[setMoveTarget]]"), [takeTrackedCarObject](../progress/src/takeTrackedCarObject.c "[[takeTrackedCarObject]]"), [updateCarSoundState](../progress/src/updateCarSoundState.c "[[updateCarSoundState]]"), … |
 | `S_constructLevelState_arg0` | 15 | 21,552 bytes | 0 | 8: [constructLevelState](../progress/src/constructLevelState.c "[[constructLevelState]]"), [resetLevelState](../progress/src/resetLevelState.c "[[resetLevelState]]"), [constructListObject](../progress/src/constructListObject.c "[[constructListObject]]"), [resetListObjectState](../progress/src/resetListObjectState.c "[[resetListObjectState]]"), [initLevelObject](../progress/src/initLevelObject.c "[[initLevelObject]]"), … |
 | `S_osPfsInitPak_arg1` | 12 | 102 bytes | 0 | 8: `osPfsInitPak`, [\_\_osPfsCheckRamArea](../progress/src/__osPfsCheckRamArea.c "[[__osPfsCheckRamArea]]"), [osPfsChecker](../progress/src/osPfsChecker.c "[[osPfsChecker]]"), `corrupted_init`, [pfsCountInodePageCopies](../progress/src/pfsCountInodePageCopies.c "[[pfsCountInodePageCopies]]"), … |
 | `S_blendVertexAttrs_arg1` | 12 | 32 bytes | 0 | 8: [blendVertexAttrs](../progress/src/blendVertexAttrs.c "[[blendVertexAttrs]]"), [splitAlignedQuads](../progress/src/splitAlignedQuads.c "[[splitAlignedQuads]]"), [addSortedEntry](../progress/src/addSortedEntry.c "[[addSortedEntry]]"), [allocEntryTables](../progress/src/allocEntryTables.c "[[allocEntryTables]]"), [buildPieceGeometry](../progress/src/buildPieceGeometry.c "[[buildPieceGeometry]]"), … |
@@ -436,8 +436,8 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_setArchiveListAndCount_arg0` | 2 | 52 bytes | 0 | 8: [findFile\_\_9GolStreamPCc](../progress/src/findFile__9GolStreamPCc.c "[[findFile__9GolStreamPCc]]"), [findFileInArchives](../progress/src/findFileInArchives.c "[[findFileInArchives]]"), [golStreamClose](../progress/src/golStreamClose.c "[[golStreamClose]]"), [readAt\_\_9GolStreamUlPvUlPl](../progress/src/readAt__9GolStreamUlPvUlPl.c "[[readAt__9GolStreamUlPvUlPl]]"), [read\_\_9GolStreamPUcl](../progress/src/read__9GolStreamPUcl.c "[[read__9GolStreamPUcl]]"), … |
 | `S_initTrackStateObject_arg0` | 55 | 280 bytes | 0 | 7: [initTrackStateObject](../progress/src/initTrackStateObject.c "[[initTrackStateObject]]"), [clearTrackStateBlock](../progress/src/clearTrackStateBlock.c "[[clearTrackStateBlock]]"), [destroyTrackObject](../progress/src/destroyTrackObject.c "[[destroyTrackObject]]"), [destroyTrackState](../progress/src/destroyTrackState.c "[[destroyTrackState]]"), [initRegionObjectFields](../progress/src/initRegionObjectFields.c "[[initRegionObjectFields]]"), … |
 | `S_computePerspectiveFrustum_arg0` | 45 | 646 bytes | 0 | 7: [computePerspectiveFrustum](../progress/src/computePerspectiveFrustum.c "[[computePerspectiveFrustum]]"), [computeExtentFrustum](../progress/src/computeExtentFrustum.c "[[computeExtentFrustum]]"), [setViewportCamera](../progress/src/setViewportCamera.c "[[setViewportCamera]]"), [updateViewportScale](../progress/src/updateViewportScale.c "[[updateViewportScale]]"), [updateCameraViewport](../progress/src/updateCameraViewport.c "[[updateCameraViewport]]"), … |
-| `S_setupVoiceViews_arg0` | 30 | 228 bytes | 0 | 7: [func\_8012C824](../progress/src/func_8012C824.c "[[func_8012C824]]"), [func\_8012C8F0](../progress/src/func_8012C8F0.c "[[func_8012C8F0]]"), [setupVoiceViews](../progress/src/setupVoiceViews.c "[[setupVoiceViews]]"), `func_8012EF58`, `func_8012F2B4`, … |
-| `S_initGlobalSubsystem_arg0` | 28 | 9,972 bytes | 0 | 7: [initRenderBuffers](../progress/src/initRenderBuffers.c "[[initRenderBuffers]]"), [updateSlotSelection](../progress/src/updateSlotSelection.c "[[updateSlotSelection]]"), `func_80100938`, [func\_80100A24](../progress/src/func_80100A24.c "[[func_80100A24]]"), `func_80100AD0`, … |
+| `S_setupVoiceViews_arg0` | 30 | 228 bytes | 0 | 7: [func\_8012C824](../progress/src/func_8012C824.c "[[func_8012C824]]"), [func\_8012C8F0](../progress/src/func_8012C8F0.c "[[func_8012C8F0]]"), [setupVoiceViews](../progress/src/setupVoiceViews.c "[[setupVoiceViews]]"), [sendSeekerEvents](../progress/src/sendSeekerEvents.c "[[sendSeekerEvents]]"), [updateMirrorViews](../progress/src/updateMirrorViews.c "[[updateMirrorViews]]"), … |
+| `S_initGlobalSubsystem_arg0` | 28 | 9,972 bytes | 0 | 7: [initRenderBuffers](../progress/src/initRenderBuffers.c "[[initRenderBuffers]]"), [updateSlotSelection](../progress/src/updateSlotSelection.c "[[updateSlotSelection]]"), [beginEntryLoad](../progress/src/beginEntryLoad.c "[[beginEntryLoad]]"), [func\_80100A24](../progress/src/func_80100A24.c "[[func_80100A24]]"), [releaseActiveHandles](../progress/src/releaseActiveHandles.c "[[releaseActiveHandles]]"), … |
 | `S_setBatchSource_arg2` | 20 | 108 bytes | 0 | 7: [setBatchSource](../progress/src/setBatchSource.c "[[setBatchSource]]"), [initBatch](../progress/src/initBatch.c "[[initBatch]]"), [releaseBatchItems](../progress/src/releaseBatchItems.c "[[releaseBatchItems]]"), [setupBatchFromRecord](../progress/src/setupBatchFromRecord.c "[[setupBatchFromRecord]]"), [destroyBatchBoundHandle](../progress/src/destroyBatchBoundHandle.c "[[destroyBatchBoundHandle]]"), … |
 | `S_initObjectWithVtable_arg0` | 17 | 80 bytes | 0 | 7: [initObjectWithVtable](../progress/src/initObjectWithVtable.c "[[initObjectWithVtable]]"), [destroyResettableObject](../progress/src/destroyResettableObject.c "[[destroyResettableObject]]"), [clearObjectBaseFields](../progress/src/clearObjectBaseFields.c "[[clearObjectBaseFields]]"), [resetObjectBase](../progress/src/resetObjectBase.c "[[resetObjectBase]]"), [initNamedObjectFields](../progress/src/initNamedObjectFields.c "[[initNamedObjectFields]]"), … |
 | `S_initNamedTableEntry_arg0` | 17 | 80 bytes | 0 | 7: [initNamedTableEntry](../progress/src/initNamedTableEntry.c "[[initNamedTableEntry]]"), [resetEntryDefaultFields](../progress/src/resetEntryDefaultFields.c "[[resetEntryDefaultFields]]"), [parseEntryTokens](../progress/src/parseEntryTokens.c "[[parseEntryTokens]]"), [parseEntryProperty](../progress/src/parseEntryProperty.c "[[parseEntryProperty]]"), [initGroupRecordEntry](../progress/src/initGroupRecordEntry.c "[[initGroupRecordEntry]]"), … |
@@ -461,12 +461,12 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_initEntryBase_arg0` | 25 | 112 bytes | 0 | 6: [initEntryBase](../progress/src/initEntryBase.c "[[initEntryBase]]"), [resetRuntimeFields](../progress/src/resetRuntimeFields.c "[[resetRuntimeFields]]"), [initEntryWithVtable](../progress/src/initEntryWithVtable.c "[[initEntryWithVtable]]"), [resetEntryRuntimeFields](../progress/src/resetEntryRuntimeFields.c "[[resetEntryRuntimeFields]]"), [initNamedEntry](../progress/src/initNamedEntry.c "[[initNamedEntry]]"), … |
 | `S_initPendingObject_arg0` | 19 | 88 bytes | 0 | 6: [resetPendingState](../progress/src/resetPendingState.c "[[resetPendingState]]"), [flushPendingValues](../progress/src/flushPendingValues.c "[[flushPendingValues]]"), [initBasicObjectWithCounters](../progress/src/initBasicObjectWithCounters.c "[[initBasicObjectWithCounters]]"), [destroyObjectEntry](../progress/src/destroyObjectEntry.c "[[destroyObjectEntry]]"), [clearObjectCounters](../progress/src/clearObjectCounters.c "[[clearObjectCounters]]"), … |
 | `S_func_8012F9A0_arg0` | 19 | 228 bytes | 0 | 6: [func\_801299C0](../progress/src/func_801299C0.c "[[func_801299C0]]"), [func\_8012F9A0](../progress/src/func_8012F9A0.c "[[func_8012F9A0]]"), [func\_8012F9E4](../progress/src/func_8012F9E4.c "[[func_8012F9E4]]"), [func\_8012FA2C](../progress/src/func_8012FA2C.c "[[func_8012FA2C]]"), [func\_8012FA70](../progress/src/func_8012FA70.c "[[func_8012FA70]]"), … |
-| `S_initObjectLists_arg0` | 16 | 240 bytes | 0 | 6: [initObjectLists](../progress/src/initObjectLists.c "[[initObjectLists]]"), [initSlotBuffers](../progress/src/initSlotBuffers.c "[[initSlotBuffers]]"), [setupNamedEntry](../progress/src/setupNamedEntry.c "[[setupNamedEntry]]"), `func_80105664`, [func\_80105ECC](../progress/src/func_80105ECC.c "[[func_80105ECC]]"), … |
-| `S_isPointInTriangle_arg1` | 15 | 60 bytes | 0 | 6: [isPointInTriangle](../progress/src/isPointInTriangle.c "[[isPointInTriangle]]"), [findSegmentTriangleHit](../progress/src/findSegmentTriangleHit.c "[[findSegmentTriangleHit]]"), [raycastMeshGroup](../progress/src/raycastMeshGroup.c "[[raycastMeshGroup]]"), [sweepSphereHit](../progress/src/sweepSphereHit.c "[[sweepSphereHit]]"), [func\_8011ED54](../progress/src/func_8011ED54.c "[[func_8011ED54]]"), … |
+| `S_initObjectLists_arg0` | 16 | 240 bytes | 0 | 6: [initObjectLists](../progress/src/initObjectLists.c "[[initObjectLists]]"), [initSlotBuffers](../progress/src/initSlotBuffers.c "[[initSlotBuffers]]"), [setupNamedEntry](../progress/src/setupNamedEntry.c "[[setupNamedEntry]]"), [loadSceneParts](../progress/src/loadSceneParts.c "[[loadSceneParts]]"), [func\_80105ECC](../progress/src/func_80105ECC.c "[[func_80105ECC]]"), … |
+| `S_isPointInTriangle_arg1` | 15 | 60 bytes | 0 | 6: [isPointInTriangle](../progress/src/isPointInTriangle.c "[[isPointInTriangle]]"), [findSegmentTriangleHit](../progress/src/findSegmentTriangleHit.c "[[findSegmentTriangleHit]]"), [raycastMeshGroup](../progress/src/raycastMeshGroup.c "[[raycastMeshGroup]]"), [sweepSphereHit](../progress/src/sweepSphereHit.c "[[sweepSphereHit]]"), `func_8011ED54`, … |
 | `S_vfunc1__11GolFontBasePvT1_arg0` | 14 | 64 bytes | 0 | 6: [vfunc1\_\_11GolFontBasePvT1](../progress/src/vfunc1__11GolFontBasePvT1.c "[[vfunc1__11GolFontBasePvT1]]"), [layoutFontGlyphs](../progress/src/layoutFontGlyphs.c "[[layoutFontGlyphs]]"), [unpackGlyphPixels](../progress/src/unpackGlyphPixels.c "[[unpackGlyphPixels]]"), [pixelRowMatches](../progress/src/pixelRowMatches.c "[[pixelRowMatches]]"), [layoutGlyphAtlas](../progress/src/layoutGlyphAtlas.c "[[layoutGlyphAtlas]]"), … |
 | `S_setEntryPlacement_arg0` | 14 | 56 bytes | 0 | 6: [stampPieceOnBoard](../progress/src/stampPieceOnBoard.c "[[stampPieceOnBoard]]"), [getPieceIfClear](../progress/src/getPieceIfClear.c "[[getPieceIfClear]]"), [setEntryPlacement](../progress/src/setEntryPlacement.c "[[setEntryPlacement]]"), [addPlacementEntry](../progress/src/addPlacementEntry.c "[[addPlacementEntry]]"), [tryRemovePlacement](../progress/src/tryRemovePlacement.c "[[tryRemovePlacement]]"), … |
 | `S_updateRacerFrame_arg0` | 14 | 945 bytes | 0 | 6: [updateRacerFrame](../progress/src/updateRacerFrame.c "[[updateRacerFrame]]"), [resetTrackState](../progress/src/resetTrackState.c "[[resetTrackState]]"), [setupViewSlots](../progress/src/setupViewSlots.c "[[setupViewSlots]]"), [commitPendingBuffer](../progress/src/commitPendingBuffer.c "[[commitPendingBuffer]]"), [loadTrackPiece](../progress/src/loadTrackPiece.c "[[loadTrackPiece]]"), … |
-| `S_func_800FBF00_arg0` | 14 | 308 bytes | 0 | 6: [func\_800FBF00](../progress/src/func_800FBF00.c "[[func_800FBF00]]"), [func\_800FBF28](../progress/src/func_800FBF28.c "[[func_800FBF28]]"), `func_800FBF50`, `func_800FBFA0`, `func_800FC998`, … |
+| `S_func_800FBF00_arg0` | 14 | 308 bytes | 0 | 6: [func\_800FBF00](../progress/src/func_800FBF00.c "[[func_800FBF00]]"), [func\_800FBF28](../progress/src/func_800FBF28.c "[[func_800FBF28]]"), [setTurnVector](../progress/src/setTurnVector.c "[[setTurnVector]]"), [setSteerSin](../progress/src/setSteerSin.c "[[setSteerSin]]"), [setHandlingMode](../progress/src/setHandlingMode.c "[[setHandlingMode]]"), … |
 | `S_setupMenuSlot_arg1` | 14 | 132 bytes | 0 | 6: [setupMenuSlot](../progress/src/setupMenuSlot.c "[[setupMenuSlot]]"), [bindEntryToSlot](../progress/src/bindEntryToSlot.c "[[bindEntryToSlot]]"), [bindEntryRecord](../progress/src/bindEntryRecord.c "[[bindEntryRecord]]"), [updateCameraFrame](../progress/src/updateCameraFrame.c "[[updateCameraFrame]]"), [updateCameraRig](../progress/src/updateCameraRig.c "[[updateCameraRig]]"), … |
 | `S_bmpDecodeToSurface_arg0` | 13 | 3,800 bytes | 0 | 6: [bmpDecodeToSurface](../progress/src/bmpDecodeToSurface.c "[[bmpDecodeToSurface]]"), [convertImgToSurface](../progress/src/convertImgToSurface.c "[[convertImgToSurface]]"), [imgReplicateRowX](../progress/src/imgReplicateRowX.c "[[imgReplicateRowX]]"), [tgaDecodeToSurface](../progress/src/tgaDecodeToSurface.c "[[tgaDecodeToSurface]]"), [decodeTgaRle](../progress/src/decodeTgaRle.c "[[decodeTgaRle]]"), … |
 | `S_bindPanelLayoutItems_arg1` | 13 | 184 bytes | 0 | 6: [bindPanelLayoutItems](../progress/src/bindPanelLayoutItems.c "[[bindPanelLayoutItems]]"), [setClonedLinkValue](../progress/src/setClonedLinkValue.c "[[setClonedLinkValue]]"), [linkClonedTemplate](../progress/src/linkClonedTemplate.c "[[linkClonedTemplate]]"), [initEntryFromTemplate](../progress/src/initEntryFromTemplate.c "[[initEntryFromTemplate]]"), [runClonedTemplate](../progress/src/runClonedTemplate.c "[[runClonedTemplate]]"), … |
@@ -485,27 +485,27 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_stampPieceOnBoard_arg0` | 5 | 20 bytes | 0 | 6: [stampPieceOnBoard](../progress/src/stampPieceOnBoard.c "[[stampPieceOnBoard]]"), [freeAuxBuffer](../progress/src/freeAuxBuffer.c "[[freeAuxBuffer]]"), [allocGrid](../progress/src/allocGrid.c "[[allocGrid]]"), [resetGridCells](../progress/src/resetGridCells.c "[[resetGridCells]]"), [countFittingCells](../progress/src/countFittingCells.c "[[countFittingCells]]"), … |
 | `S_sendEntryEvent_arg0` | 4 | 32 bytes | 0 | 6: [sendEntryEvent](../progress/src/sendEntryEvent.c "[[sendEntryEvent]]"), [sendEntryStateEvent](../progress/src/sendEntryStateEvent.c "[[sendEntryStateEvent]]"), [sceneNotifyEntryLists](../progress/src/sceneNotifyEntryLists.c "[[sceneNotifyEntryLists]]"), [dispatchEntryEvent](../progress/src/dispatchEntryEvent.c "[[dispatchEntryEvent]]"), [notifyEntriesById](../progress/src/notifyEntriesById.c "[[notifyEntriesById]]"), … |
 | `S_initPanelObject_ret` | 3 | 240 bytes | 0 | 6: [loadEntryGcFile](../progress/src/loadEntryGcFile.c "[[loadEntryGcFile]]"), [promoteMatchingEntries](../progress/src/promoteMatchingEntries.c "[[promoteMatchingEntries]]"), [updateEntryMaxima](../progress/src/updateEntryMaxima.c "[[updateEntryMaxima]]"), [updateEntryMaximaFromFields](../progress/src/updateEntryMaximaFromFields.c "[[updateEntryMaximaFromFields]]"), [updateChildMaxima](../progress/src/updateChildMaxima.c "[[updateChildMaxima]]"), … |
-| `S_func_80100890_arg0` | 2 | 13,532 bytes | 0 | 6: [func\_80100890](../progress/src/func_80100890.c "[[func_80100890]]"), `func_80100938`, [func\_80100A24](../progress/src/func_80100A24.c "[[func_80100A24]]"), [func\_80100A84](../progress/src/func_80100A84.c "[[func_80100A84]]"), `func_80100AD0`, … |
-| `S_func_800FBFD8_arg0` | 79 | 336 bytes | 0 | 5: `func_800FBFD8`, `func_800FC16C`, `func_800FC358`, `func_800FC618`, [func\_800FCC78](../progress/src/func_800FCC78.c "[[func_800FCC78]]") |
+| `S_func_80100890_arg0` | 2 | 13,532 bytes | 0 | 6: [func\_80100890](../progress/src/func_80100890.c "[[func_80100890]]"), [beginEntryLoad](../progress/src/beginEntryLoad.c "[[beginEntryLoad]]"), [func\_80100A24](../progress/src/func_80100A24.c "[[func_80100A24]]"), [func\_80100A84](../progress/src/func_80100A84.c "[[func_80100A84]]"), [releaseActiveHandles](../progress/src/releaseActiveHandles.c "[[releaseActiveHandles]]"), … |
+| `S_syncCameraToTarget_arg0` | 79 | 336 bytes | 0 | 5: [syncCameraToTarget](../progress/src/syncCameraToTarget.c "[[syncCameraToTarget]]"), [updateMirrorView](../progress/src/updateMirrorView.c "[[updateMirrorView]]"), [updatePartSway](../progress/src/updatePartSway.c "[[updatePartSway]]"), [updateSmoothedPose](../progress/src/updateSmoothedPose.c "[[updateSmoothedPose]]"), [func\_800FCC78](../progress/src/func_800FCC78.c "[[func_800FCC78]]") |
 | `S_initRacerBaseObject_arg0` | 32 | 1,868 bytes | 0 | 5: [initRacerBaseObject](../progress/src/initRacerBaseObject.c "[[initRacerBaseObject]]"), [initObjectWithSubobjects](../progress/src/initObjectWithSubobjects.c "[[initObjectWithSubobjects]]"), [clearObjectRuntimeState](../progress/src/clearObjectRuntimeState.c "[[clearObjectRuntimeState]]"), [initObjectBaseClass](../progress/src/initObjectBaseClass.c "[[initObjectBaseClass]]"), [resetObjectRuntimeState](../progress/src/resetObjectRuntimeState.c "[[resetObjectRuntimeState]]") |
-| `S_func_80121A68_arg0` | 30 | 424 bytes | 0 | 5: `func_80121A68`, [updateSeekerTracking](../progress/src/updateSeekerTracking.c "[[updateSeekerTracking]]"), [initSeekerLaunch](../progress/src/initSeekerLaunch.c "[[initSeekerLaunch]]"), `func_8012687C`, `func_80127CB8` |
+| `S_updateSpawnState_arg0` | 30 | 424 bytes | 0 | 5: [updateSpawnState](../progress/src/updateSpawnState.c "[[updateSpawnState]]"), [updateSeekerTracking](../progress/src/updateSeekerTracking.c "[[updateSeekerTracking]]"), [initSeekerLaunch](../progress/src/initSeekerLaunch.c "[[initSeekerLaunch]]"), [placeObjectOnTrack](../progress/src/placeObjectOnTrack.c "[[placeObjectOnTrack]]"), [updateCarEffectState](../progress/src/updateCarEffectState.c "[[updateCarEffectState]]") |
 | `S_stepEmitter_arg0` | 28 | 292 bytes | 0 | 5: [stepEmitter](../progress/src/stepEmitter.c "[[stepEmitter]]"), [storePosAndAdvancePath](../progress/src/storePosAndAdvancePath.c "[[storePosAndAdvancePath]]"), [advancePathSamples](../progress/src/advancePathSamples.c "[[advancePathSamples]]"), [buildTrailStrip](../progress/src/buildTrailStrip.c "[[buildTrailStrip]]"), [notifyActiveEntriesAlt](../progress/src/notifyActiveEntriesAlt.c "[[notifyActiveEntriesAlt]]") |
 | `S_initTransformDefaults_arg0` | 27 | 2,104 bytes | 0 | 5: [initTransformDefaults](../progress/src/initTransformDefaults.c "[[initTransformDefaults]]"), [spawnPoolObject](../progress/src/spawnPoolObject.c "[[spawnPoolObject]]"), [spawnListObject](../progress/src/spawnListObject.c "[[spawnListObject]]"), [initTransformWithSubobject](../progress/src/initTransformWithSubobject.c "[[initTransformWithSubobject]]"), [initListObject](../progress/src/initListObject.c "[[initListObject]]") |
 | `S_func_801203F0_arg0` | 27 | 664 bytes | 0 | 5: [func\_801203F0](../progress/src/func_801203F0.c "[[func_801203F0]]"), [func\_80123360](../progress/src/func_80123360.c "[[func_80123360]]"), [func\_801242D0](../progress/src/func_801242D0.c "[[func_801242D0]]"), [func\_801269F0](../progress/src/func_801269F0.c "[[func_801269F0]]"), [func\_8012D710](../progress/src/func_8012D710.c "[[func_8012D710]]") |
 | `S_applyTargetBindings_arg2` | 26 | 140 bytes | 0 | 5: [readRecordArray](../progress/src/readRecordArray.c "[[readRecordArray]]"), [parseEntryTable](../progress/src/parseEntryTable.c "[[parseEntryTable]]"), [readEntryDefs](../progress/src/readEntryDefs.c "[[readEntryDefs]]"), [applyTargetBindings](../progress/src/applyTargetBindings.c "[[applyTargetBindings]]"), [linkTrackObjects](../progress/src/linkTrackObjects.c "[[linkTrackObjects]]") |
-| `S_func_80103958_arg0` | 26 | 576 bytes | 0 | 5: `func_80103958`, [updateEffectMotion](../progress/src/updateEffectMotion.c "[[updateEffectMotion]]"), `func_80119A2C`, `func_80119BE8`, `func_80119DA4` |
+| `S_updateFlyingEffect_arg0` | 26 | 576 bytes | 0 | 5: [updateFlyingEffect](../progress/src/updateFlyingEffect.c "[[updateFlyingEffect]]"), [updateEffectMotion](../progress/src/updateEffectMotion.c "[[updateEffectMotion]]"), [emitArcTrail](../progress/src/emitArcTrail.c "[[emitArcTrail]]"), [updateTrailToTarget](../progress/src/updateTrailToTarget.c "[[updateTrailToTarget]]"), [stepEffectTrail](../progress/src/stepEffectTrail.c "[[stepEffectTrail]]") |
 | `S_partKeyChanged_arg0` | 25 | 19,800 bytes | 0 | 5: [partKeyChanged](../progress/src/partKeyChanged.c "[[partKeyChanged]]"), [assignRandomPartName](../progress/src/assignRandomPartName.c "[[assignRandomPartName]]"), [syncObjectRecord](../progress/src/syncObjectRecord.c "[[syncObjectRecord]]"), [releaseCurrentSlot](../progress/src/releaseCurrentSlot.c "[[releaseCurrentSlot]]"), [handlePartSlotEvent](../progress/src/handlePartSlotEvent.c "[[handlePartSlotEvent]]") |
 | `S_buildFrameDisplayList_arg0` | 23 | 6,656 bytes | 0 | 5: [buildFrameDisplayList](../progress/src/buildFrameDisplayList.c "[[buildFrameDisplayList]]"), [waitForQueuedMessage](../progress/src/waitForQueuedMessage.c "[[waitForQueuedMessage]]"), [startFrameRender](../progress/src/startFrameRender.c "[[startFrameRender]]"), [renderItemFrame](../progress/src/renderItemFrame.c "[[renderItemFrame]]"), [queueBlockRequest](../progress/src/queueBlockRequest.c "[[queueBlockRequest]]") |
-| `S_initSlotFromSource_arg0` | 22 | 840 bytes | 0 | 5: [initSlotFromSource](../progress/src/initSlotFromSource.c "[[initSlotFromSource]]"), [setObjectTarget](../progress/src/setObjectTarget.c "[[setObjectTarget]]"), [emitTireMarkSegment](../progress/src/emitTireMarkSegment.c "[[emitTireMarkSegment]]"), [copyFourBytesToField128](../progress/src/copyFourBytesToField128.c "[[copyFourBytesToField128]]"), `func_8011475C` |
+| `S_initSlotFromSource_arg0` | 22 | 840 bytes | 0 | 5: [initSlotFromSource](../progress/src/initSlotFromSource.c "[[initSlotFromSource]]"), [setObjectTarget](../progress/src/setObjectTarget.c "[[setObjectTarget]]"), [emitTireMarkSegment](../progress/src/emitTireMarkSegment.c "[[emitTireMarkSegment]]"), [copyFourBytesToField128](../progress/src/copyFourBytesToField128.c "[[copyFourBytesToField128]]"), [updateCarTireMarks](../progress/src/updateCarTireMarks.c "[[updateCarTireMarks]]") |
 | `S_clearVehicleFields_arg0` | 21 | 3,980 bytes | 0 | 5: [clearVehicleFields](../progress/src/clearVehicleFields.c "[[clearVehicleFields]]"), [initVehicleState](../progress/src/initVehicleState.c "[[initVehicleState]]"), [detachVehicleAndFreeBuffers](../progress/src/detachVehicleAndFreeBuffers.c "[[detachVehicleAndFreeBuffers]]"), [freeVehicleBuffers](../progress/src/freeVehicleBuffers.c "[[freeVehicleBuffers]]"), [shutdownVehicle](../progress/src/shutdownVehicle.c "[[shutdownVehicle]]") |
 | `S_parseEntryExtraProperty_arg0` | 21 | 112 bytes | 0 | 5: [parseEntryExtraProperty](../progress/src/parseEntryExtraProperty.c "[[parseEntryExtraProperty]]"), [readEntryBody](../progress/src/readEntryBody.c "[[readEntryBody]]"), [bindNamedResource](../progress/src/bindNamedResource.c "[[bindNamedResource]]"), [parseEntryBody](../progress/src/parseEntryBody.c "[[parseEntryBody]]"), [bindTableEntry](../progress/src/bindTableEntry.c "[[bindTableEntry]]") |
 | `S_initClearedChildObject_arg0` | 21 | 88 bytes | 0 | 5: [initClearedChildObject](../progress/src/initClearedChildObject.c "[[initClearedChildObject]]"), [destroyStoppedChildObject](../progress/src/destroyStoppedChildObject.c "[[destroyStoppedChildObject]]"), [clearChildState](../progress/src/clearChildState.c "[[clearChildState]]"), [readChildEntry](../progress/src/readChildEntry.c "[[readChildEntry]]"), [stopAndClearChildEntry](../progress/src/stopAndClearChildEntry.c "[[stopAndClearChildEntry]]") |
 | `S_initRangeObjectGroup_arg0` | 19 | 952 bytes | 0 | 5: [initRangeObjectGroup](../progress/src/initRangeObjectGroup.c "[[initRangeObjectGroup]]"), [destroyRacerSlotObject](../progress/src/destroyRacerSlotObject.c "[[destroyRacerSlotObject]]"), [clearRacerSlotFields](../progress/src/clearRacerSlotFields.c "[[clearRacerSlotFields]]"), [initRacerSlot](../progress/src/initRacerSlot.c "[[initRacerSlot]]"), [releaseRacerSlot](../progress/src/releaseRacerSlot.c "[[releaseRacerSlot]]") |
 | `S_initObjectHeader_arg0` | 18 | 60 bytes | 0 | 5: [initObjectHeader](../progress/src/initObjectHeader.c "[[initObjectHeader]]"), [initVtableObject](../progress/src/initVtableObject.c "[[initVtableObject]]"), [initTableObjectHeader](../progress/src/initTableObjectHeader.c "[[initTableObjectHeader]]"), [initRenderSub](../progress/src/initRenderSub.c "[[initRenderSub]]"), [initGolSubsystem](../progress/src/initGolSubsystem.c "[[initGolSubsystem]]") |
-| `S_findSegmentTriangleHit_arg0` | 18 | 96 bytes | 0 | 5: [findSegmentTriangleHit](../progress/src/findSegmentTriangleHit.c "[[findSegmentTriangleHit]]"), [sweepSphereHit](../progress/src/sweepSphereHit.c "[[sweepSphereHit]]"), `func_800FEC94`, [func\_8011C14C](../progress/src/func_8011C14C.c "[[func_8011C14C]]"), [sweepBodyAgainstMeshes](../progress/src/sweepBodyAgainstMeshes.c "[[sweepBodyAgainstMeshes]]") |
+| `S_findSegmentTriangleHit_arg0` | 18 | 96 bytes | 0 | 5: [findSegmentTriangleHit](../progress/src/findSegmentTriangleHit.c "[[findSegmentTriangleHit]]"), [sweepSphereHit](../progress/src/sweepSphereHit.c "[[sweepSphereHit]]"), [stepsUntilSurfaceHit](../progress/src/stepsUntilSurfaceHit.c "[[stepsUntilSurfaceHit]]"), [func\_8011C14C](../progress/src/func_8011C14C.c "[[func_8011C14C]]"), [sweepBodyAgainstMeshes](../progress/src/sweepBodyAgainstMeshes.c "[[sweepBodyAgainstMeshes]]") |
 | `S_bindLayoutItem_arg1` | 18 | 160 bytes | 0 | 5: [bindLayoutItem](../progress/src/bindLayoutItem.c "[[bindLayoutItem]]"), [bindTemplateItem](../progress/src/bindTemplateItem.c "[[bindTemplateItem]]"), [bindPanelLayoutItems](../progress/src/bindPanelLayoutItems.c "[[bindPanelLayoutItems]]"), [initEntryFromTemplate](../progress/src/initEntryFromTemplate.c "[[initEntryFromTemplate]]"), [runClonedTemplate](../progress/src/runClonedTemplate.c "[[runClonedTemplate]]") |
 | `S_initEmbeddedObject_arg0` | 16 | 72 bytes | 0 | 5: [initEmbeddedObject](../progress/src/initEmbeddedObject.c "[[initEmbeddedObject]]"), [destroyEmbeddedSlotObject](../progress/src/destroyEmbeddedSlotObject.c "[[destroyEmbeddedSlotObject]]"), [clearSlotCounters](../progress/src/clearSlotCounters.c "[[clearSlotCounters]]"), [initSlotObject](../progress/src/initSlotObject.c "[[initSlotObject]]"), [releaseSlotObject](../progress/src/releaseSlotObject.c "[[releaseSlotObject]]") |
-| `S_initObjectFromActor_arg1` | 16 | 64 bytes | 0 | 5: [initObjectFromActor](../progress/src/initObjectFromActor.c "[[initObjectFromActor]]"), `func_8010A7E0`, `func_8010F86C`, [func\_8010FB54](../progress/src/func_8010FB54.c "[[func_8010FB54]]"), `func_80112750` |
+| `S_initObjectFromActor_arg1` | 16 | 64 bytes | 0 | 5: [initObjectFromActor](../progress/src/initObjectFromActor.c "[[initObjectFromActor]]"), [setupRacerModel](../progress/src/setupRacerModel.c "[[setupRacerModel]]"), [setupRecordTable](../progress/src/setupRecordTable.c "[[setupRecordTable]]"), [func\_8010FB54](../progress/src/func_8010FB54.c "[[func_8010FB54]]"), [initSkidEffects](../progress/src/initSkidEffects.c "[[initSkidEffects]]") |
 | `S_initBaseObject_arg0` | 15 | 1,620 bytes | 0 | 5: [initBaseObject](../progress/src/initBaseObject.c "[[initBaseObject]]"), [resetBaseObjectState](../progress/src/resetBaseObjectState.c "[[resetBaseObjectState]]"), [closeGolFileParser](../progress/src/closeGolFileParser.c "[[closeGolFileParser]]"), [initDerivedObject](../progress/src/initDerivedObject.c "[[initDerivedObject]]"), [resetDerivedObjectState](../progress/src/resetDerivedObjectState.c "[[resetDerivedObjectState]]") |
 | `S_videoModeTable` | 15 | 68 bytes | 0 | 5: [\_\_osViInit](../progress/src/__osViInit.c "[[__osViInit]]"), [osViSetMode](../progress/src/osViSetMode.c "[[osViSetMode]]"), [osViSetSpecialFeatures](../progress/src/osViSetSpecialFeatures.c "[[osViSetSpecialFeatures]]"), [\_\_osViSwapContext](../progress/src/__osViSwapContext.c "[[__osViSwapContext]]"), [setupVideoMode](../progress/src/setupVideoMode.c "[[setupVideoMode]]") |
 | `S_pushListNode_arg1` | 15 | 784 bytes | 0 | 5: [pushListNode](../progress/src/pushListNode.c "[[pushListNode]]"), [initImageContext](../progress/src/initImageContext.c "[[initImageContext]]"), [initPixelMaskTable](../progress/src/initPixelMaskTable.c "[[initPixelMaskTable]]"), [attachTargetFromSource](../progress/src/attachTargetFromSource.c "[[attachTargetFromSource]]"), [replaceAttachedTarget](../progress/src/replaceAttachedTarget.c "[[replaceAttachedTarget]]") |
@@ -514,11 +514,11 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_submitEntryState_arg1` | 14 | 136 bytes | 0 | 5: [submitEntryState](../progress/src/submitEntryState.c "[[submitEntryState]]"), [setupLinkedObject](../progress/src/setupLinkedObject.c "[[setupLinkedObject]]"), [updateCameraView](../progress/src/updateCameraView.c "[[updateCameraView]]"), [bindPlacedEntry](../progress/src/bindPlacedEntry.c "[[bindPlacedEntry]]"), [placeEntry](../progress/src/placeEntry.c "[[placeEntry]]") |
 | `S_initOwnerObject_arg0` | 13 | 60 bytes | 0 | 5: [initOwnerObject](../progress/src/initOwnerObject.c "[[initOwnerObject]]"), [destroyOwnerEntry](../progress/src/destroyOwnerEntry.c "[[destroyOwnerEntry]]"), [zeroOwnerFields](../progress/src/zeroOwnerFields.c "[[zeroOwnerFields]]"), [freeOwnedArrays](../progress/src/freeOwnedArrays.c "[[freeOwnedArrays]]"), [releaseHeaderBuffer](../progress/src/releaseHeaderBuffer.c "[[releaseHeaderBuffer]]") |
 | `S_insertTopThreeEntry_arg0` | 13 | 172 bytes | 0 | 5: [insertTopThreeEntry](../progress/src/insertTopThreeEntry.c "[[insertTopThreeEntry]]"), [applyTargetBindings](../progress/src/applyTargetBindings.c "[[applyTargetBindings]]"), [linkTrackObjects](../progress/src/linkTrackObjects.c "[[linkTrackObjects]]"), [initObjectFromEntry](../progress/src/initObjectFromEntry.c "[[initObjectFromEntry]]"), [initPathEntry](../progress/src/initPathEntry.c "[[initPathEntry]]") |
-| `S_callObjectVectorHook_arg0` | 12 | 148 bytes | 0 | 5: [callObjectVectorHook](../progress/src/callObjectVectorHook.c "[[callObjectVectorHook]]"), [flipObjectMeshSigns](../progress/src/flipObjectMeshSigns.c "[[flipObjectMeshSigns]]"), [mirrorObjectY](../progress/src/mirrorObjectY.c "[[mirrorObjectY]]"), [setupNamedEntry](../progress/src/setupNamedEntry.c "[[setupNamedEntry]]"), `func_801093FC` |
+| `S_callObjectVectorHook_arg0` | 12 | 148 bytes | 0 | 5: [callObjectVectorHook](../progress/src/callObjectVectorHook.c "[[callObjectVectorHook]]"), [flipObjectMeshSigns](../progress/src/flipObjectMeshSigns.c "[[flipObjectMeshSigns]]"), [mirrorObjectY](../progress/src/mirrorObjectY.c "[[mirrorObjectY]]"), [setupNamedEntry](../progress/src/setupNamedEntry.c "[[setupNamedEntry]]"), [bindSceneNames](../progress/src/bindSceneNames.c "[[bindSceneNames]]") |
 | `S_initObjectPool_arg0` | 12 | 6,948 bytes | 0 | 5: [addObjectPoolToOwner](../progress/src/addObjectPoolToOwner.c "[[addObjectPoolToOwner]]"), [initObjectPool](../progress/src/initObjectPool.c "[[initObjectPool]]"), [destroyObjectPool](../progress/src/destroyObjectPool.c "[[destroyObjectPool]]"), [resetObjectPool](../progress/src/resetObjectPool.c "[[resetObjectPool]]"), [freeObjectPools](../progress/src/freeObjectPools.c "[[freeObjectPools]]") |
 | `S_compareSortKeys_arg0` | 12 | 32 bytes | 0 | 5: [compareSortKeys](../progress/src/compareSortKeys.c "[[compareSortKeys]]"), [rbRotateLeft](../progress/src/rbRotateLeft.c "[[rbRotateLeft]]"), [rbRotateRight](../progress/src/rbRotateRight.c "[[rbRotateRight]]"), [rbInsertFixup](../progress/src/rbInsertFixup.c "[[rbInsertFixup]]"), [rbTreeInsert](../progress/src/rbTreeInsert.c "[[rbTreeInsert]]") |
 | `S_initCountedBasicObject_arg0` | 11 | 52 bytes | 0 | 5: [initCountedBasicObject](../progress/src/initCountedBasicObject.c "[[initCountedBasicObject]]"), [destroyItemEntry](../progress/src/destroyItemEntry.c "[[destroyItemEntry]]"), [clearBasicObjectCounters](../progress/src/clearBasicObjectCounters.c "[[clearBasicObjectCounters]]"), [freeItemArrays](../progress/src/freeItemArrays.c "[[freeItemArrays]]"), [freeTableAndBuffer](../progress/src/freeTableAndBuffer.c "[[freeTableAndBuffer]]") |
-| `S_updateObjectByState_arg0` | 11 | 3,460 bytes | 0 | 5: [updateObjectByState](../progress/src/updateObjectByState.c "[[updateObjectByState]]"), [func\_8010DA80](../progress/src/func_8010DA80.c "[[func_8010DA80]]"), [func\_8010DAAC](../progress/src/func_8010DAAC.c "[[func_8010DAAC]]"), [func\_8010DB3C](../progress/src/func_8010DB3C.c "[[func_8010DB3C]]"), `func_80111B80` |
+| `S_updateObjectByState_arg0` | 11 | 3,460 bytes | 0 | 5: [updateObjectByState](../progress/src/updateObjectByState.c "[[updateObjectByState]]"), [func\_8010DA80](../progress/src/func_8010DA80.c "[[func_8010DA80]]"), [func\_8010DAAC](../progress/src/func_8010DAAC.c "[[func_8010DAAC]]"), [func\_8010DB3C](../progress/src/func_8010DB3C.c "[[func_8010DB3C]]"), [computeRaceLead](../progress/src/computeRaceLead.c "[[computeRaceLead]]") |
 | `S_loadMaterialFile_arg0` | 10 | 72 bytes | 0 | 5: [loadMaterialFile](../progress/src/loadMaterialFile.c "[[loadMaterialFile]]"), [loadMaterialTable](../progress/src/loadMaterialTable.c "[[loadMaterialTable]]"), [loadModelFile](../progress/src/loadModelFile.c "[[loadModelFile]]"), [startTableEntry](../progress/src/startTableEntry.c "[[startTableEntry]]"), [loadModelObject](../progress/src/loadModelObject.c "[[loadModelObject]]") |
 | `S_initObjectArrayEntry_arg0` | 10 | 49 bytes | 0 | 5: [initObjectArrayEntry](../progress/src/initObjectArrayEntry.c "[[initObjectArrayEntry]]"), [destroyEmbeddedObjectDerived](../progress/src/destroyEmbeddedObjectDerived.c "[[destroyEmbeddedObjectDerived]]"), [clearRecordValues](../progress/src/clearRecordValues.c "[[clearRecordValues]]"), [loadLabelRecord](../progress/src/loadLabelRecord.c "[[loadLabelRecord]]"), [destroyRecordSubobjects](../progress/src/destroyRecordSubobjects.c "[[destroyRecordSubobjects]]") |
 | `S_initDerivedPlacedObject_arg0` | 10 | 45 bytes | 0 | 5: [initDerivedPlacedObject](../progress/src/initDerivedPlacedObject.c "[[initDerivedPlacedObject]]"), [destroyEmbeddedEntry](../progress/src/destroyEmbeddedEntry.c "[[destroyEmbeddedEntry]]"), [resetPlacedObjectSlots](../progress/src/resetPlacedObjectSlots.c "[[resetPlacedObjectSlots]]"), [loadEntrySlot](../progress/src/loadEntrySlot.c "[[loadEntrySlot]]"), [releaseEntrySlot](../progress/src/releaseEntrySlot.c "[[releaseEntrySlot]]") |
@@ -526,7 +526,6 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_clearTriggerLink_arg0` | 10 | 96 bytes | 0 | 5: [clearTriggerLink](../progress/src/clearTriggerLink.c "[[clearTriggerLink]]"), [updateTrigger](../progress/src/updateTrigger.c "[[updateTrigger]]"), [updateHomingTarget](../progress/src/updateHomingTarget.c "[[updateHomingTarget]]"), [getTriggerWorldCenter](../progress/src/getTriggerWorldCenter.c "[[getTriggerWorldCenter]]"), [deactivateTrigger](../progress/src/deactivateTrigger.c "[[deactivateTrigger]]") |
 | `S_updateAnalogButtonEvents_arg0` | 9 | 184 bytes | 0 | 5: [updateAnalogButtonEvents](../progress/src/updateAnalogButtonEvents.c "[[updateAnalogButtonEvents]]"), [stickAxisToFloat](../progress/src/stickAxisToFloat.c "[[stickAxisToFloat]]"), [notifyAnalogChanges](../progress/src/notifyAnalogChanges.c "[[notifyAnalogChanges]]"), [notifyButtonChanges](../progress/src/notifyButtonChanges.c "[[notifyButtonChanges]]"), [pollInputDevice](../progress/src/pollInputDevice.c "[[pollInputDevice]]") |
 | `S_initClearedLinkedObject_arg0` | 9 | 44 bytes | 0 | 5: [initClearedLinkedObject](../progress/src/initClearedLinkedObject.c "[[initClearedLinkedObject]]"), [destroyLinkedEmbeddedObject](../progress/src/destroyLinkedEmbeddedObject.c "[[destroyLinkedEmbeddedObject]]"), [clearObjectLinkSlots](../progress/src/clearObjectLinkSlots.c "[[clearObjectLinkSlots]]"), [initLinkedObject](../progress/src/initLinkedObject.c "[[initLinkedObject]]"), [resetLinkedObject](../progress/src/resetLinkedObject.c "[[resetLinkedObject]]") |
-| `S_initActorWithTable_arg0` | 9 | 192 bytes | 0 | 5: [initActorWithTable](../progress/src/initActorWithTable.c "[[initActorWithTable]]"), [resetActorStateFields](../progress/src/resetActorStateFields.c "[[resetActorStateFields]]"), [initActorMotionState](../progress/src/initActorMotionState.c "[[initActorMotionState]]"), [func\_80125764](../progress/src/func_80125764.c "[[func_80125764]]"), [func\_801257AC](../progress/src/func_801257AC.c "[[func_801257AC]]") |
 | `S_D_8003C558` | 8 | 64 bytes | 0 | 5: [vfunc1\_\_11GolFontBasePvT1](../progress/src/vfunc1__11GolFontBasePvT1.c "[[vfunc1__11GolFontBasePvT1]]"), [drawTileGrid](../progress/src/drawTileGrid.c "[[drawTileGrid]]"), [updateEntryList](../progress/src/updateEntryList.c "[[updateEntryList]]"), [createNamedEntry](../progress/src/createNamedEntry.c "[[createNamedEntry]]"), [createMissingSlotEntries](../progress/src/createMissingSlotEntries.c "[[createMissingSlotEntries]]") |
 | `S_func_8010134C_arg0` | 8 | 80 bytes | 0 | 5: [func\_8010134C](../progress/src/func_8010134C.c "[[func_8010134C]]"), [func\_801014B8](../progress/src/func_801014B8.c "[[func_801014B8]]"), [func\_801016E8](../progress/src/func_801016E8.c "[[func_801016E8]]"), [func\_8010EE98](../progress/src/func_8010EE98.c "[[func_8010EE98]]"), [func\_80111FAC](../progress/src/func_80111FAC.c "[[func_80111FAC]]") |
 | `S_D_800CD330` | 8 | 56 bytes | 0 | 5: [initEntryRecord](../progress/src/initEntryRecord.c "[[initEntryRecord]]"), [loadEntryRecord](../progress/src/loadEntryRecord.c "[[loadEntryRecord]]"), [releaseObjectBase](../progress/src/releaseObjectBase.c "[[releaseObjectBase]]"), [drainEventQueue](../progress/src/drainEventQueue.c "[[drainEventQueue]]"), [dispatchRequest](../progress/src/dispatchRequest.c "[[dispatchRequest]]") |
@@ -535,7 +534,7 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_copyVec3Alt_arg0` | 7 | 20 bytes | 0 | 5: [findSegmentTriangleHit](../progress/src/findSegmentTriangleHit.c "[[findSegmentTriangleHit]]"), [walkBspTree](../progress/src/walkBspTree.c "[[walkBspTree]]"), [copyVec3Alt](../progress/src/copyVec3Alt.c "[[copyVec3Alt]]"), [nodePlaneDistance](../progress/src/nodePlaneDistance.c "[[nodePlaneDistance]]"), [raycastMeshGroup](../progress/src/raycastMeshGroup.c "[[raycastMeshGroup]]") |
 | `S_buildSortedBatches_arg0` | 7 | 28 bytes | 0 | 5: [buildSortedBatches](../progress/src/buildSortedBatches.c "[[buildSortedBatches]]"), [allocBatchEntries](../progress/src/allocBatchEntries.c "[[allocBatchEntries]]"), [initRecordBatches](../progress/src/initRecordBatches.c "[[initRecordBatches]]"), [setBatchEntryItem](../progress/src/setBatchEntryItem.c "[[setBatchEntryItem]]"), [setupBatchFromRecord](../progress/src/setupBatchFromRecord.c "[[setupBatchFromRecord]]") |
 | `S_initStateEntryObject_arg0` | 7 | 32 bytes | 0 | 5: [initStateEntryObject](../progress/src/initStateEntryObject.c "[[initStateEntryObject]]"), [destroyStoppingEntry](../progress/src/destroyStoppingEntry.c "[[destroyStoppingEntry]]"), [clearEntryStateWords](../progress/src/clearEntryStateWords.c "[[clearEntryStateWords]]"), [startEntry](../progress/src/startEntry.c "[[startEntry]]"), [stopEntry](../progress/src/stopEntry.c "[[stopEntry]]") |
-| `S_func_80115E78_arg0` | 7 | 72 bytes | 0 | 5: `func_80107930`, `func_801097BC`, `func_801099F0`, `func_80115E78`, [func\_80115F00](../progress/src/func_80115F00.c "[[func_80115F00]]") |
+| `S_awardFinishPoints_arg0` | 7 | 72 bytes | 0 | 5: [checkRacerFinishes](../progress/src/checkRacerFinishes.c "[[checkRacerFinishes]]"), [resetPlayerPanels](../progress/src/resetPlayerPanels.c "[[resetPlayerPanels]]"), [updatePlayerPanels](../progress/src/updatePlayerPanels.c "[[updatePlayerPanels]]"), [awardFinishPoints](../progress/src/awardFinishPoints.c "[[awardFinishPoints]]"), [func\_80115F00](../progress/src/func_80115F00.c "[[func_80115F00]]") |
 | `S_destroyBaseObject_arg0` | 7 | 856 bytes | 0 | 5: [destroyBaseObject](../progress/src/destroyBaseObject.c "[[destroyBaseObject]]"), [shutdownObjectHooks](../progress/src/shutdownObjectHooks.c "[[shutdownObjectHooks]]"), [destroyCompositeSubclassObject](../progress/src/destroyCompositeSubclassObject.c "[[destroyCompositeSubclassObject]]"), [destroyCompositeObject](../progress/src/destroyCompositeObject.c "[[destroyCompositeObject]]"), [releaseLinkedObject](../progress/src/releaseLinkedObject.c "[[releaseLinkedObject]]") |
 | `S_destroyLinkedSlotObject_arg0` | 6 | 40 bytes | 0 | 5: [destroyLinkedSlotObject](../progress/src/destroyLinkedSlotObject.c "[[destroyLinkedSlotObject]]"), [unlinkNodeBase](../progress/src/unlinkNodeBase.c "[[unlinkNodeBase]]"), [unlinkNodeFromBaseList](../progress/src/unlinkNodeFromBaseList.c "[[unlinkNodeFromBaseList]]"), [destroyParentObject](../progress/src/destroyParentObject.c "[[destroyParentObject]]"), [destroyObjectWithChildren](../progress/src/destroyObjectWithChildren.c "[[destroyObjectWithChildren]]") |
 | `S_destroyResettingSlotObject_arg0` | 6 | 28 bytes | 0 | 5: [destroyResettingSlotObject](../progress/src/destroyResettingSlotObject.c "[[destroyResettingSlotObject]]"), [resetObjectBaseFields](../progress/src/resetObjectBaseFields.c "[[resetObjectBaseFields]]"), [unlinkObjectFromBaseList](../progress/src/unlinkObjectFromBaseList.c "[[unlinkObjectFromBaseList]]"), [destroySlotArrayOwner](../progress/src/destroySlotArrayOwner.c "[[destroySlotArrayOwner]]"), [freeObjectArray](../progress/src/freeObjectArray.c "[[freeObjectArray]]") |
@@ -548,7 +547,7 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_resetObjectLink4_arg0` | 6 | 497 bytes | 0 | 5: [resetObjectLink4](../progress/src/resetObjectLink4.c "[[resetObjectLink4]]"), [destroyFourEntryObject](../progress/src/destroyFourEntryObject.c "[[destroyFourEntryObject]]"), [resetFourEntryObject](../progress/src/resetFourEntryObject.c "[[resetFourEntryObject]]"), [destroyClearedBufferObject](../progress/src/destroyClearedBufferObject.c "[[destroyClearedBufferObject]]"), [clearObjectWord8Alt](../progress/src/clearObjectWord8Alt.c "[[clearObjectWord8Alt]]") |
 | `S_contPifRam` | 5 | 64 bytes | 0 | 5: [\_\_osPfsRequestData](../progress/src/__osPfsRequestData.c "[[__osPfsRequestData]]"), `__osPfsRequestOneChannel`, [pfsGetOneChannelData](../progress/src/pfsGetOneChannelData.c "[[pfsGetOneChannelData]]"), `__osContRamRead`, `__osContRamWrite` |
 | `S_handleListSelect_arg0` | 5 | 552 bytes | 0 | 5: [handleListSelect](../progress/src/handleListSelect.c "[[handleListSelect]]"), [pickListItem](../progress/src/pickListItem.c "[[pickListItem]]"), [handleWidgetInput](../progress/src/handleWidgetInput.c "[[handleWidgetInput]]"), [tryListSelect](../progress/src/tryListSelect.c "[[tryListSelect]]"), [closeListMenu](../progress/src/closeListMenu.c "[[closeListMenu]]") |
-| `S_func_8011947C_arg0` | 5 | 20 bytes | 0 | 5: `func_8011947C`, `func_801194C0`, `func_8011953C`, [func\_801195E4](../progress/src/func_801195E4.c "[[func_801195E4]]"), [func\_8011968C](../progress/src/func_8011968C.c "[[func_8011968C]]") |
+| `S_sendCarEvent_arg0` | 5 | 20 bytes | 0 | 5: [sendCarEvent](../progress/src/sendCarEvent.c "[[sendCarEvent]]"), [sendCarEventAt](../progress/src/sendCarEventAt.c "[[sendCarEventAt]]"), [acquireEffectObject](../progress/src/acquireEffectObject.c "[[acquireEffectObject]]"), [func\_801195E4](../progress/src/func_801195E4.c "[[func_801195E4]]"), [func\_8011968C](../progress/src/func_8011968C.c "[[func_8011968C]]") |
 | `S_parseSlotEntryBlock_arg0` | 5 | 72 bytes | 0 | 5: [parseSlotEntryBlock](../progress/src/parseSlotEntryBlock.c "[[parseSlotEntryBlock]]"), [parseEntryBlock](../progress/src/parseEntryBlock.c "[[parseEntryBlock]]"), [readSlotTable](../progress/src/readSlotTable.c "[[readSlotTable]]"), [loadNamedEntryTable](../progress/src/loadNamedEntryTable.c "[[loadNamedEntryTable]]"), [findEntryByNameInChain](../progress/src/findEntryByNameInChain.c "[[findEntryByNameInChain]]") |
 | `S_readMatrix3x3_arg0` | 4 | 92 bytes | 0 | 5: [readMatrix3x3](../progress/src/readMatrix3x3.c "[[readMatrix3x3]]"), [parseEntryFields](../progress/src/parseEntryFields.c "[[parseEntryFields]]"), [readNodeFields](../progress/src/readNodeFields.c "[[readNodeFields]]"), [readNamedEntryTable](../progress/src/readNamedEntryTable.c "[[readNamedEntryTable]]"), [loadNodeRecords](../progress/src/loadNodeRecords.c "[[loadNodeRecords]]") |
 | `S_sendPendingPakRequest_arg0` | 3 | 232 bytes | 0 | 5: [sendPendingPakRequest](../progress/src/sendPendingPakRequest.c "[[sendPendingPakRequest]]"), [pollPakRequest](../progress/src/pollPakRequest.c "[[pollPakRequest]]"), [requestPakStatus](../progress/src/requestPakStatus.c "[[requestPakStatus]]"), [setPakStatus](../progress/src/setPakStatus.c "[[setPakStatus]]"), [pollPakStatus](../progress/src/pollPakStatus.c "[[pollPakStatus]]") |
@@ -559,12 +558,12 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_releaseRecordTableBlock_arg0` | 2 | 8 bytes | 0 | 5: [freeRecordTable](../progress/src/freeRecordTable.c "[[freeRecordTable]]"), [loadRecordBlock](../progress/src/loadRecordBlock.c "[[loadRecordBlock]]"), [fillRingParameters](../progress/src/fillRingParameters.c "[[fillRingParameters]]"), [countChainEntries](../progress/src/countChainEntries.c "[[countChainEntries]]"), [findNextAssignedEntry](../progress/src/findNextAssignedEntry.c "[[findNextAssignedEntry]]") |
 | `S_initLayoutElement_arg0` | 63 | 320 bytes | 0 | 4: [initLayoutElement](../progress/src/initLayoutElement.c "[[initLayoutElement]]"), [layoutTextElement](../progress/src/layoutTextElement.c "[[layoutTextElement]]"), [setScreenSize](../progress/src/setScreenSize.c "[[setScreenSize]]"), [resetLayoutElement](../progress/src/resetLayoutElement.c "[[resetLayoutElement]]") |
 | `S_initImgFileObject_arg0` | 34 | 3,800 bytes | 0 | 4: [initImgFileObject](../progress/src/initImgFileObject.c "[[initImgFileObject]]"), [golImgFileInit](../progress/src/golImgFileInit.c "[[golImgFileInit]]"), [createNamedEntry](../progress/src/createNamedEntry.c "[[createNamedEntry]]"), [createMissingSlotEntries](../progress/src/createMissingSlotEntries.c "[[createMissingSlotEntries]]") |
-| `S_func_8012B458_arg0` | 31 | 6,560 bytes | 0 | 4: `func_8012B458`, `func_8012B584`, `func_8012D04C`, `func_8012D5A0` |
+| `S_updateSceneEffects_arg0` | 31 | 6,560 bytes | 0 | 4: [updateSceneEffects](../progress/src/updateSceneEffects.c "[[updateSceneEffects]]"), [updateSceneState](../progress/src/updateSceneState.c "[[updateSceneState]]"), [trackNearestNode](../progress/src/trackNearestNode.c "[[trackNearestNode]]"), [stopSceneEffects](../progress/src/stopSceneEffects.c "[[stopSceneEffects]]") |
 | `S_constructInputDeviceBase_arg0` | 27 | 232 bytes | 0 | 4: [constructInputDeviceBase](../progress/src/constructInputDeviceBase.c "[[constructInputDeviceBase]]"), [resetInputDeviceState](../progress/src/resetInputDeviceState.c "[[resetInputDeviceState]]"), [constructInputDevice](../progress/src/constructInputDevice.c "[[constructInputDevice]]"), [initInputDeviceFields](../progress/src/initInputDeviceFields.c "[[initInputDeviceFields]]") |
 | `S_initViewObject_arg0` | 26 | 136 bytes | 0 | 4: [initViewObject](../progress/src/initViewObject.c "[[initViewObject]]"), [resetViewStateTail](../progress/src/resetViewStateTail.c "[[resetViewStateTail]]"), [initRangeObject](../progress/src/initRangeObject.c "[[initRangeObject]]"), [resetViewState](../progress/src/resetViewState.c "[[resetViewState]]") |
 | `S_startBounceTween_arg0` | 24 | 648 bytes | 0 | 4: [startBounceTween](../progress/src/startBounceTween.c "[[startBounceTween]]"), [func\_8012CB18](../progress/src/func_8012CB18.c "[[func_8012CB18]]"), [func\_8012CBC4](../progress/src/func_8012CBC4.c "[[func_8012CBC4]]"), [func\_8012CC64](../progress/src/func_8012CC64.c "[[func_8012CC64]]") |
 | `S_updateTireMarks_arg0` | 23 | 840 bytes | 0 | 4: [updateTireMarks](../progress/src/updateTireMarks.c "[[updateTireMarks]]"), [commitTireMarkBuffer](../progress/src/commitTireMarkBuffer.c "[[commitTireMarkBuffer]]"), [updateTireMarkContact](../progress/src/updateTireMarkContact.c "[[updateTireMarkContact]]"), [updateAllTireMarks](../progress/src/updateAllTireMarks.c "[[updateAllTireMarks]]") |
-| `S_updateEffectObject_arg0` | 22 | 664 bytes | 0 | 4: [updateEffectObject](../progress/src/updateEffectObject.c "[[updateEffectObject]]"), `func_80123D08`, `func_80124024`, [beginEffectFadeOut](../progress/src/beginEffectFadeOut.c "[[beginEffectFadeOut]]") |
+| `S_updateEffectObject_arg0` | 22 | 664 bytes | 0 | 4: [updateEffectObject](../progress/src/updateEffectObject.c "[[updateEffectObject]]"), [updateCannonSmoke](../progress/src/updateCannonSmoke.c "[[updateCannonSmoke]]"), [stepCarFadeOut](../progress/src/stepCarFadeOut.c "[[stepCarFadeOut]]"), [beginEffectFadeOut](../progress/src/beginEffectFadeOut.c "[[beginEffectFadeOut]]") |
 | `S_setupExtraObjectBase_arg0` | 20 | 60 bytes | 0 | 4: [setupExtraObjectBase](../progress/src/setupExtraObjectBase.c "[[setupExtraObjectBase]]"), [releaseEntryWithOwner](../progress/src/releaseEntryWithOwner.c "[[releaseEntryWithOwner]]"), [initRateParams](../progress/src/initRateParams.c "[[initRateParams]]"), [clearObjectExtraFields](../progress/src/clearObjectExtraFields.c "[[clearObjectExtraFields]]") |
 | `S_initSubobjectWithVtable_arg0` | 19 | 104 bytes | 0 | 4: [initSubobjectWithVtable](../progress/src/initSubobjectWithVtable.c "[[initSubobjectWithVtable]]"), [destroyEmbeddedEntryB](../progress/src/destroyEmbeddedEntryB.c "[[destroyEmbeddedEntryB]]"), [resetSubobjectDefaults](../progress/src/resetSubobjectDefaults.c "[[resetSubobjectDefaults]]"), [releaseSubobjectBlock](../progress/src/releaseSubobjectBlock.c "[[releaseSubobjectBlock]]") |
 | `S_readLevelRecordFields_arg0` | 19 | 100 bytes | 0 | 4: [readLevelRecordFields](../progress/src/readLevelRecordFields.c "[[readLevelRecordFields]]"), [parseRecordEntry](../progress/src/parseRecordEntry.c "[[parseRecordEntry]]"), [readNameEntryBody](../progress/src/readNameEntryBody.c "[[readNameEntryBody]]"), [readObjectDef](../progress/src/readObjectDef.c "[[readObjectDef]]") |
@@ -573,9 +572,9 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_resetTrackState_ret` | 18 | 9,664 bytes | 0 | 4: [updateRacerFrame](../progress/src/updateRacerFrame.c "[[updateRacerFrame]]"), [resetTrackState](../progress/src/resetTrackState.c "[[resetTrackState]]"), [commitPendingBuffer](../progress/src/commitPendingBuffer.c "[[commitPendingBuffer]]"), [isBSumBelowASum](../progress/src/isBSumBelowASum.c "[[isBSumBelowASum]]") |
 | `S_printfStoreField_arg0` | 15 | 53 bytes | 1 | 4: [printfStoreField](../progress/src/printfStoreField.c "[[printfStoreField]]"), `_Litob`, `_Ldtob`, [formatFloatDigits](../progress/src/formatFloatDigits.c "[[formatFloatDigits]]") |
 | `S_getIndexedObjectValue_arg0` | 15 | 92 bytes | 0 | 4: [getIndexedObjectValue](../progress/src/getIndexedObjectValue.c "[[getIndexedObjectValue]]"), [submitVisibleObject](../progress/src/submitVisibleObject.c "[[submitVisibleObject]]"), [buildObjectLookMatrix](../progress/src/buildObjectLookMatrix.c "[[buildObjectLookMatrix]]"), [drawObjectGfx](../progress/src/drawObjectGfx.c "[[drawObjectGfx]]") |
-| `S_dispatchFlaggedDraw_arg1` | 15 | 136 bytes | 0 | 4: [dispatchFlaggedDraw](../progress/src/dispatchFlaggedDraw.c "[[dispatchFlaggedDraw]]"), [func\_801129FC](../progress/src/func_801129FC.c "[[func_801129FC]]"), `func_80113A24`, `func_801158D4` |
+| `S_dispatchFlaggedDraw_arg1` | 15 | 136 bytes | 0 | 4: [dispatchFlaggedDraw](../progress/src/dispatchFlaggedDraw.c "[[dispatchFlaggedDraw]]"), [func\_801129FC](../progress/src/func_801129FC.c "[[func_801129FC]]"), [syncRacerPose](../progress/src/syncRacerPose.c "[[syncRacerPose]]"), [drawRacerShadow](../progress/src/drawRacerShadow.c "[[drawRacerShadow]]") |
 | `S_beginPanelTransition_arg0` | 14 | 9,064 bytes | 0 | 4: [beginPanelTransition](../progress/src/beginPanelTransition.c "[[beginPanelTransition]]"), [runSlotMode](../progress/src/runSlotMode.c "[[runSlotMode]]"), [updateModeTarget](../progress/src/updateModeTarget.c "[[updateModeTarget]]"), [menuWidgetEvent](../progress/src/menuWidgetEvent.c "[[menuWidgetEvent]]") |
-| `S_func_801105BC_arg0` | 14 | 669 bytes | 0 | 4: `func_801105BC`, [func\_80111EF4](../progress/src/func_80111EF4.c "[[func_80111EF4]]"), `func_80116798`, `func_80116898` |
+| `S_updateBestSplitTimes_arg0` | 14 | 669 bytes | 0 | 4: [updateBestSplitTimes](../progress/src/updateBestSplitTimes.c "[[updateBestSplitTimes]]"), [func\_80111EF4](../progress/src/func_80111EF4.c "[[func_80111EF4]]"), [resetRaceState](../progress/src/resetRaceState.c "[[resetRaceState]]"), [resetRacersForRace](../progress/src/resetRacersForRace.c "[[resetRacersForRace]]") |
 | `S_initInputBase_arg0` | 13 | 132 bytes | 0 | 4: [initInputBase](../progress/src/initInputBase.c "[[initInputBase]]"), [clearInputBase](../progress/src/clearInputBase.c "[[clearInputBase]]"), [resetInputState](../progress/src/resetInputState.c "[[resetInputState]]"), [initInputDevices](../progress/src/initInputDevices.c "[[initInputDevices]]") |
 | `S_setSoundQueueCurrent_arg0` | 13 | 178 bytes | 0 | 4: [requestSlotEntry](../progress/src/requestSlotEntry.c "[[requestSlotEntry]]"), [acquireSlot](../progress/src/acquireSlot.c "[[acquireSlot]]"), [startSoundChannel](../progress/src/startSoundChannel.c "[[startSoundChannel]]"), [allocSoundSlot](../progress/src/allocSoundSlot.c "[[allocSoundSlot]]") |
 | `S_updateEmitterDoppler_arg0` | 13 | 52 bytes | 0 | 4: [updateEmitterDoppler](../progress/src/updateEmitterDoppler.c "[[updateEmitterDoppler]]"), [updateEmitterMix](../progress/src/updateEmitterMix.c "[[updateEmitterMix]]"), [updateEmitterGroup](../progress/src/updateEmitterGroup.c "[[updateEmitterGroup]]"), [updateSoundVolumes](../progress/src/updateSoundVolumes.c "[[updateSoundVolumes]]") |
@@ -595,9 +594,9 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_D_800CB798` | 10 | 168 bytes | 0 | 4: [readMeshData](../progress/src/readMeshData.c "[[readMeshData]]"), [loadDataFile](../progress/src/loadDataFile.c "[[loadDataFile]]"), [readDataNames](../progress/src/readDataNames.c "[[readDataNames]]"), [readMeshPart](../progress/src/readMeshPart.c "[[readMeshPart]]") |
 | `S_initParamBlock_arg0` | 10 | 660 bytes | 0 | 4: [initParamBlock](../progress/src/initParamBlock.c "[[initParamBlock]]"), [freeObjectParts](../progress/src/freeObjectParts.c "[[freeObjectParts]]"), [setActiveSceneGroup](../progress/src/setActiveSceneGroup.c "[[setActiveSceneGroup]]"), [clearActiveSceneGroup](../progress/src/clearActiveSceneGroup.c "[[clearActiveSceneGroup]]") |
 | `S_validateCodeEntry_arg0` | 10 | 9,876 bytes | 0 | 4: [validateCodeEntry](../progress/src/validateCodeEntry.c "[[validateCodeEntry]]"), [buildEnteredCodeBuffers](../progress/src/buildEnteredCodeBuffers.c "[[buildEnteredCodeBuffers]]"), [handleCodeEntryInput](../progress/src/handleCodeEntryInput.c "[[handleCodeEntryInput]]"), [applyEnteredCode](../progress/src/applyEnteredCode.c "[[applyEnteredCode]]") |
-| `S_func_80102D64_arg1` | 10 | 40 bytes | 0 | 4: `func_80102D64`, `func_80102DA0`, `func_801031A8`, `func_80103468` |
+| `S_initShotFromTemplate_arg1` | 10 | 40 bytes | 0 | 4: [initShotFromTemplate](../progress/src/initShotFromTemplate.c "[[initShotFromTemplate]]"), [stepBouncingObject](../progress/src/stepBouncingObject.c "[[stepBouncingObject]]"), [steerBodyToPoint](../progress/src/steerBodyToPoint.c "[[steerBodyToPoint]]"), [launchArcToPoint](../progress/src/launchArcToPoint.c "[[launchArcToPoint]]") |
 | `S_closeMenuPanel_arg0` | 10 | 2,544 bytes | 0 | 4: [closeMenuPanel](../progress/src/closeMenuPanel.c "[[closeMenuPanel]]"), [closeMenuState](../progress/src/closeMenuState.c "[[closeMenuState]]"), [dispatchChildEvent](../progress/src/dispatchChildEvent.c "[[dispatchChildEvent]]"), [tryHandleChildEvent](../progress/src/tryHandleChildEvent.c "[[tryHandleChildEvent]]") |
-| `S_func_801233C4_arg0` | 10 | 664 bytes | 0 | 4: [func\_801233C4](../progress/src/func_801233C4.c "[[func_801233C4]]"), `func_80123418`, `func_80123540`, [func\_801299C0](../progress/src/func_801299C0.c "[[func_801299C0]]") |
+| `S_func_801233C4_arg0` | 10 | 664 bytes | 0 | 4: [func\_801233C4](../progress/src/func_801233C4.c "[[func_801233C4]]"), [startOwnerView](../progress/src/startOwnerView.c "[[startOwnerView]]"), [stopOwnerView](../progress/src/stopOwnerView.c "[[stopOwnerView]]"), [func\_801299C0](../progress/src/func_801299C0.c "[[func_801299C0]]") |
 | `S_destroyGolModel_arg0` | 9 | 72 bytes | 0 | 4: [destroyGolModel](../progress/src/destroyGolModel.c "[[destroyGolModel]]"), [releaseGolModelBase](../progress/src/releaseGolModelBase.c "[[releaseGolModelBase]]"), [destroyGolModelInstance](../progress/src/destroyGolModelInstance.c "[[destroyGolModelInstance]]"), [resetGolModel](../progress/src/resetGolModel.c "[[resetGolModel]]") |
 | `S_sweepObjectPools_arg0` | 9 | 2,024 bytes | 0 | 4: [updateObjectPoolList](../progress/src/updateObjectPoolList.c "[[updateObjectPoolList]]"), [sweepObjectPools](../progress/src/sweepObjectPools.c "[[sweepObjectPools]]"), [updateObjectPools](../progress/src/updateObjectPools.c "[[updateObjectPools]]"), [finishIdleHandle](../progress/src/finishIdleHandle.c "[[finishIdleHandle]]") |
 | `S_splitAlignedQuads_arg0_DCC` | 9 | 16 bytes | 1 | 4: [splitAlignedQuads](../progress/src/splitAlignedQuads.c "[[splitAlignedQuads]]"), [updateItemPool](../progress/src/updateItemPool.c "[[updateItemPool]]"), [buildPieceGeometry](../progress/src/buildPieceGeometry.c "[[buildPieceGeometry]]"), [updateObjectDrawList](../progress/src/updateObjectDrawList.c "[[updateObjectDrawList]]") |
@@ -631,9 +630,9 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_indexedObjectVtable` | 6 | 200 bytes | 0 | 4: [restartPathFollower](../progress/src/restartPathFollower.c "[[restartPathFollower]]"), [resetFollowerGroup](../progress/src/resetFollowerGroup.c "[[resetFollowerGroup]]"), [updateVehicleSteering](../progress/src/updateVehicleSteering.c "[[updateVehicleSteering]]"), [func\_801140B4](../progress/src/func_801140B4.c "[[func_801140B4]]") |
 | `S_debounceButtonState_arg2` | 5 | 156 bytes | 0 | 4: [debounceButtonState](../progress/src/debounceButtonState.c "[[debounceButtonState]]"), [readButtonCode](../progress/src/readButtonCode.c "[[readButtonCode]]"), [pollButtonState](../progress/src/pollButtonState.c "[[pollButtonState]]"), [advanceInputDevice](../progress/src/advanceInputDevice.c "[[advanceInputDevice]]") |
 | `S_hashKeyToBucket_arg0` | 5 | 32 bytes | 0 | 4: [hashKeyToBucket](../progress/src/hashKeyToBucket.c "[[hashKeyToBucket]]"), [findHashEntry](../progress/src/findHashEntry.c "[[findHashEntry]]"), [findOrInsertHashEntry](../progress/src/findOrInsertHashEntry.c "[[findOrInsertHashEntry]]"), [storeHashEntry](../progress/src/storeHashEntry.c "[[storeHashEntry]]") |
-| `S_updateCameraTransform_arg0` | 5 | 48 bytes | 0 | 4: [updateCameraTransform](../progress/src/updateCameraTransform.c "[[updateCameraTransform]]"), `func_800FC16C`, `func_800FC358`, [func\_800FCC78](../progress/src/func_800FCC78.c "[[func_800FCC78]]") |
+| `S_updateCameraTransform_arg0` | 5 | 48 bytes | 0 | 4: [updateCameraTransform](../progress/src/updateCameraTransform.c "[[updateCameraTransform]]"), [updateMirrorView](../progress/src/updateMirrorView.c "[[updateMirrorView]]"), [updatePartSway](../progress/src/updatePartSway.c "[[updatePartSway]]"), [func\_800FCC78](../progress/src/func_800FCC78.c "[[func_800FCC78]]") |
 | `S_loadNamedParts_arg0` | 5 | 28 bytes | 0 | 4: [loadNamedParts](../progress/src/loadNamedParts.c "[[loadNamedParts]]"), [initNameTableOwner](../progress/src/initNameTableOwner.c "[[initNameTableOwner]]"), [attachNameTable](../progress/src/attachNameTable.c "[[attachNameTable]]"), [pushChildNode](../progress/src/pushChildNode.c "[[pushChildNode]]") |
-| `S_setObjectPoseFromSource_arg1` | 5 | 284 bytes | 0 | 4: [updateTrailEmitter](../progress/src/updateTrailEmitter.c "[[updateTrailEmitter]]"), [setObjectPoseFromSource](../progress/src/setObjectPoseFromSource.c "[[setObjectPoseFromSource]]"), [centerWidgetInRect](../progress/src/centerWidgetInRect.c "[[centerWidgetInRect]]"), `func_80115474` |
+| `S_setObjectPoseFromSource_arg1` | 5 | 284 bytes | 0 | 4: [updateTrailEmitter](../progress/src/updateTrailEmitter.c "[[updateTrailEmitter]]"), [setObjectPoseFromSource](../progress/src/setObjectPoseFromSource.c "[[setObjectPoseFromSource]]"), [centerWidgetInRect](../progress/src/centerWidgetInRect.c "[[centerWidgetInRect]]"), [updateDistanceFade](../progress/src/updateDistanceFade.c "[[updateDistanceFade]]") |
 | `S_initSegmentNodeBase_arg0` | 5 | 92 bytes | 0 | 4: [initSegmentNodeBase](../progress/src/initSegmentNodeBase.c "[[initSegmentNodeBase]]"), [destroyResourceNodeBase](../progress/src/destroyResourceNodeBase.c "[[destroyResourceNodeBase]]"), [clearNodeFields](../progress/src/clearNodeFields.c "[[clearNodeFields]]"), [setObjectLabel](../progress/src/setObjectLabel.c "[[setObjectLabel]]") |
 | `S_func_8012DF08_arg0` | 5 | 40 bytes | 0 | 4: [func\_801299C0](../progress/src/func_801299C0.c "[[func_801299C0]]"), [func\_8012DF08](../progress/src/func_8012DF08.c "[[func_8012DF08]]"), [func\_8012DF50](../progress/src/func_8012DF50.c "[[func_8012DF50]]"), [func\_8012DF98](../progress/src/func_8012DF98.c "[[func_8012DF98]]") |
 | `S_resetSlotEntry_arg0` | 4 | 36 bytes | 0 | 4: [resetSlotEntry](../progress/src/resetSlotEntry.c "[[resetSlotEntry]]"), [destroyRootObject](../progress/src/destroyRootObject.c "[[destroyRootObject]]"), [clearObjectLinkState](../progress/src/clearObjectLinkState.c "[[clearObjectLinkState]]"), [tryClearObjectLinks](../progress/src/tryClearObjectLinks.c "[[tryClearObjectLinks]]") |
@@ -662,8 +661,8 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_destroyPrintSubsystem_arg0` | 30 | 920 bytes | 0 | 3: [initPrintState](../progress/src/initPrintState.c "[[initPrintState]]"), [initRaceSetup](../progress/src/initRaceSetup.c "[[initRaceSetup]]"), [initRaceSlots](../progress/src/initRaceSlots.c "[[initRaceSlots]]") |
 | `S_projectObjectSphere_arg1` | 29 | 132 bytes | 0 | 3: [projectObjectSphere](../progress/src/projectObjectSphere.c "[[projectObjectSphere]]"), [updateTiltState](../progress/src/updateTiltState.c "[[updateTiltState]]"), [refreshSlotPool](../progress/src/refreshSlotPool.c "[[refreshSlotPool]]") |
 | `S_dispatchTableEvent_arg0` | 28 | 144 bytes | 0 | 3: [dispatchTableEvent](../progress/src/dispatchTableEvent.c "[[dispatchTableEvent]]"), [markEntriesById](../progress/src/markEntriesById.c "[[markEntriesById]]"), [updateEntriesById](../progress/src/updateEntriesById.c "[[updateEntriesById]]") |
-| `S_func_801200AC_arg1` | 28 | 6,488 bytes | 0 | 3: [func\_801200AC](../progress/src/func_801200AC.c "[[func_801200AC]]"), [func\_80128808](../progress/src/func_80128808.c "[[func_80128808]]"), [func\_80128854](../progress/src/func_80128854.c "[[func_80128854]]") |
-| `S_func_80130F74_arg0` | 26 | 120 bytes | 0 | 3: [startImpactEffect](../progress/src/startImpactEffect.c "[[startImpactEffect]]"), [updateChaseRacer](../progress/src/updateChaseRacer.c "[[updateChaseRacer]]"), `func_80130F74` |
+| `S_func_801200AC_arg1` | 28 | 6,488 bytes | 0 | 3: `func_801200AC`, [func\_80128808](../progress/src/func_80128808.c "[[func_80128808]]"), [func\_80128854](../progress/src/func_80128854.c "[[func_80128854]]") |
+| `S_startPathSegment_arg0` | 26 | 120 bytes | 0 | 3: [startImpactEffect](../progress/src/startImpactEffect.c "[[startImpactEffect]]"), [updateChaseRacer](../progress/src/updateChaseRacer.c "[[updateChaseRacer]]"), [startPathSegment](../progress/src/startPathSegment.c "[[startPathSegment]]") |
 | `S_sceneNotifyEntryLists_arg0` | 24 | 144 bytes | 0 | 3: [sceneNotifyEntryLists](../progress/src/sceneNotifyEntryLists.c "[[sceneNotifyEntryLists]]"), [resetSceneEntries](../progress/src/resetSceneEntries.c "[[resetSceneEntries]]"), [sendStateToEntries](../progress/src/sendStateToEntries.c "[[sendStateToEntries]]") |
 | `S_func_800FB290_arg0` | 23 | 108 bytes | 0 | 3: [func\_800FB3A0](../progress/src/func_800FB3A0.c "[[func_800FB3A0]]"), [func\_800FB414](../progress/src/func_800FB414.c "[[func_800FB414]]"), [func\_800FB448](../progress/src/func_800FB448.c "[[func_800FB448]]") |
 | `S_downsampleImageHalf_arg0` | 22 | 164 bytes | 0 | 3: [downsampleImageHalf](../progress/src/downsampleImageHalf.c "[[downsampleImageHalf]]"), [downsampleTwoRows](../progress/src/downsampleTwoRows.c "[[downsampleTwoRows]]"), [downsampleRowPair16](../progress/src/downsampleRowPair16.c "[[downsampleRowPair16]]") |
@@ -673,12 +672,12 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_initObjectDef_arg0` | 18 | 68 bytes | 0 | 3: [freeEntryBlockAndReset](../progress/src/freeEntryBlockAndReset.c "[[freeEntryBlockAndReset]]"), [resetStateDefaults](../progress/src/resetStateDefaults.c "[[resetStateDefaults]]"), [parseObjectDef](../progress/src/parseObjectDef.c "[[parseObjectDef]]") |
 | `S_resetEffectPool_arg0` | 17 | 404 bytes | 0 | 3: [resetEffectPool](../progress/src/resetEffectPool.c "[[resetEffectPool]]"), [stepTrailEmitter](../progress/src/stepTrailEmitter.c "[[stepTrailEmitter]]"), [updateActiveTrails](../progress/src/updateActiveTrails.c "[[updateActiveTrails]]") |
 | `S_resetSourceHolderFields_arg0` | 17 | 160 bytes | 0 | 3: [resetSourceHolderFields](../progress/src/resetSourceHolderFields.c "[[resetSourceHolderFields]]"), [constructGolFileSources](../progress/src/constructGolFileSources.c "[[constructGolFileSources]]"), [destroyArrayObject](../progress/src/destroyArrayObject.c "[[destroyArrayObject]]") |
-| `S_startImpactEffect_arg1` | 17 | 72 bytes | 0 | 3: `func_800FF910`, `func_800FFA68`, `func_80130F74` |
+| `S_startImpactEffect_arg1` | 17 | 72 bytes | 0 | 3: [bindSourceTransform](../progress/src/bindSourceTransform.c "[[bindSourceTransform]]"), [startChaseSegment](../progress/src/startChaseSegment.c "[[startChaseSegment]]"), [startPathSegment](../progress/src/startPathSegment.c "[[startPathSegment]]") |
 | `S_initTaggedBodyShape_arg0` | 16 | 312 bytes | 0 | 3: [initTaggedBodyShape](../progress/src/initTaggedBodyShape.c "[[initTaggedBodyShape]]"), [initSimpleBodyShape](../progress/src/initSimpleBodyShape.c "[[initSimpleBodyShape]]"), [initBodyShape](../progress/src/initBodyShape.c "[[initBodyShape]]") |
 | `S_updateSoundEmitter_arg0` | 16 | 92 bytes | 0 | 3: [updateSoundEmitter](../progress/src/updateSoundEmitter.c "[[updateSoundEmitter]]"), [emitterUpdate](../progress/src/emitterUpdate.c "[[emitterUpdate]]"), [updateEmitterPosition](../progress/src/updateEmitterPosition.c "[[updateEmitterPosition]]") |
 | `S_initRangeSetObject_arg0` | 16 | 152 bytes | 0 | 3: [initRangeSetObject](../progress/src/initRangeSetObject.c "[[initRangeSetObject]]"), [clearEntryObjectFields](../progress/src/clearEntryObjectFields.c "[[clearEntryObjectFields]]"), [releaseObjectSlotsState](../progress/src/releaseObjectSlotsState.c "[[releaseObjectSlotsState]]") |
 | `S_buildRotationFromDirUp_arg0` | 16 | 96 bytes | 0 | 3: [buildRotationFromDirUp](../progress/src/buildRotationFromDirUp.c "[[buildRotationFromDirUp]]"), [updateSeekerTracking](../progress/src/updateSeekerTracking.c "[[updateSeekerTracking]]"), [initSeekerLaunch](../progress/src/initSeekerLaunch.c "[[initSeekerLaunch]]") |
-| `S_func_80128F00_arg0` | 16 | 6,552 bytes | 0 | 3: [loadPartList](../progress/src/loadPartList.c "[[loadPartList]]"), [func\_8012D4A8](../progress/src/func_8012D4A8.c "[[func_8012D4A8]]"), [func\_8012D524](../progress/src/func_8012D524.c "[[func_8012D524]]") |
+| `S_loadObjectFromRecords_arg0` | 16 | 6,552 bytes | 0 | 3: [loadPartList](../progress/src/loadPartList.c "[[loadPartList]]"), [func\_8012D4A8](../progress/src/func_8012D4A8.c "[[func_8012D4A8]]"), [func\_8012D524](../progress/src/func_8012D524.c "[[func_8012D524]]") |
 | `S_stepSubObjectRecord_arg0` | 15 | 716 bytes | 0 | 3: [stepSubObjectRecord](../progress/src/stepSubObjectRecord.c "[[stepSubObjectRecord]]"), [updateChainBounds](../progress/src/updateChainBounds.c "[[updateChainBounds]]"), [initSubObjectFromRecord](../progress/src/initSubObjectFromRecord.c "[[initSubObjectFromRecord]]") |
 | `S_nnscPerfBuf` | 14 | 248 bytes | 0 | 3: [nnscSchedulerLoop](../progress/src/nnscSchedulerLoop.c "[[nnscSchedulerLoop]]"), [audioTaskLoop](../progress/src/audioTaskLoop.c "[[audioTaskLoop]]"), [graphicsTaskLoop](../progress/src/graphicsTaskLoop.c "[[graphicsTaskLoop]]") |
 | `S_initPanelLists_arg0` | 14 | 60 bytes | 0 | 3: [initPanelLists](../progress/src/initPanelLists.c "[[initPanelLists]]"), [initPanelEntry](../progress/src/initPanelEntry.c "[[initPanelEntry]]"), [initPanelEntryColors](../progress/src/initPanelEntryColors.c "[[initPanelEntryColors]]") |
@@ -688,11 +687,11 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_initTilePairObject_arg0` | 13 | 60 bytes | 0 | 3: [initTilePairObject](../progress/src/initTilePairObject.c "[[initTilePairObject]]"), [handleCodeLockKey](../progress/src/handleCodeLockKey.c "[[handleCodeLockKey]]"), [randomizeTilePairs](../progress/src/randomizeTilePairs.c "[[randomizeTilePairs]]") |
 | `S_tryApplyPairedMove_arg0` | 13 | 10,908 bytes | 0 | 3: [tryApplyPairedMove](../progress/src/tryApplyPairedMove.c "[[tryApplyPairedMove]]"), [confirmBoardPlacement](../progress/src/confirmBoardPlacement.c "[[confirmBoardPlacement]]"), [menuHandleEvent](../progress/src/menuHandleEvent.c "[[menuHandleEvent]]") |
 | `S_setRotationFromForwardUp_arg0` | 13 | 88 bytes | 0 | 3: [setRotationFromForwardUp](../progress/src/setRotationFromForwardUp.c "[[setRotationFromForwardUp]]"), [updateVehicleSteering](../progress/src/updateVehicleSteering.c "[[updateVehicleSteering]]"), [updateSwayingAimTarget](../progress/src/updateSwayingAimTarget.c "[[updateSwayingAimTarget]]") |
-| `S_releaseSeekersForTarget_arg0` | 13 | 6,328 bytes | 0 | 3: `func_80121A68`, [releaseSeekersForTarget](../progress/src/releaseSeekersForTarget.c "[[releaseSeekersForTarget]]"), [setupVoiceViews](../progress/src/setupVoiceViews.c "[[setupVoiceViews]]") |
+| `S_releaseSeekersForTarget_arg0` | 13 | 6,328 bytes | 0 | 3: [updateSpawnState](../progress/src/updateSpawnState.c "[[updateSpawnState]]"), [releaseSeekersForTarget](../progress/src/releaseSeekersForTarget.c "[[releaseSeekersForTarget]]"), [setupVoiceViews](../progress/src/setupVoiceViews.c "[[setupVoiceViews]]") |
 | `S_buildNameRemap_arg0` | 12 | 48 bytes | 0 | 3: [buildNameRemap](../progress/src/buildNameRemap.c "[[buildNameRemap]]"), [loadEntryList](../progress/src/loadEntryList.c "[[loadEntryList]]"), [initPartModel](../progress/src/initPartModel.c "[[initPartModel]]") |
 | `S_envMatrix` | 12 | 64 bytes | 0 | 3: [resetRangeSlot](../progress/src/resetRangeSlot.c "[[resetRangeSlot]]"), [buildEnvMatrix](../progress/src/buildEnvMatrix.c "[[buildEnvMatrix]]"), [transformVertexRange](../progress/src/transformVertexRange.c "[[transformVertexRange]]") |
 | `S_initSoundBank_arg1` | 12 | 48 bytes | 0 | 3: [initSoundEntry](../progress/src/initSoundEntry.c "[[initSoundEntry]]"), [initSoundBank](../progress/src/initSoundBank.c "[[initSoundBank]]"), [loadNamedSoundFiles](../progress/src/loadNamedSoundFiles.c "[[loadNamedSoundFiles]]") |
-| `S_releaseFlaggedSlots_arg0` | 11 | 240 bytes | 0 | 3: [releaseFlaggedSlots](../progress/src/releaseFlaggedSlots.c "[[releaseFlaggedSlots]]"), [submitEffectBuffer](../progress/src/submitEffectBuffer.c "[[submitEffectBuffer]]"), `func_8012FFA4` |
+| `S_releaseFlaggedSlots_arg0` | 11 | 240 bytes | 0 | 3: [releaseFlaggedSlots](../progress/src/releaseFlaggedSlots.c "[[releaseFlaggedSlots]]"), [submitEffectBuffer](../progress/src/submitEffectBuffer.c "[[submitEffectBuffer]]"), [updateRaceIntro](../progress/src/updateRaceIntro.c "[[updateRaceIntro]]") |
 | `S_initRecordObject_arg0` | 11 | 76 bytes | 0 | 3: [initRecordObject](../progress/src/initRecordObject.c "[[initRecordObject]]"), [createRecordObject](../progress/src/createRecordObject.c "[[createRecordObject]]"), [allocSceneTables](../progress/src/allocSceneTables.c "[[allocSceneTables]]") |
 | `S_destroyResetEntry_arg0` | 11 | 52 bytes | 0 | 3: [destroyResetEntry](../progress/src/destroyResetEntry.c "[[destroyResetEntry]]"), [initRecordFromSource](../progress/src/initRecordFromSource.c "[[initRecordFromSource]]"), [resetEntryHandles](../progress/src/resetEntryHandles.c "[[resetEntryHandles]]") |
 | `S_destroyCompositePathObject_arg0` | 11 | 516 bytes | 0 | 3: [destroyCompositePathObject](../progress/src/destroyCompositePathObject.c "[[destroyCompositePathObject]]"), [loadSceneObjectEntry](../progress/src/loadSceneObjectEntry.c "[[loadSceneObjectEntry]]"), [resetPathEntry](../progress/src/resetPathEntry.c "[[resetPathEntry]]") |
@@ -704,10 +703,10 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_D_8003E390` | 10 | 168 bytes | 0 | 3: [readTableFile](../progress/src/readTableFile.c "[[readTableFile]]"), [loadMeshArrays](../progress/src/loadMeshArrays.c "[[loadMeshArrays]]"), [parseMeshArrays](../progress/src/parseMeshArrays.c "[[parseMeshArrays]]") |
 | `S_D_8003E650` | 10 | 168 bytes | 0 | 3: [loadKeyframeSet](../progress/src/loadKeyframeSet.c "[[loadKeyframeSet]]"), [readNameValueArray](../progress/src/readNameValueArray.c "[[readNameValueArray]]"), [loadKeyframeList](../progress/src/loadKeyframeList.c "[[loadKeyframeList]]") |
 | `S_initDerivedRecord_arg0` | 10 | 68 bytes | 0 | 3: [initDerivedRecord](../progress/src/initDerivedRecord.c "[[initDerivedRecord]]"), [destroyDerivedEmbeddedObject](../progress/src/destroyDerivedEmbeddedObject.c "[[destroyDerivedEmbeddedObject]]"), [resetRecordValues](../progress/src/resetRecordValues.c "[[resetRecordValues]]") |
-| `S_initStandingsHeader_arg0_72C` | 10 | 56 bytes | 0 | 3: `func_800FDD2C`, `func_801005C8`, `func_801006B8` |
-| `S_dispatchEntryEvent_arg2_D98` | 10 | 56 bytes | 0 | 3: `func_8010AB60`, [func\_8010B464](../progress/src/func_8010B464.c "[[func_8010B464]]"), [func\_8010BD78](../progress/src/func_8010BD78.c "[[func_8010BD78]]") |
-| `S_dispatchEntryEvent_arg2_D9C` | 10 | 56 bytes | 0 | 3: `func_8010AB60`, [func\_8010B464](../progress/src/func_8010B464.c "[[func_8010B464]]"), [func\_8010BD78](../progress/src/func_8010BD78.c "[[func_8010BD78]]") |
-| `S_dispatchEntryEvent_arg2_D94` | 10 | 56 bytes | 0 | 3: `func_8010AB60`, [func\_8010B464](../progress/src/func_8010B464.c "[[func_8010B464]]"), [func\_8010BD78](../progress/src/func_8010BD78.c "[[func_8010BD78]]") |
+| `S_initStandingsHeader_arg0_72C` | 10 | 56 bytes | 0 | 3: [updateActorFrame](../progress/src/updateActorFrame.c "[[updateActorFrame]]"), [spawnPulseEffect](../progress/src/spawnPulseEffect.c "[[spawnPulseEffect]]"), [releaseActorEffect](../progress/src/releaseActorEffect.c "[[releaseActorEffect]]") |
+| `S_dispatchEntryEvent_arg2_D98` | 10 | 56 bytes | 0 | 3: [initRaceHudElements](../progress/src/initRaceHudElements.c "[[initRaceHudElements]]"), [func\_8010B464](../progress/src/func_8010B464.c "[[func_8010B464]]"), [func\_8010BD78](../progress/src/func_8010BD78.c "[[func_8010BD78]]") |
+| `S_dispatchEntryEvent_arg2_D9C` | 10 | 56 bytes | 0 | 3: [initRaceHudElements](../progress/src/initRaceHudElements.c "[[initRaceHudElements]]"), [func\_8010B464](../progress/src/func_8010B464.c "[[func_8010B464]]"), [func\_8010BD78](../progress/src/func_8010BD78.c "[[func_8010BD78]]") |
+| `S_dispatchEntryEvent_arg2_D94` | 10 | 56 bytes | 0 | 3: [initRaceHudElements](../progress/src/initRaceHudElements.c "[[initRaceHudElements]]"), [func\_8010B464](../progress/src/func_8010B464.c "[[func_8010B464]]"), [func\_8010BD78](../progress/src/func_8010BD78.c "[[func_8010BD78]]") |
 | `S_bindItemState_arg0` | 10 | 548 bytes | 0 | 3: [bindItemState](../progress/src/bindItemState.c "[[bindItemState]]"), [bindLayoutItem](../progress/src/bindLayoutItem.c "[[bindLayoutItem]]"), [bindTemplateItem](../progress/src/bindTemplateItem.c "[[bindTemplateItem]]") |
 | `S_initTableVtblObject_arg0` | 10 | 720 bytes | 0 | 3: [initTableVtblObject](../progress/src/initTableVtblObject.c "[[initTableVtblObject]]"), [destroyEffectObject](../progress/src/destroyEffectObject.c "[[destroyEffectObject]]"), [resetActorSlots](../progress/src/resetActorSlots.c "[[resetActorSlots]]") |
 | `S_initResourceEntry_arg0` | 9 | 36 bytes | 0 | 3: [addResourceEntry](../progress/src/addResourceEntry.c "[[addResourceEntry]]"), [initResourceEntry](../progress/src/initResourceEntry.c "[[initResourceEntry]]"), [loadNamedResource](../progress/src/loadNamedResource.c "[[loadNamedResource]]") |
@@ -724,7 +723,7 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_destroyEntryWithResources_arg0` | 8 | 84 bytes | 0 | 3: [destroyEntryWithResources](../progress/src/destroyEntryWithResources.c "[[destroyEntryWithResources]]"), [parseObjectEntry](../progress/src/parseObjectEntry.c "[[parseObjectEntry]]"), [detachEntryResources](../progress/src/detachEntryResources.c "[[detachEntryResources]]") |
 | `S_updateStateMachine_arg0` | 8 | 10,908 bytes | 0 | 3: [updateStateMachine](../progress/src/updateStateMachine.c "[[updateStateMachine]]"), [pollAndDispatch](../progress/src/pollAndDispatch.c "[[pollAndDispatch]]"), [updateEntryLinks](../progress/src/updateEntryLinks.c "[[updateEntryLinks]]") |
 | `S_consumeStreamBytes_arg0` | 8 | 160 bytes | 0 | 3: [consumeStreamBytes](../progress/src/consumeStreamBytes.c "[[consumeStreamBytes]]"), [consumePendingUnits](../progress/src/consumePendingUnits.c "[[consumePendingUnits]]"), [updateSpin](../progress/src/updateSpin.c "[[updateSpin]]") |
-| `S_func_801129FC_arg0` | 8 | 440 bytes | 0 | 3: [func\_801129FC](../progress/src/func_801129FC.c "[[func_801129FC]]"), `func_80113A24`, `func_801158D4` |
+| `S_func_801129FC_arg0` | 8 | 440 bytes | 0 | 3: [func\_801129FC](../progress/src/func_801129FC.c "[[func_801129FC]]"), [syncRacerPose](../progress/src/syncRacerPose.c "[[syncRacerPose]]"), [drawRacerShadow](../progress/src/drawRacerShadow.c "[[drawRacerShadow]]") |
 | `S_closeActiveSubItem_arg0` | 8 | 2,544 bytes | 0 | 3: [closeActiveSubItem](../progress/src/closeActiveSubItem.c "[[closeActiveSubItem]]"), [menuItemActivated](../progress/src/menuItemActivated.c "[[menuItemActivated]]"), [handleMenuSelect](../progress/src/handleMenuSelect.c "[[handleMenuSelect]]") |
 | `S_bindPanelLayoutItems_arg0` | 8 | 2,544 bytes | 0 | 3: [bindPanelLayoutItems](../progress/src/bindPanelLayoutItems.c "[[bindPanelLayoutItems]]"), [linkClonedTemplate](../progress/src/linkClonedTemplate.c "[[linkClonedTemplate]]"), [bindEntryToObject](../progress/src/bindEntryToObject.c "[[bindEntryToObject]]") |
 | `S_initAudioSynthOnce_arg1` | 7 | 36 bytes | 0 | 3: [synInit](../progress/src/synInit.c "[[synInit]]"), [initReverbPool](../progress/src/initReverbPool.c "[[initReverbPool]]"), [initSynthDefaults](../progress/src/initSynthDefaults.c "[[initSynthDefaults]]") |
@@ -733,19 +732,20 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_initRecordBase_arg0` | 7 | 32 bytes | 0 | 3: [initRecordBase](../progress/src/initRecordBase.c "[[initRecordBase]]"), [destroyEmbeddedObjectB](../progress/src/destroyEmbeddedObjectB.c "[[destroyEmbeddedObjectB]]"), [clearRecordFields](../progress/src/clearRecordFields.c "[[clearRecordFields]]") |
 | `S_releaseDerivedEntry_arg0` | 7 | 40 bytes | 0 | 3: [releaseDerivedEntry](../progress/src/releaseDerivedEntry.c "[[releaseDerivedEntry]]"), [loadObjectRefs](../progress/src/loadObjectRefs.c "[[loadObjectRefs]]"), [releasePieceObject](../progress/src/releasePieceObject.c "[[releasePieceObject]]") |
 | `S_releaseBoundEntry_arg0` | 7 | 32 bytes | 0 | 3: [releaseBoundEntry](../progress/src/releaseBoundEntry.c "[[releaseBoundEntry]]"), [setupEntry](../progress/src/setupEntry.c "[[setupEntry]]"), [unbindEntry](../progress/src/unbindEntry.c "[[unbindEntry]]") |
-| `S_dispatchEntryEvents_arg3` | 7 | 3,348 bytes | 0 | 3: [routeEventToChildren](../progress/src/routeEventToChildren.c "[[routeEventToChildren]]"), `func_800FFBBC`, `func_8010DFF8` |
+| `S_dispatchEntryEvents_arg3` | 7 | 3,348 bytes | 0 | 3: [routeEventToChildren](../progress/src/routeEventToChildren.c "[[routeEventToChildren]]"), [handleEntryUpdate](../progress/src/handleEntryUpdate.c "[[handleEntryUpdate]]"), [updateContactTracking](../progress/src/updateContactTracking.c "[[updateContactTracking]]") |
+| `S_findDirFolder_arg0` | 6 | 36 bytes | 0 | 3: [findDirFolder](../progress/src/findDirFolder.c "[[findDirFolder]]"), [findDirFile](../progress/src/findDirFile.c "[[findDirFile]]"), [loadDirEntries](../progress/src/loadDirEntries.c "[[loadDirEntries]]") |
 
 The 400 most used of 3,203 layouts.
 
 ```c
 typedef struct S_initRecordEntryPool_arg1 {
     /* 0x00 */ struct S_dispatchEntryEvent_arg2 *unk_00; /* 57 functions */
-    /* 0x04 */ struct S_func_80104E4C_arg1 *unk_04; /* 37 functions */
+    /* 0x04 */ struct S_attachRacerToOwner_arg1 *unk_04; /* 37 functions */
     /* 0x08 */ struct S_initRecordEntryPool_arg1 *unk_08; /* 15 functions; 1 read it as f32 */
     /* 0x0C */ struct S_initRecordEntryPool_arg1 *unk_0C; /* 14 functions; 3 read it as f32 */
     /* 0x10 */ struct S_initRecordEntryPool_arg1 *unk_10; /* 21 functions; 1 read it as f32 */
     /* 0x14 */ struct S_initLayoutElement_arg1 *unk_14; /* 18 functions; 5 read it as f32 */
-    /* 0x18 */ struct S_func_80115E78_arg0 *unk_18; /* 18 functions; 1 read it as f32 */
+    /* 0x18 */ struct S_awardFinishPoints_arg0 *unk_18; /* 18 functions; 1 read it as f32 */
     /* 0x1C */ struct S_initRecordEntryPool_arg1_1C *unk_1C; /* 8 functions; 1 read it as f32 */
     /* 0x20 */ struct S_initRecordEntryPool_arg1_20 *unk_20; /* 8 functions; 2 read it as f32 */
     /* 0x24 */ f32 unk_24; /* 2 functions */
@@ -758,7 +758,7 @@ typedef struct S_initRecordEntryPool_arg1 {
     /* 0x40 */ f32 unk_40; /* 3 functions */
     /* 0x44 */ f32 unk_44; /* 3 functions */
     /* 0x48 */ u8 unk_48[0x8];
-    /* 0x50 */ struct S_func_8012DCA0_arg0 *unk_50; /* 1 function */
+    /* 0x50 */ struct S_findNearestFlaggedAhead_arg0 *unk_50; /* 1 function */
     /* 0x54 */ struct S_initRecordEntryPool_arg1_54 *unk_54; /* 5 functions */
     /* 0x58 */ struct S_setupMenuSlot_arg2 *unk_58; /* 2 functions */
     /* 0x5C */ struct S_initRecordEntryPool_arg1_5C *unk_5C; /* 14 functions */
@@ -931,7 +931,7 @@ typedef struct S_dispatchEntryEvent_arg2 {
     /* 0x00 */ s32 unk_00; /* 1 function */
     /* 0x04 */ struct S_initRecordEntryPool_arg1 *unk_04; /* 10 functions */
     /* 0x08 */ struct S_initRecordEntryPool_arg1 *unk_08; /* 7 functions */
-    /* 0x0C */ struct S_func_80111DF8_arg0 *unk_0C; /* 4 functions */
+    /* 0x0C */ struct S_findNearestActiveSlot_arg0 *unk_0C; /* 4 functions */
     /* 0x10 */ s32 unk_10; /* 3 functions; 3 read it as s16 */
     /* 0x14 */ struct S_initRecordEntryPool_arg1 *unk_14; /* 9 functions */
     /* 0x18 */ s32 unk_18; /* 4 functions; 4 read it as s16 */
@@ -953,7 +953,7 @@ typedef struct S_dispatchEntryEvent_arg2 {
     /* 0x52 */ u8 unk_52[0x2];
     /* 0x54 */ struct S_dispatchEntryEvent_arg2_54 *unk_54; /* 3 functions */
     /* 0x58 */ struct S_dispatchEntryEvent_arg2_58 *unk_58; /* 3 functions */
-    /* 0x5C */ struct S_func_8013083C_arg1 *unk_5C; /* 25 functions */
+    /* 0x5C */ struct S_snapCarToGround_arg1 *unk_5C; /* 25 functions */
     /* 0x60 */ struct S_dispatchEntryEvent_arg2_60 *unk_60; /* 1 function */
     /* 0x64 */ s32 unk_64; /* 1 function */
     /* 0x68 */ s16 unk_68; /* 2 functions; 1 read it as s32 */
@@ -1119,9 +1119,9 @@ typedef struct S_dispatchEntryEvent_arg2 {
     /* 0xD98 */ struct S_dispatchEntryEvent_arg2_D98 *unk_D98; /* 4 functions */
     /* 0xD9C */ struct S_dispatchEntryEvent_arg2_D9C *unk_D9C; /* 4 functions */
     /* 0xDA0 */ struct S_dispatchEntryEvent_arg2_DA0 *unk_DA0; /* 2 functions */
-    /* 0xDA4 */ struct S_func_8010B25C_ret *unk_DA4; /* 2 functions */
+    /* 0xDA4 */ struct S_updatePlayerChildren_ret *unk_DA4; /* 2 functions */
     /* 0xDA8 */ u8 unk_DA8[0x4];
-    /* 0xDAC */ struct S_func_8010AB60_arg1 *unk_DAC; /* 11 functions */
+    /* 0xDAC */ struct S_initRaceHudElements_arg1 *unk_DAC; /* 11 functions */
     /* 0xDB0 */ s32 unk_DB0; /* 7 functions */
     /* 0xDB4 */ u8 unk_DB4[0x30];
     /* 0xDE4 */ s32 unk_DE4; /* 1 function */
@@ -1409,11 +1409,11 @@ typedef struct S_initStandingsHeader_arg0 {
     /* 0x130 */ s32 unk_130; /* 3 functions */
     /* 0x134 */ s32 unk_134; /* 3 functions */
     /* 0x138 */ s32 unk_138; /* 3 functions */
-    /* 0x13C */ struct S_func_8011AC18_arg1 *unk_13C; /* 13 functions */
-    /* 0x140 */ struct S_func_8011AC18_arg2 *unk_140; /* 2 functions */
+    /* 0x13C */ struct S_initEntryFromSource_arg1 *unk_13C; /* 13 functions */
+    /* 0x140 */ struct S_initEntryFromSource_arg2 *unk_140; /* 2 functions */
     /* 0x144 */ s32 unk_144; /* 1 function */
     /* 0x148 */ s32 unk_148; /* 1 function */
-    /* 0x14C */ struct S_func_8011F0DC_arg1 *unk_14C; /* 1 function */
+    /* 0x14C */ struct S_updateWheelPoints_arg1 *unk_14C; /* 1 function */
     /* 0x150 */ u8 unk_150[0x8];
     /* 0x158 */ s32 unk_158; /* 2 functions */
     /* 0x15C */ s32 unk_15C; /* 7 functions */
@@ -2023,7 +2023,7 @@ typedef struct S_setupRacerObjectBase_arg0 {
 ```
 
 ```c
-typedef struct S_func_80104E4C_arg1 {
+typedef struct S_attachRacerToOwner_arg1 {
     /* 0x00 */ s32 unk_00; /* 2 functions */
     /* 0x04 */ struct S_initRecordEntryPool_arg1 *unk_04; /* 3 functions */
     /* 0x08 */ struct S_initRecordEntryPool_arg1 *unk_08; /* 1 function */
@@ -2076,7 +2076,7 @@ typedef struct S_func_80104E4C_arg1 {
     /* 0x3A0 */ u8 unk_3A0[0xF14];
     /* 0x12B4 */ s32 unk_12B4; /* 2 functions */
     /* 0x12B8 */ s32 unk_12B8; /* 2 functions */
-} S_func_80104E4C_arg1; /* at least 0x12BC bytes */
+} S_attachRacerToOwner_arg1; /* at least 0x12BC bytes */
 ```
 
 ```c
@@ -2105,9 +2105,9 @@ typedef struct S_D_80039120 {
 ```
 
 ```c
-typedef struct S_func_8013083C_arg1 {
+typedef struct S_snapCarToGround_arg1 {
     /* 0x00 */ u8 unk_00[0x24];
-    /* 0x24 */ struct S_func_8013083C_arg1_24 *unk_24; /* 23 functions */
+    /* 0x24 */ struct S_snapCarToGround_arg1_24 *unk_24; /* 23 functions */
     /* 0x28 */ f32 unk_28; /* 6 functions */
     /* 0x2C */ f32 unk_2C; /* 6 functions */
     /* 0x30 */ f32 unk_30; /* 6 functions */
@@ -2131,7 +2131,7 @@ typedef struct S_func_8013083C_arg1 {
     /* 0xAC */ s32 unk_AC; /* 1 function */
     /* 0xB0 */ u8 unk_B0[0x8];
     /* 0xB8 */ f32 unk_B8; /* 2 functions */
-} S_func_8013083C_arg1; /* at least 0xBC bytes */
+} S_snapCarToGround_arg1; /* at least 0xBC bytes */
 ```
 
 ```c
@@ -2413,7 +2413,7 @@ typedef struct S_doubleObjectBoundingRadius_arg1 {
     /* 0x0C */ struct S_doubleObjectBoundingRadius_arg1 *unk_0C; /* 4 functions */
     /* 0x10 */ s32 unk_10; /* 3 functions */
     /* 0x14 */ s32 unk_14; /* 6 functions */
-    /* 0x18 */ struct S_func_8012C634_ret *unk_18; /* 3 functions */
+    /* 0x18 */ struct S_startChaseCameras_ret *unk_18; /* 3 functions */
     /* 0x1C */ struct S_doubleObjectBoundingRadius_arg1_1C *unk_1C; /* 4 functions */
     /* 0x20 */ f32 unk_20; /* 2 functions; 1 read it as s32 */
     /* 0x24 */ struct S_abortEntriesForOwner_arg0 *unk_24; /* 3 functions; 1 read it as f32 */
@@ -2766,6 +2766,54 @@ typedef struct S_initSoundEntry_arg0 {
 ```
 
 ```c
+typedef struct S_initActorWithTable_arg0 {
+    /* 0x00 */ struct S_initActorWithTable_arg0_0 *unk_00; /* 9 functions */
+    /* 0x04 */ u8 unk_04[0x14];
+    /* 0x18 */ s32 unk_18; /* 2 functions */
+    /* 0x1C */ s32 unk_1C; /* 1 function */
+    /* 0x20 */ s32 unk_20; /* 2 functions */
+    /* 0x24 */ s32 unk_24; /* 1 function */
+    /* 0x28 */ s32 unk_28; /* 1 function */
+    /* 0x2C */ s32 unk_2C; /* 3 functions */
+    /* 0x30 */ s32 unk_30; /* 2 functions */
+    /* 0x34 */ s32 unk_34; /* 2 functions */
+    /* 0x38 */ s32 unk_38; /* 2 functions */
+    /* 0x3C */ s32 unk_3C; /* 1 function */
+    /* 0x40 */ s32 unk_40; /* 1 function */
+    /* 0x44 */ s32 unk_44; /* 1 function */
+    /* 0x48 */ u8 unk_48[0xC];
+    /* 0x54 */ s32 unk_54; /* 2 functions */
+    /* 0x58 */ s32 unk_58; /* 1 function */
+    /* 0x5C */ s32 unk_5C; /* 1 function */
+    /* 0x60 */ s32 unk_60; /* 1 function */
+    /* 0x64 */ s32 unk_64; /* 1 function */
+    /* 0x68 */ u8 unk_68[0x8];
+    /* 0x70 */ s32 unk_70; /* 1 function */
+    /* 0x74 */ u8 unk_74[0x4];
+    /* 0x78 */ s32 unk_78; /* 1 function */
+    /* 0x7C */ s32 unk_7C; /* 1 function */
+    /* 0x80 */ s8 unk_80; /* 1 function */
+    /* 0x81 */ u8 unk_81[0x23];
+    /* 0xA4 */ s32 unk_A4; /* 1 function */
+    /* 0xA8 */ s32 unk_A8; /* 1 function */
+    /* 0xAC */ s32 unk_AC; /* 1 function */
+    /* 0xB0 */ s32 unk_B0; /* 1 function */
+    /* 0xB4 */ s32 unk_B4; /* 1 function */
+    /* 0xB8 */ s32 unk_B8; /* 1 function */
+    /* 0xBC */ s32 unk_BC; /* 1 function */
+    /* 0xC0 */ u8 unk_C0[0xA4];
+    /* 0x164 */ s32 unk_164; /* 1 function */
+    /* 0x168 */ s32 unk_168; /* 1 function */
+    /* 0x16C */ s32 unk_16C; /* 1 function */
+    /* 0x170 */ s32 unk_170; /* 1 function */
+    /* 0x174 */ s32 unk_174; /* 1 function */
+    /* 0x178 */ s32 unk_178; /* 1 function */
+    /* 0x17C */ u8 unk_17C[0x28];
+    /* 0x1A4 */ s32 unk_1A4; /* 1 function */
+} S_initActorWithTable_arg0; /* at least 0x1A8 bytes */
+```
+
+```c
 typedef struct S_runCodeEntryScreen_arg0 {
     /* 0x00 */ s32 unk_00; /* 1 function */
     /* 0x04 */ struct S_runCodeEntryScreen_arg0_4 *unk_04; /* 5 functions */
@@ -3007,19 +3055,19 @@ typedef struct S_buildMeshDisplayList_arg1 {
 ```
 
 ```c
-typedef struct S_func_801084A4_arg0 {
-    /* 0x00 */ struct S_func_801084A4_arg0_0 *unk_00; /* 9 functions */
-    /* 0x04 */ struct S_func_801084A4_arg0_4 *unk_04; /* 2 functions */
-    /* 0x08 */ struct S_func_801084A4_arg0_8 *unk_08; /* 1 function */
+typedef struct S_updateAndDrawSceneObjects_arg0 {
+    /* 0x00 */ struct S_updateAndDrawSceneObjects_arg0_0 *unk_00; /* 9 functions */
+    /* 0x04 */ struct S_updateAndDrawSceneObjects_arg0_4 *unk_04; /* 2 functions */
+    /* 0x08 */ struct S_updateAndDrawSceneObjects_arg0_8 *unk_08; /* 1 function */
     /* 0x0C */ u8 unk_0C[0x8];
-    /* 0x14 */ struct S_func_801084A4_arg0_14 *unk_14; /* 12 functions */
+    /* 0x14 */ struct S_updateAndDrawSceneObjects_arg0_14 *unk_14; /* 12 functions */
     /* 0x18 */ s32 unk_18; /* 2 functions */
     /* 0x1C */ u8 unk_1C[0x4B4];
-    /* 0x4D0 */ struct S_func_801084A4_arg0_4D0 *unk_4D0; /* 1 function */
+    /* 0x4D0 */ struct S_updateAndDrawSceneObjects_arg0_4D0 *unk_4D0; /* 1 function */
     /* 0x4D4 */ s32 unk_4D4; /* 1 function */
     /* 0x4D8 */ u8 unk_4D8[0x1D0];
-    /* 0x6A8 */ struct S_func_801084A4_arg0_6A8 *unk_6A8; /* 1 function */
-    /* 0x6AC */ struct S_func_801084A4_arg0_6AC *unk_6AC; /* 1 function */
+    /* 0x6A8 */ struct S_updateAndDrawSceneObjects_arg0_6A8 *unk_6A8; /* 1 function */
+    /* 0x6AC */ struct S_updateAndDrawSceneObjects_arg0_6AC *unk_6AC; /* 1 function */
     /* 0x6B0 */ s32 unk_6B0; /* 1 function */
     /* 0x6B4 */ s32 unk_6B4; /* 1 function */
     /* 0x6B8 */ s32 unk_6B8; /* 1 function */
@@ -3032,7 +3080,7 @@ typedef struct S_func_801084A4_arg0 {
     /* 0x2884 */ u8 unk_2884[0x21C];
     /* 0x2AA0 */ struct S_func_80110FD0_arg1 *unk_2AA0; /* 2 functions */
     /* 0x2AA4 */ struct S_func_80110FD0_arg1 *unk_2AA4; /* 1 function */
-    /* 0x2AA8 */ struct S_func_801084A4_arg0_2AA8 *unk_2AA8; /* 1 function */
+    /* 0x2AA8 */ struct S_updateAndDrawSceneObjects_arg0_2AA8 *unk_2AA8; /* 1 function */
     /* 0x2AAC */ u8 unk_2AAC[0x854];
     /* 0x3300 */ s32 unk_3300; /* 1 function */
     /* 0x3304 */ s32 unk_3304; /* 1 function */
@@ -3042,7 +3090,7 @@ typedef struct S_func_801084A4_arg0 {
     /* 0x332C */ s32 unk_332C; /* 1 function */
     /* 0x3330 */ u8 unk_3330[0x24];
     /* 0x3354 */ s32 unk_3354; /* 1 function */
-} S_func_801084A4_arg0; /* at least 0x3358 bytes */
+} S_updateAndDrawSceneObjects_arg0; /* at least 0x3358 bytes */
 ```
 
 ```c
@@ -3162,7 +3210,7 @@ typedef struct S___osRunningThread_0 {
 
 ```c
 typedef struct S_func_801204A0_arg1 {
-    /* 0x00 */ struct S_func_80124394_arg1 *unk_00; /* 7 functions */
+    /* 0x00 */ struct S_setupActorView_arg1 *unk_00; /* 7 functions */
     /* 0x04 */ s32 unk_04; /* 3 functions */
     /* 0x08 */ u8 unk_08[0x20];
     /* 0x28 */ s32 unk_28; /* 1 function */
@@ -3230,24 +3278,24 @@ typedef struct S_func_801204A0_arg1 {
     /* 0x1958 */ struct S_func_801204A0_arg1_1958 *unk_1958; /* 1 function */
     /* 0x195C */ struct S_func_801204A0_arg1_195C *unk_195C; /* 1 function */
     /* 0x1960 */ struct S_func_801204A0_arg1_1960 *unk_1960; /* 1 function */
-    /* 0x1964 */ struct S_func_80129080_ret *unk_1964; /* 1 function */
+    /* 0x1964 */ struct S_initSceneRuntime_ret *unk_1964; /* 1 function */
 } S_func_801204A0_arg1; /* at least 0x1968 bytes */
 ```
 
 ```c
-typedef struct S_func_80112D40_arg0 {
+typedef struct S_updateCarTireSmoke_arg0 {
     /* 0x00 */ s32 unk_00; /* 5 functions */
     /* 0x04 */ u8 unk_04[0x38];
     /* 0x3C */ struct S_setRotationFromForwardUp_arg0 *unk_3C; /* 2 functions */
-    /* 0x40 */ struct S_func_80112D40_arg0_40 *unk_40; /* 1 function */
-    /* 0x44 */ struct S_func_80112D40_arg0_44 *unk_44; /* 7 functions */
+    /* 0x40 */ struct S_updateCarTireSmoke_arg0_40 *unk_40; /* 1 function */
+    /* 0x44 */ struct S_updateCarTireSmoke_arg0_44 *unk_44; /* 7 functions */
     /* 0x48 */ struct S_destroyIndexedObject_arg0 *unk_48; /* 2 functions */
     /* 0x4C */ u8 unk_4C[0x16C];
     /* 0x1B8 */ f32 unk_1B8; /* 1 function */
     /* 0x1BC */ f32 unk_1BC; /* 1 function */
     /* 0x1C0 */ u8 unk_1C0[0x30];
-    /* 0x1F0 */ struct S_func_80112D40_arg0_1F0 *unk_1F0; /* 6 functions */
-    /* 0x1F4 */ struct S_func_80112D40_arg0_1F4 *unk_1F4; /* 8 functions */
+    /* 0x1F0 */ struct S_updateCarTireSmoke_arg0_1F0 *unk_1F0; /* 6 functions */
+    /* 0x1F4 */ struct S_updateCarTireSmoke_arg0_1F4 *unk_1F4; /* 8 functions */
     /* 0x1F8 */ struct S_claimFreeEntry_arg0 *unk_1F8; /* 1 function */
     /* 0x1FC */ struct S_initSlotFromSource_arg0 *unk_1FC; /* 1 function */
     /* 0x200 */ s32 unk_200; /* 1 function */
@@ -3261,14 +3309,14 @@ typedef struct S_func_80112D40_arg0 {
     /* 0x214 */ u8 unk_214[0xC];
     /* 0x220 */ s32 unk_220; /* 1 function */
     /* 0x224 */ u8 unk_224[0x24];
-    /* 0x248 */ struct S_func_80112D40_arg0_248 *unk_248; /* 1 function */
+    /* 0x248 */ struct S_updateCarTireSmoke_arg0_248 *unk_248; /* 1 function */
     /* 0x24C */ u8 unk_24C[0x4];
     /* 0x250 */ s32 unk_250; /* 1 function */
     /* 0x254 */ s32 unk_254; /* 1 function */
     /* 0x258 */ u8 unk_258[0x30];
-    /* 0x288 */ struct S_func_80112D40_arg0_288 *unk_288; /* 2 functions */
-    /* 0x28C */ struct S_func_80112D40_arg0_28C *unk_28C; /* 2 functions */
-    /* 0x290 */ struct S_func_80112D40_arg0_290 *unk_290; /* 2 functions */
+    /* 0x288 */ struct S_updateCarTireSmoke_arg0_288 *unk_288; /* 2 functions */
+    /* 0x28C */ struct S_updateCarTireSmoke_arg0_28C *unk_28C; /* 2 functions */
+    /* 0x290 */ struct S_updateCarTireSmoke_arg0_290 *unk_290; /* 2 functions */
     /* 0x294 */ s32 unk_294; /* 4 functions */
     /* 0x298 */ u8 unk_298[0x10];
     /* 0x2A8 */ f32 unk_2A8; /* 1 function */
@@ -3277,7 +3325,7 @@ typedef struct S_func_80112D40_arg0 {
     /* 0x2F8 */ u8 unk_2F8[0x98];
     /* 0x390 */ s32 unk_390; /* 1 function */
     /* 0x394 */ f32 unk_394; /* 2 functions */
-    /* 0x398 */ struct S_func_80112D40_arg0_398 *unk_398; /* 1 function */
+    /* 0x398 */ struct S_updateCarTireSmoke_arg0_398 *unk_398; /* 1 function */
     /* 0x39C */ s32 unk_39C; /* 1 function */
     /* 0x3A0 */ s32 unk_3A0; /* 1 function */
     /* 0x3A4 */ f32 unk_3A4; /* 1 function */
@@ -3288,11 +3336,11 @@ typedef struct S_func_80112D40_arg0 {
     /* 0x3D8 */ s32 unk_3D8; /* 2 functions */
     /* 0x3DC */ s32 unk_3DC; /* 2 functions */
     /* 0x3E0 */ s32 unk_3E0; /* 1 function */
-} S_func_80112D40_arg0; /* at least 0x3E4 bytes */
+} S_updateCarTireSmoke_arg0; /* at least 0x3E4 bytes */
 ```
 
 ```c
-typedef struct S_func_801227D0_arg0 {
+typedef struct S_initBoundElement_arg0 {
     /* 0x00 */ s32 unk_00; /* 5 functions */
     /* 0x04 */ s32 unk_04; /* 2 functions */
     /* 0x08 */ u8 unk_08[0x28];
@@ -3310,15 +3358,15 @@ typedef struct S_func_801227D0_arg0 {
     /* 0x5C */ s32 unk_5C; /* 1 function */
     /* 0x60 */ s32 unk_60; /* 4 functions */
     /* 0x64 */ s8 unk_64; /* 3 functions */
-} S_func_801227D0_arg0; /* at least 0x65 bytes */
+} S_initBoundElement_arg0; /* at least 0x65 bytes */
 ```
 
 ```c
-typedef struct S_func_8011AC18_arg1 {
+typedef struct S_initEntryFromSource_arg1 {
     /* 0x00 */ u8 unk_00[0xC];
     /* 0x0C */ f32 unk_0C; /* 1 function */
     /* 0x10 */ u8 unk_10[0x14];
-    /* 0x24 */ struct S_func_8011AC18_arg1_24 *unk_24; /* 9 functions */
+    /* 0x24 */ struct S_initEntryFromSource_arg1_24 *unk_24; /* 9 functions */
     /* 0x28 */ f32 unk_28; /* 7 functions */
     /* 0x2C */ f32 unk_2C; /* 7 functions */
     /* 0x30 */ f32 unk_30; /* 7 functions */
@@ -3331,7 +3379,7 @@ typedef struct S_func_8011AC18_arg1 {
     /* 0x4C */ s32 unk_4C; /* 3 functions */
     /* 0x50 */ s32 unk_50; /* 3 functions */
     /* 0x54 */ s32 unk_54; /* 3 functions */
-} S_func_8011AC18_arg1; /* at least 0x58 bytes */
+} S_initEntryFromSource_arg1; /* at least 0x58 bytes */
 ```
 
 ```c
@@ -3680,7 +3728,7 @@ typedef struct S_updateTrailSlot_arg1 {
 ```c
 typedef struct S_clipTriangleToLimit_arg0 {
     /* 0x00 */ struct S_clipTriangleToLimit_arg0_0 *unk_00; /* 6 functions */
-    /* 0x04 */ struct S_func_8011947C_arg0 *unk_04; /* 1 function */
+    /* 0x04 */ struct S_sendCarEvent_arg0 *unk_04; /* 1 function */
     /* 0x08 */ struct S_clipTriangleToLimit_arg0_8 *unk_08; /* 4 functions */
     /* 0x0C */ s32 unk_0C; /* 1 function */
     /* 0x10 */ struct S_setTextBuffer_arg0 *unk_10; /* 2 functions */
@@ -4235,15 +4283,15 @@ typedef struct S_updateSelectedEntry_arg0 {
 ```
 
 ```c
-typedef struct S_func_8010AB60_arg1 {
+typedef struct S_initRaceHudElements_arg1 {
     /* 0x00 */ s8 unk_00; /* 5 functions */
     /* 0x01 */ u8 unk_01[0x3];
     /* 0x04 */ s8 unk_04; /* 2 functions */
     /* 0x05 */ u8 unk_05[0x12F];
     /* 0x134 */ f32 unk_134; /* 2 functions */
     /* 0x138 */ u8 unk_138[0x10];
-    /* 0x148 */ struct S_func_8010AB60_arg1_148 *unk_148; /* 2 functions */
-} S_func_8010AB60_arg1; /* at least 0x14C bytes */
+    /* 0x148 */ struct S_initRaceHudElements_arg1_148 *unk_148; /* 2 functions */
+} S_initRaceHudElements_arg1; /* at least 0x14C bytes */
 ```
 
 ```c
@@ -4466,10 +4514,10 @@ typedef struct S_updateCameraController_arg0 {
 ```
 
 ```c
-typedef struct S_func_80102D64_arg0 {
+typedef struct S_initShotFromTemplate_arg0 {
     /* 0x00 */ u8 unk_00[0x4];
     /* 0x04 */ s32 unk_04; /* 2 functions */
-    /* 0x08 */ struct S_func_80102D64_arg1_0 *unk_08; /* 6 functions */
+    /* 0x08 */ struct S_initShotFromTemplate_arg1_0 *unk_08; /* 6 functions */
     /* 0x0C */ s32 unk_0C; /* 1 function */
     /* 0x10 */ f32 unk_10; /* 5 functions */
     /* 0x14 */ f32 unk_14; /* 5 functions */
@@ -4482,21 +4530,21 @@ typedef struct S_func_80102D64_arg0 {
     /* 0x38 */ f32 unk_38; /* 2 functions */
     /* 0x3C */ f32 unk_3C; /* 2 functions */
     /* 0x40 */ f32 unk_40; /* 3 functions */
-    /* 0x44 */ struct S_func_80102DA0_ret *unk_44; /* 1 function */
+    /* 0x44 */ struct S_stepBouncingObject_ret *unk_44; /* 1 function */
     /* 0x48 */ f32 unk_48; /* 3 functions */
     /* 0x4C */ f32 unk_4C; /* 3 functions */
     /* 0x50 */ s32 unk_50; /* 2 functions */
     /* 0x54 */ f32 unk_54; /* 4 functions */
     /* 0x58 */ s32 unk_58; /* 1 function */
     /* 0x5C */ u8 unk_5C[0x40];
-    /* 0x9C */ struct S_func_80102DA0_arg2 *unk_9C; /* 4 functions */
-    /* 0xA0 */ struct S_func_80102DA0_arg2 *unk_A0; /* 4 functions */
+    /* 0x9C */ struct S_stepBouncingObject_arg2 *unk_9C; /* 4 functions */
+    /* 0xA0 */ struct S_stepBouncingObject_arg2 *unk_A0; /* 4 functions */
     /* 0xA4 */ s32 unk_A4; /* 2 functions */
     /* 0xA8 */ u8 unk_A8[0x184];
     /* 0x22C */ s32 unk_22C; /* 1 function */
     /* 0x230 */ u8 unk_230[0xC];
     /* 0x23C */ s32 unk_23C; /* 1 function */
-} S_func_80102D64_arg0; /* at least 0x240 bytes */
+} S_initShotFromTemplate_arg0; /* at least 0x240 bytes */
 ```
 
 ```c
@@ -4567,36 +4615,6 @@ typedef struct S_applySubObjectRect_arg0 {
 ```
 
 ```c
-typedef struct S_func_80121140_arg0 {
-    /* 0x00 */ struct S_func_80121140_arg0_0 *unk_00; /* 7 functions */
-    /* 0x04 */ u8 unk_04[0x14];
-    /* 0x18 */ s32 unk_18; /* 2 functions */
-    /* 0x1C */ s32 unk_1C; /* 1 function */
-    /* 0x20 */ s32 unk_20; /* 2 functions */
-    /* 0x24 */ s32 unk_24; /* 1 function */
-    /* 0x28 */ s32 unk_28; /* 1 function */
-    /* 0x2C */ s32 unk_2C; /* 2 functions */
-    /* 0x30 */ s32 unk_30; /* 1 function */
-    /* 0x34 */ s32 unk_34; /* 1 function */
-    /* 0x38 */ s32 unk_38; /* 1 function */
-    /* 0x3C */ u8 unk_3C[0x1C];
-    /* 0x58 */ s32 unk_58; /* 1 function */
-    /* 0x5C */ s32 unk_5C; /* 1 function */
-    /* 0x60 */ s32 unk_60; /* 1 function */
-    /* 0x64 */ s32 unk_64; /* 1 function */
-    /* 0x68 */ u8 unk_68[0xFC];
-    /* 0x164 */ s32 unk_164; /* 1 function */
-    /* 0x168 */ s32 unk_168; /* 1 function */
-    /* 0x16C */ s32 unk_16C; /* 1 function */
-    /* 0x170 */ s32 unk_170; /* 1 function */
-    /* 0x174 */ s32 unk_174; /* 1 function */
-    /* 0x178 */ s32 unk_178; /* 1 function */
-    /* 0x17C */ u8 unk_17C[0x28];
-    /* 0x1A4 */ s32 unk_1A4; /* 1 function */
-} S_func_80121140_arg0; /* at least 0x1A8 bytes */
-```
-
-```c
 typedef struct S_updateImpactTimers_arg0 {
     /* 0x00 */ struct S_initStandingsHeader_arg0 *unk_00; /* 7 functions */
     /* 0x04 */ struct S_startImpactEffect_arg1 *unk_04; /* 3 functions */
@@ -4618,14 +4636,14 @@ typedef struct S_updateImpactTimers_arg0 {
     /* 0x44 */ s32 unk_44; /* 2 functions */
     /* 0x48 */ s32 unk_48; /* 2 functions */
     /* 0x4C */ s32 unk_4C; /* 2 functions */
-    /* 0x50 */ struct S_func_80130F74_arg0 *unk_50; /* 2 functions */
+    /* 0x50 */ struct S_startPathSegment_arg0 *unk_50; /* 2 functions */
 } S_updateImpactTimers_arg0; /* at least 0x54 bytes */
 ```
 
 ```c
-typedef struct S_func_80102DA0_arg2 {
+typedef struct S_stepBouncingObject_arg2 {
     /* 0x00 */ u8 unk_00[0x5C];
-    /* 0x5C */ struct S_func_80102DA0_arg2_5C *unk_5C; /* 8 functions */
+    /* 0x5C */ struct S_stepBouncingObject_arg2_5C *unk_5C; /* 8 functions */
     /* 0x60 */ u8 unk_60[0x354];
     /* 0x3B4 */ s32 unk_3B4; /* 3 functions */
     /* 0x3B8 */ u8 unk_3B8[0x48];
@@ -4633,7 +4651,7 @@ typedef struct S_func_80102DA0_arg2 {
     /* 0x404 */ f32 unk_404; /* 3 functions */
     /* 0x408 */ f32 unk_408; /* 3 functions */
     /* 0x40C */ u8 unk_40C[0xBC];
-    /* 0x4C8 */ struct S_func_80102DA0_arg2_4C8 *unk_4C8; /* 2 functions */
+    /* 0x4C8 */ struct S_stepBouncingObject_arg2_4C8 *unk_4C8; /* 2 functions */
     /* 0x4CC */ u8 unk_4CC[0x9C];
     /* 0x568 */ s32 unk_568; /* 2 functions */
     /* 0x56C */ s32 unk_56C; /* 2 functions */
@@ -4652,7 +4670,7 @@ typedef struct S_func_80102DA0_arg2 {
     /* 0xD54 */ s32 unk_D54; /* 1 function */
     /* 0xD58 */ u8 unk_D58[0xC];
     /* 0xD64 */ s32 unk_D64; /* 2 functions */
-} S_func_80102DA0_arg2; /* at least 0xD68 bytes */
+} S_stepBouncingObject_arg2; /* at least 0xD68 bytes */
 ```
 
 ```c
@@ -4989,7 +5007,7 @@ typedef struct S_setupVoiceViews_arg0 {
     /* 0x1C */ struct S_releaseSeekersForTarget_arg0 *unk_1C; /* 1 function */
     /* 0x20 */ struct S_setupVoiceViews_arg0_20 *unk_20; /* 3 functions */
     /* 0x24 */ struct S_setupVoiceViews_arg0_24 *unk_24; /* 2 functions */
-    /* 0x28 */ struct S_func_8012F2B4_ret *unk_28; /* 2 functions */
+    /* 0x28 */ struct S_updateMirrorViews_ret *unk_28; /* 2 functions */
     /* 0x2C */ u8 unk_2C[0x14];
     /* 0x40 */ f32 unk_40; /* 1 function */
     /* 0x44 */ f32 unk_44; /* 1 function */
@@ -5977,7 +5995,7 @@ typedef struct S_func_80100890_arg0 {
 ```
 
 ```c
-typedef struct S_func_800FBFD8_arg0 {
+typedef struct S_syncCameraToTarget_arg0 {
     /* 0x00 */ u8 unk_00; /* 1 function */
     /* 0x01 */ u8 unk_01; /* 2 functions */
     /* 0x02 */ u8 unk_02; /* 2 functions */
@@ -6031,7 +6049,7 @@ typedef struct S_func_800FBFD8_arg0 {
     /* 0xC8 */ f32 unk_C8; /* 1 function */
     /* 0xCC */ f32 unk_CC; /* 2 functions */
     /* 0xD0 */ f32 unk_D0; /* 2 functions */
-    /* 0xD4 */ struct S_func_800FBFD8_arg0_D4 *unk_D4; /* 3 functions */
+    /* 0xD4 */ struct S_syncCameraToTarget_arg0_D4 *unk_D4; /* 3 functions */
     /* 0xD8 */ f32 unk_D8; /* 1 function */
     /* 0xDC */ f32 unk_DC; /* 1 function */
     /* 0xE0 */ f32 unk_E0; /* 1 function */
@@ -6059,10 +6077,10 @@ typedef struct S_func_800FBFD8_arg0 {
     /* 0x138 */ f32 unk_138; /* 1 function */
     /* 0x13C */ f32 unk_13C; /* 1 function */
     /* 0x140 */ s32 unk_140; /* 1 function */
-    /* 0x144 */ struct S_func_800FBFD8_arg0_144 *unk_144; /* 1 function */
+    /* 0x144 */ struct S_syncCameraToTarget_arg0_144 *unk_144; /* 1 function */
     /* 0x148 */ struct S_updateCameraTransform_arg0 *unk_148; /* 3 functions */
-    /* 0x14C */ struct S_func_800FBFD8_ret *unk_14C; /* 1 function */
-} S_func_800FBFD8_arg0; /* at least 0x150 bytes */
+    /* 0x14C */ struct S_syncCameraToTarget_ret *unk_14C; /* 1 function */
+} S_syncCameraToTarget_arg0; /* at least 0x150 bytes */
 ```
 
 ```c
@@ -6111,7 +6129,7 @@ typedef struct S_initRacerBaseObject_arg0 {
 ```
 
 ```c
-typedef struct S_func_80121A68_arg0 {
+typedef struct S_updateSpawnState_arg0 {
     /* 0x00 */ u8 unk_00[0x4];
     /* 0x04 */ s32 unk_04; /* 4 functions */
     /* 0x08 */ f32 unk_08; /* 4 functions */
@@ -6122,24 +6140,24 @@ typedef struct S_func_80121A68_arg0 {
     /* 0x1C */ s32 unk_1C; /* 3 functions */
     /* 0x20 */ struct S_sweepSphereHit_arg0 *unk_20; /* 1 function */
     /* 0x24 */ u8 unk_24[0x4];
-    /* 0x28 */ struct S_func_8012687C_arg1 *unk_28; /* 3 functions */
+    /* 0x28 */ struct S_placeObjectOnTrack_arg1 *unk_28; /* 3 functions */
     /* 0x2C */ f32 unk_2C; /* 1 function */
-    /* 0x30 */ struct S_func_80121A68_arg0_30 *unk_30; /* 2 functions */
-    /* 0x34 */ struct S_func_80121A68_arg0_34 *unk_34; /* 2 functions */
+    /* 0x30 */ struct S_updateSpawnState_arg0_30 *unk_30; /* 2 functions */
+    /* 0x34 */ struct S_updateSpawnState_arg0_34 *unk_34; /* 2 functions */
     /* 0x38 */ struct S_releaseSeekersForTarget_arg0 *unk_38; /* 2 functions */
     /* 0x3C */ struct S_buildRotationFromDirUp_arg0 *unk_3C; /* 2 functions */
-    /* 0x40 */ struct S_func_80121A68_arg0_40 *unk_40; /* 2 functions */
-    /* 0x44 */ struct S_func_80121A68_arg0_44 *unk_44; /* 2 functions */
+    /* 0x40 */ struct S_updateSpawnState_arg0_40 *unk_40; /* 2 functions */
+    /* 0x44 */ struct S_updateSpawnState_arg0_44 *unk_44; /* 2 functions */
     /* 0x48 */ u8 unk_48[0x10];
-    /* 0x58 */ struct S_func_80121A68_arg0_58 *unk_58; /* 1 function */
+    /* 0x58 */ struct S_updateSpawnState_arg0_58 *unk_58; /* 1 function */
     /* 0x5C */ s32 unk_5C; /* 1 function */
-    /* 0x60 */ struct S_func_80121A68_arg0_60 *unk_60; /* 1 function */
-    /* 0x64 */ struct S_func_80121A68_arg0_64 *unk_64; /* 1 function */
+    /* 0x60 */ struct S_updateSpawnState_arg0_60 *unk_60; /* 1 function */
+    /* 0x64 */ struct S_updateSpawnState_arg0_64 *unk_64; /* 1 function */
     /* 0x68 */ u8 unk_68[0x8];
-    /* 0x70 */ struct S_func_80121A68_arg0_70 *unk_70; /* 1 function */
+    /* 0x70 */ struct S_updateSpawnState_arg0_70 *unk_70; /* 1 function */
     /* 0x74 */ u8 unk_74[0x4];
     /* 0x78 */ struct S_dispatchEntryEvent_arg2 *unk_78; /* 1 function */
-    /* 0x7C */ struct S_func_80121A68_arg0_7C *unk_7C; /* 1 function */
+    /* 0x7C */ struct S_updateSpawnState_arg0_7C *unk_7C; /* 1 function */
     /* 0x80 */ u8 unk_80; /* 1 function */
     /* 0x81 */ u8 unk_81[0x5F];
     /* 0xE0 */ s32 unk_E0; /* 1 function */
@@ -6153,7 +6171,7 @@ typedef struct S_func_80121A68_arg0 {
     /* 0x188 */ f32 unk_188; /* 1 function */
     /* 0x18C */ u8 unk_18C[0x18];
     /* 0x1A4 */ s32 unk_1A4; /* 1 function */
-} S_func_80121A68_arg0; /* at least 0x1A8 bytes */
+} S_updateSpawnState_arg0; /* at least 0x1A8 bytes */
 ```
 
 ```c
@@ -6315,10 +6333,10 @@ typedef struct S_applyTargetBindings_arg2 {
 ```
 
 ```c
-typedef struct S_func_80103958_arg0 {
+typedef struct S_updateFlyingEffect_arg0 {
     /* 0x00 */ u8 unk_00[0x4];
     /* 0x04 */ s32 unk_04; /* 2 functions */
-    /* 0x08 */ struct S_func_80103958_arg0_8 *unk_08; /* 3 functions */
+    /* 0x08 */ struct S_updateFlyingEffect_arg0_8 *unk_08; /* 3 functions */
     /* 0x0C */ s32 unk_0C; /* 2 functions */
     /* 0x10 */ f32 unk_10; /* 1 function */
     /* 0x14 */ f32 unk_14; /* 1 function */
@@ -6336,9 +6354,9 @@ typedef struct S_func_80103958_arg0 {
     /* 0x60 */ f32 unk_60; /* 2 functions */
     /* 0x64 */ f32 unk_64; /* 2 functions */
     /* 0x68 */ u8 unk_68[0x34];
-    /* 0x9C */ struct S_func_80103958_arg0_9C *unk_9C; /* 3 functions */
+    /* 0x9C */ struct S_updateFlyingEffect_arg0_9C *unk_9C; /* 3 functions */
     /* 0xA0 */ u8 unk_A0[0x4];
-    /* 0xA4 */ struct S_func_80103958_arg0_A4 *unk_A4; /* 1 function */
+    /* 0xA4 */ struct S_updateFlyingEffect_arg0_A4 *unk_A4; /* 1 function */
     /* 0xA8 */ u8 unk_A8[0x178];
     /* 0x220 */ f32 unk_220; /* 3 functions */
     /* 0x224 */ f32 unk_224; /* 1 function */
@@ -6348,7 +6366,7 @@ typedef struct S_func_80103958_arg0 {
     /* 0x234 */ f32 unk_234; /* 1 function */
     /* 0x238 */ f32 unk_238; /* 1 function */
     /* 0x23C */ s32 unk_23C; /* 3 functions */
-} S_func_80103958_arg0; /* at least 0x240 bytes */
+} S_updateFlyingEffect_arg0; /* at least 0x240 bytes */
 ```
 
 ```c
@@ -6991,7 +7009,7 @@ typedef struct S_initCountedBasicObject_arg0 {
 ```c
 typedef struct S_updateObjectByState_arg0 {
     /* 0x00 */ u8 unk_00[0xC];
-    /* 0x0C */ struct S_func_80111B80_arg0 *unk_0C; /* 1 function */
+    /* 0x0C */ struct S_computeRaceLead_arg0 *unk_0C; /* 1 function */
     /* 0x10 */ u8 unk_10[0x10];
     /* 0x20 */ s32 unk_20; /* 1 function */
     /* 0x24 */ u8 unk_24[0xCBC];
@@ -7143,22 +7161,6 @@ typedef struct S_initClearedLinkedObject_arg0 {
 ```
 
 ```c
-typedef struct S_initActorWithTable_arg0 {
-    /* 0x00 */ struct S_initActorWithTable_arg0_0 *unk_00; /* 2 functions */
-    /* 0x04 */ u8 unk_04[0x50];
-    /* 0x54 */ s32 unk_54; /* 2 functions */
-    /* 0x58 */ u8 unk_58[0x4C];
-    /* 0xA4 */ s32 unk_A4; /* 1 function */
-    /* 0xA8 */ s32 unk_A8; /* 1 function */
-    /* 0xAC */ s32 unk_AC; /* 1 function */
-    /* 0xB0 */ s32 unk_B0; /* 1 function */
-    /* 0xB4 */ s32 unk_B4; /* 1 function */
-    /* 0xB8 */ s32 unk_B8; /* 1 function */
-    /* 0xBC */ s32 unk_BC; /* 1 function */
-} S_initActorWithTable_arg0; /* at least 0xC0 bytes */
-```
-
-```c
 typedef struct S_D_8003C558 {
     /* 0x00 */ u8 unk_00[0x10];
     /* 0x10 */ s16 unk_10; /* 1 function */
@@ -7275,7 +7277,7 @@ typedef struct S_initStateEntryObject_arg0 {
 ```
 
 ```c
-typedef struct S_func_80115E78_arg0 {
+typedef struct S_awardFinishPoints_arg0 {
     /* 0x00 */ s32 unk_00; /* 1 function */
     /* 0x04 */ u8 unk_04[0x4];
     /* 0x08 */ s32 unk_08; /* 1 function */
@@ -7286,7 +7288,7 @@ typedef struct S_func_80115E78_arg0 {
     /* 0x2C */ u8 unk_2C[0x14];
     /* 0x40 */ s32 unk_40; /* 1 function */
     /* 0x44 */ s32 unk_44; /* 2 functions */
-} S_func_80115E78_arg0; /* at least 0x48 bytes */
+} S_awardFinishPoints_arg0; /* at least 0x48 bytes */
 ```
 
 ```c
@@ -7450,13 +7452,13 @@ typedef struct S_handleListSelect_arg0 {
 ```
 
 ```c
-typedef struct S_func_8011947C_arg0 {
+typedef struct S_sendCarEvent_arg0 {
     /* 0x00 */ s32 unk_00; /* 4 functions */
     /* 0x04 */ s32 unk_04; /* 1 function */
     /* 0x08 */ s32 unk_08; /* 1 function */
     /* 0x0C */ s32 unk_0C; /* 1 function */
     /* 0x10 */ s32 unk_10; /* 1 function */
-} S_func_8011947C_arg0; /* at least 0x14 bytes */
+} S_sendCarEvent_arg0; /* at least 0x14 bytes */
 ```
 
 ```c
@@ -7665,9 +7667,9 @@ typedef struct S_initImgFileObject_arg0 {
 ```
 
 ```c
-typedef struct S_func_8012B458_arg0 {
+typedef struct S_updateSceneEffects_arg0 {
     /* 0x00 */ u8 unk_00[0x28];
-    /* 0x28 */ struct S_func_80128120_arg0 *unk_28; /* 2 functions */
+    /* 0x28 */ struct S_updateFlashEffect_arg0 *unk_28; /* 2 functions */
     /* 0x2C */ struct S_initEntitySubObject_arg0 *unk_2C; /* 2 functions */
     /* 0x30 */ u8 unk_30[0x4];
     /* 0x34 */ s32 unk_34; /* 2 functions */
@@ -7675,37 +7677,37 @@ typedef struct S_func_8012B458_arg0 {
     /* 0x3C */ u8 unk_3C[0x24];
     /* 0x60 */ s32 unk_60; /* 1 function */
     /* 0x64 */ u8 unk_64[0x10];
-    /* 0x74 */ struct S_func_8012B458_arg0_74 *unk_74; /* 1 function */
-    /* 0x78 */ struct S_func_8012B458_arg0_1880 *unk_78; /* 1 function */
-    /* 0x7C */ struct S_func_8012B458_arg0_1880 *unk_7C; /* 1 function */
-    /* 0x80 */ struct S_func_8012B458_arg0_1880 *unk_80; /* 1 function */
-    /* 0x84 */ struct S_func_8012B458_arg0_1880 *unk_84; /* 1 function */
-    /* 0x88 */ struct S_func_8012B458_arg0_1880 *unk_88; /* 1 function */
-    /* 0x8C */ struct S_func_8012B458_arg0_1880 *unk_8C; /* 1 function */
-    /* 0x90 */ struct S_func_8012B458_arg0_1880 *unk_90; /* 1 function */
-    /* 0x94 */ struct S_func_8012B458_arg0_1880 *unk_94; /* 1 function */
-    /* 0x98 */ struct S_func_8012B458_arg0_1880 *unk_98; /* 1 function */
-    /* 0x9C */ struct S_func_8012B458_arg0_1880 *unk_9C; /* 1 function */
-    /* 0xA0 */ struct S_func_8012B458_arg0_1880 *unk_A0; /* 1 function */
+    /* 0x74 */ struct S_updateSceneEffects_arg0_74 *unk_74; /* 1 function */
+    /* 0x78 */ struct S_updateSceneEffects_arg0_1880 *unk_78; /* 1 function */
+    /* 0x7C */ struct S_updateSceneEffects_arg0_1880 *unk_7C; /* 1 function */
+    /* 0x80 */ struct S_updateSceneEffects_arg0_1880 *unk_80; /* 1 function */
+    /* 0x84 */ struct S_updateSceneEffects_arg0_1880 *unk_84; /* 1 function */
+    /* 0x88 */ struct S_updateSceneEffects_arg0_1880 *unk_88; /* 1 function */
+    /* 0x8C */ struct S_updateSceneEffects_arg0_1880 *unk_8C; /* 1 function */
+    /* 0x90 */ struct S_updateSceneEffects_arg0_1880 *unk_90; /* 1 function */
+    /* 0x94 */ struct S_updateSceneEffects_arg0_1880 *unk_94; /* 1 function */
+    /* 0x98 */ struct S_updateSceneEffects_arg0_1880 *unk_98; /* 1 function */
+    /* 0x9C */ struct S_updateSceneEffects_arg0_1880 *unk_9C; /* 1 function */
+    /* 0xA0 */ struct S_updateSceneEffects_arg0_1880 *unk_A0; /* 1 function */
     /* 0xA4 */ u8 unk_A4[0x17DC];
-    /* 0x1880 */ struct S_func_8012B458_arg0_1880 *unk_1880; /* 3 functions */
+    /* 0x1880 */ struct S_updateSceneEffects_arg0_1880 *unk_1880; /* 3 functions */
     /* 0x1884 */ u8 unk_1884[0xB8];
     /* 0x193C */ struct S_destroyTween_arg0 *unk_193C; /* 2 functions */
     /* 0x1940 */ struct S_destroyTween_arg0 *unk_1940; /* 2 functions */
     /* 0x1944 */ struct S_destroyTween_arg0 *unk_1944; /* 1 function */
     /* 0x1948 */ struct S_destroyTween_arg0 *unk_1948; /* 1 function */
     /* 0x194C */ u8 unk_194C[0xC];
-    /* 0x1958 */ struct S_func_8012D04C_arg1 *unk_1958; /* 1 function */
-    /* 0x195C */ struct S_func_8012D04C_arg1 *unk_195C; /* 1 function */
-    /* 0x1960 */ struct S_func_8012D04C_arg1 *unk_1960; /* 1 function */
-    /* 0x1964 */ struct S_func_8012D04C_arg1 *unk_1964; /* 1 function */
-    /* 0x1968 */ struct S_func_8012B458_arg0_1968 *unk_1968; /* 1 function */
-    /* 0x196C */ struct S_func_8012B458_arg0_196C *unk_196C; /* 1 function */
-    /* 0x1970 */ struct S_func_8012B458_arg0_1970 *unk_1970; /* 1 function */
-    /* 0x1974 */ struct S_func_8012B458_arg0_1974 *unk_1974; /* 1 function */
+    /* 0x1958 */ struct S_trackNearestNode_arg1 *unk_1958; /* 1 function */
+    /* 0x195C */ struct S_trackNearestNode_arg1 *unk_195C; /* 1 function */
+    /* 0x1960 */ struct S_trackNearestNode_arg1 *unk_1960; /* 1 function */
+    /* 0x1964 */ struct S_trackNearestNode_arg1 *unk_1964; /* 1 function */
+    /* 0x1968 */ struct S_updateSceneEffects_arg0_1968 *unk_1968; /* 1 function */
+    /* 0x196C */ struct S_updateSceneEffects_arg0_196C *unk_196C; /* 1 function */
+    /* 0x1970 */ struct S_updateSceneEffects_arg0_1970 *unk_1970; /* 1 function */
+    /* 0x1974 */ struct S_updateSceneEffects_arg0_1974 *unk_1974; /* 1 function */
     /* 0x1978 */ u8 unk_1978[0x24];
     /* 0x199C */ f32 unk_199C; /* 1 function */
-} S_func_8012B458_arg0; /* at least 0x19A0 bytes */
+} S_updateSceneEffects_arg0; /* at least 0x19A0 bytes */
 ```
 
 ```c
@@ -8140,7 +8142,7 @@ typedef struct S_beginPanelTransition_arg0 {
 ```
 
 ```c
-typedef struct S_func_801105BC_arg0 {
+typedef struct S_updateBestSplitTimes_arg0 {
     /* 0x00 */ u8 unk_00[0x140];
     /* 0x140 */ struct S_dispatchEntryEvent_arg2 *unk_140; /* 3 functions */
     /* 0x144 */ s32 unk_144; /* 3 functions */
@@ -8162,7 +8164,7 @@ typedef struct S_func_801105BC_arg0 {
     /* 0x22C */ s32 unk_22C; /* 1 function */
     /* 0x230 */ u8 unk_230[0x6C];
     /* 0x29C */ u8 unk_29C; /* 1 function */
-} S_func_801105BC_arg0; /* at least 0x29D bytes */
+} S_updateBestSplitTimes_arg0; /* at least 0x29D bytes */
 ```
 
 ```c
@@ -8548,8 +8550,8 @@ typedef struct S_validateCodeEntry_arg0 {
 ```
 
 ```c
-typedef struct S_func_80102D64_arg1 {
-    /* 0x00 */ struct S_func_80102D64_arg1_0 *unk_00; /* 1 function */
+typedef struct S_initShotFromTemplate_arg1 {
+    /* 0x00 */ struct S_initShotFromTemplate_arg1_0 *unk_00; /* 1 function */
     /* 0x04 */ s32 unk_04; /* 1 function */
     /* 0x08 */ f32 unk_08; /* 1 function */
     /* 0x0C */ s32 unk_0C; /* 3 functions */
@@ -8559,7 +8561,7 @@ typedef struct S_func_80102D64_arg1 {
     /* 0x1C */ f32 unk_1C; /* 3 functions */
     /* 0x20 */ s32 unk_20; /* 1 function */
     /* 0x24 */ f32 unk_24; /* 1 function */
-} S_func_80102D64_arg1; /* at least 0x28 bytes */
+} S_initShotFromTemplate_arg1; /* at least 0x28 bytes */
 ```
 
 ```c
@@ -9558,7 +9560,7 @@ typedef struct S_func_801200AC_arg1 {
 ```
 
 ```c
-typedef struct S_func_80130F74_arg0 {
+typedef struct S_startPathSegment_arg0 {
     /* 0x00 */ s32 unk_00; /* 3 functions */
     /* 0x04 */ s32 unk_04; /* 3 functions */
     /* 0x08 */ s32 unk_08; /* 3 functions */
@@ -9586,7 +9588,7 @@ typedef struct S_func_80130F74_arg0 {
     /* 0x60 */ s32 unk_60; /* 1 function */
     /* 0x64 */ u8 unk_64[0x10];
     /* 0x74 */ s32 unk_74; /* 1 function */
-} S_func_80130F74_arg0; /* at least 0x78 bytes */
+} S_startPathSegment_arg0; /* at least 0x78 bytes */
 ```
 
 ```c
@@ -9963,18 +9965,18 @@ typedef struct S_buildRotationFromDirUp_arg0 {
 ```
 
 ```c
-typedef struct S_func_80128F00_arg0 {
+typedef struct S_loadObjectFromRecords_arg0 {
     /* 0x00 */ u8 unk_00[0x4];
     /* 0x04 */ s32 unk_04; /* 1 function */
     /* 0x08 */ u8 unk_08[0x20];
-    /* 0x28 */ struct S_func_801227D0_arg0 *unk_28; /* 1 function */
+    /* 0x28 */ struct S_initBoundElement_arg0 *unk_28; /* 1 function */
     /* 0x2C */ u8 unk_2C[0x8];
     /* 0x34 */ s32 unk_34; /* 1 function */
     /* 0x38 */ u8 unk_38[0x4];
     /* 0x3C */ s32 unk_3C; /* 1 function */
     /* 0x40 */ u8 unk_40[0x18];
     /* 0x58 */ s32 unk_58; /* 1 function */
-    /* 0x5C */ struct S_func_80128F00_arg0_5C *unk_5C; /* 1 function */
+    /* 0x5C */ struct S_loadObjectFromRecords_arg0_5C *unk_5C; /* 1 function */
     /* 0x60 */ u8 unk_60[0x1908];
     /* 0x1968 */ s32 unk_1968; /* 1 function */
     /* 0x196C */ s32 unk_196C; /* 1 function */
@@ -9987,7 +9989,7 @@ typedef struct S_func_80128F00_arg0 {
     /* 0x198C */ s32 unk_198C; /* 2 functions */
     /* 0x1990 */ s32 unk_1990; /* 2 functions */
     /* 0x1994 */ s32 unk_1994; /* 2 functions */
-} S_func_80128F00_arg0; /* at least 0x1998 bytes */
+} S_loadObjectFromRecords_arg0; /* at least 0x1998 bytes */
 ```
 
 ```c
@@ -10984,7 +10986,7 @@ typedef struct S_dispatchEntryEvents_arg3 {
     /* 0x00 */ u8 unk_00[0x5C];
     /* 0x5C */ struct S_dispatchEntryEvents_arg3_5C *unk_5C; /* 1 function */
     /* 0x60 */ u8 unk_60[0xC64];
-    /* 0xCC4 */ struct S_func_8010DFF8_arg1 *unk_CC4; /* 1 function */
+    /* 0xCC4 */ struct S_updateContactTracking_arg1 *unk_CC4; /* 1 function */
     /* 0xCC8 */ s32 unk_CC8; /* 1 function */
     /* 0xCCC */ u8 unk_CCC[0x14];
     /* 0xCE0 */ u8 unk_CE0; /* 1 function */
@@ -10995,4 +10997,17 @@ typedef struct S_dispatchEntryEvents_arg3 {
     /* 0xD08 */ u8 unk_D08[0x8];
     /* 0xD10 */ s32 unk_D10; /* 1 function */
 } S_dispatchEntryEvents_arg3; /* at least 0xD14 bytes */
+```
+
+```c
+typedef struct S_findDirFolder_arg0 {
+    /* 0x00 */ u8 unk_00[0xC];
+    /* 0x0C */ u8 unk_0C; /* 3 functions */
+    /* 0x0D */ u8 unk_0D[0x3];
+    /* 0x10 */ s32 unk_10; /* 1 function */
+    /* 0x14 */ s32 unk_14; /* 2 functions */
+    /* 0x18 */ struct S_findDirFolder_arg0_18 *unk_18; /* 2 functions */
+    /* 0x1C */ s32 unk_1C; /* 2 functions */
+    /* 0x20 */ struct S_initGolDirEntry_arg0 *unk_20; /* 2 functions */
+} S_findDirFolder_arg0; /* at least 0x24 bytes */
 ```
