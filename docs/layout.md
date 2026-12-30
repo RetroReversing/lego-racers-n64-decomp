@@ -87,7 +87,7 @@ The parts of the game file that hold code, and where each is loaded in memory. S
 | `code_800FFA68` | `0x000B5E28` | `0x800FFA68` | 276 bytes | `inferred_slot_857C0` | 1: [func\_800FFA68](../progress/src/func_800FFA68.c "[[func_800FFA68]]") | 1 |
 | `code_800FFB7C` | `0x000B5F3C` | `0x800FFB7C` | 64 bytes | `inferred_slot_857C0` | 1: [func\_800FFB7C](../progress/src/func_800FFB7C.c "[[func_800FFB7C]]") | 1 |
 | `code_800FFBBC` | `0x000B5F7C` | `0x800FFBBC` | 264 bytes | `inferred_slot_857C0` | 1: [func\_800FFBBC](../progress/src/func_800FFBBC.c "[[func_800FFBBC]]") | 1 |
-| `code_800FFCC4` | `0x000B6084` | `0x800FFCC4` | 372 bytes | `inferred_slot_857C0` | 1: [func\_800FFCC4](../progress/src/func_800FFCC4.c "[[func_800FFCC4]]") | 1 |
+| `code_800FFCC4` | `0x000B6084` | `0x800FFCC4` | 372 bytes | `inferred_slot_857C0` | 1: `func_800FFCC4` | 1 |
 | `code_800FFE38` | `0x000B61F8` | `0x800FFE38` | 96 bytes | `inferred_slot_857C0` | 1: [func\_800FFE38](../progress/src/func_800FFE38.c "[[func_800FFE38]]") | 1 |
 | `code_800FFE98` | `0x000B6258` | `0x800FFE98` | 156 bytes | `inferred_slot_857C0` | 1: [func\_800FFE98](../progress/src/func_800FFE98.c "[[func_800FFE98]]") | 1 |
 | `code_800FFF34` | `0x000B62F4` | `0x800FFF34` | 776 bytes | `inferred_slot_857C0` | 1: `func_800FFF34` | 1 |
@@ -427,10 +427,10 @@ The parts of the game file that hold code, and where each is loaded in memory. S
 | `code_8011121C` | `0x000C75DC` | `0x8011121C` | 432 bytes | `inferred_slot_857C0` | 1: `func_8011121C` | 1 |
 | `code_801113CC` | `0x000C778C` | `0x801113CC` | 504 bytes | `inferred_slot_857C0` | 1: `func_801113CC` | 1 |
 | `code_801115C4` | `0x000C7984` | `0x801115C4` | 508 bytes | `inferred_slot_857C0` | 1: `func_801115C4` | 1 |
-| `code_801117C0` | `0x000C7B80` | `0x801117C0` | 360 bytes | `inferred_slot_857C0` | 1: [func\_801117C0](../progress/src/func_801117C0.c "[[func_801117C0]]") | 1 |
+| `code_801117C0` | `0x000C7B80` | `0x801117C0` | 360 bytes | `inferred_slot_857C0` | 1: `func_801117C0` | 1 |
 | `code_80111928` | `0x000C7CE8` | `0x80111928` | 160 bytes | `inferred_slot_857C0` | 1: [func\_80111928](../progress/src/func_80111928.c "[[func_80111928]]") | 1 |
 | `code_801119C8` | `0x000C7D88` | `0x801119C8` | 716 bytes | `inferred_slot_857C0` | 2: [func\_801119C8](../progress/src/func_801119C8.c "[[func_801119C8]]"), `func_80111B80` | 2 |
-| `code_80111C94` | `0x000C8054` | `0x80111C94` | 356 bytes | `inferred_slot_857C0` | 1: [func\_80111C94](../progress/src/func_80111C94.c "[[func_80111C94]]") | 1 |
+| `code_80111C94` | `0x000C8054` | `0x80111C94` | 356 bytes | `inferred_slot_857C0` | 1: `func_80111C94` | 1 |
 | `code_80111DF8` | `0x000C81B8` | `0x80111DF8` | 252 bytes | `inferred_slot_857C0` | 1: [func\_80111DF8](../progress/src/func_80111DF8.c "[[func_80111DF8]]") | 1 |
 | `code_80111EF4` | `0x000C82B4` | `0x80111EF4` | 60 bytes | `inferred_slot_857C0` | 1: [func\_80111EF4](../progress/src/func_80111EF4.c "[[func_80111EF4]]") | 1 |
 | `code_80111F30` | `0x000C82F0` | `0x80111F30` | 12 bytes | `inferred_slot_857C0` | 1: [func\_80111F30](../progress/src/func_80111F30.c "[[func_80111F30]]") | 1 |
