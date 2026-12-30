@@ -417,7 +417,7 @@ The parts of the game file that hold code, and where each is loaded in memory. S
 | `code_8010FB54` | `0x000C5F14` | `0x8010FB54` | 1,888 bytes | `inferred_slot_857C0` | 1: [func\_8010FB54](../progress/src/func_8010FB54.c "[[func_8010FB54]]") | 1 |
 | `code_801102B4` | `0x000C6674` | `0x801102B4` | 648 bytes | `inferred_slot_857C0` | 1: `func_801102B4` | 1 |
 | `code_8011053C` | `0x000C68FC` | `0x8011053C` | 128 bytes | `inferred_slot_857C0` | 1: [func\_8011053C](../progress/src/func_8011053C.c "[[func_8011053C]]") | 1 |
-| `code_801105BC` | `0x000C697C` | `0x801105BC` | 316 bytes | `inferred_slot_857C0` | 1: [func\_801105BC](../progress/src/func_801105BC.c "[[func_801105BC]]") | 1 |
+| `code_801105BC` | `0x000C697C` | `0x801105BC` | 316 bytes | `inferred_slot_857C0` | 1: `func_801105BC` | 1 |
 | `code_801106F8` | `0x000C6AB8` | `0x801106F8` | 112 bytes | `inferred_slot_857C0` | 1: [func\_801106F8](../progress/src/func_801106F8.c "[[func_801106F8]]") | 1 |
 | `code_80110768` | `0x000C6B28` | `0x80110768` | 484 bytes | `inferred_slot_857C0` | 1: `func_80110768` | 1 |
 | `code_8011094C` | `0x000C6D0C` | `0x8011094C` | 1,668 bytes | `inferred_slot_857C0` | 1: [func\_8011094C](../progress/src/func_8011094C.c "[[func_8011094C]]") | 1 |
