@@ -733,7 +733,7 @@ Guessed from the loads and stores the game makes through pointers. Fields read i
 | `S_initRecordBase_arg0` | 7 | 32 bytes | 0 | 3: [initRecordBase](../progress/src/initRecordBase.c "[[initRecordBase]]"), [destroyEmbeddedObjectB](../progress/src/destroyEmbeddedObjectB.c "[[destroyEmbeddedObjectB]]"), [clearRecordFields](../progress/src/clearRecordFields.c "[[clearRecordFields]]") |
 | `S_releaseDerivedEntry_arg0` | 7 | 40 bytes | 0 | 3: [releaseDerivedEntry](../progress/src/releaseDerivedEntry.c "[[releaseDerivedEntry]]"), [loadObjectRefs](../progress/src/loadObjectRefs.c "[[loadObjectRefs]]"), [releasePieceObject](../progress/src/releasePieceObject.c "[[releasePieceObject]]") |
 | `S_releaseBoundEntry_arg0` | 7 | 32 bytes | 0 | 3: [releaseBoundEntry](../progress/src/releaseBoundEntry.c "[[releaseBoundEntry]]"), [setupEntry](../progress/src/setupEntry.c "[[setupEntry]]"), [unbindEntry](../progress/src/unbindEntry.c "[[unbindEntry]]") |
-| `S_dispatchEntryEvents_arg3` | 7 | 3,348 bytes | 0 | 3: [routeEventToChildren](../progress/src/routeEventToChildren.c "[[routeEventToChildren]]"), [func\_800FFBBC](../progress/src/func_800FFBBC.c "[[func_800FFBBC]]"), [func\_8010DFF8](../progress/src/func_8010DFF8.c "[[func_8010DFF8]]") |
+| `S_dispatchEntryEvents_arg3` | 7 | 3,348 bytes | 0 | 3: [routeEventToChildren](../progress/src/routeEventToChildren.c "[[routeEventToChildren]]"), `func_800FFBBC`, [func\_8010DFF8](../progress/src/func_8010DFF8.c "[[func_8010DFF8]]") |
 
 The 400 most used of 3,203 layouts.
 
