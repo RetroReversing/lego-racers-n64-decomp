@@ -26,7 +26,7 @@ The parts of the game file that hold code, and where each is loaded in memory. S
 | `code_800FB6C8` | `0x000B1A88` | `0x800FB6C8` | 1,004 bytes | `inferred_slot_857C0` | 1: [drawNamedPanel](../progress/src/drawNamedPanel.c "[[drawNamedPanel]]") | 1 |
 | `code_800FBAB4` | `0x000B1E74` | `0x800FBAB4` | 452 bytes | `inferred_slot_857C0` | 1: [drawPanelQuad](../progress/src/drawPanelQuad.c "[[drawPanelQuad]]") | 1 |
 | `code_800FBC78` | `0x000B2038` | `0x800FBC78` | 236 bytes | `inferred_slot_857C0` | 1: [handlePanelCursorEvent](../progress/src/handlePanelCursorEvent.c "[[handlePanelCursorEvent]]") | 1 |
-| `code_800FBD64` | `0x000B2124` | `0x800FBD64` | 80 bytes | `inferred_slot_857C0` | 1: [func\_800FBD64](../progress/src/func_800FBD64.c "[[func_800FBD64]]") | 1 |
+| `code_800FBD64` | `0x000B2124` | `0x800FBD64` | 80 bytes | `inferred_slot_857C0` | 1: `func_800FBD64` | 1 |
 | `code_800FBDC0` | `0x000B2180` | `0x800FBDC0` | 320 bytes | `inferred_slot_857C0` | 1: [buildBasisFromForward](../progress/src/buildBasisFromForward.c "[[buildBasisFromForward]]") | 1 |
 | `code_800FBF00` | `0x000B22C0` | `0x800FBF00` | 40 bytes | `inferred_slot_857C0` | 1: [func\_800FBF00](../progress/src/func_800FBF00.c "[[func_800FBF00]]") | 1 |
 | `code_800FBF28` | `0x000B22E8` | `0x800FBF28` | 40 bytes | `inferred_slot_857C0` | 1: [func\_800FBF28](../progress/src/func_800FBF28.c "[[func_800FBF28]]") | 1 |
@@ -70,7 +70,7 @@ The parts of the game file that hold code, and where each is loaded in memory. S
 | `code_800FE4CC` | `0x000B488C` | `0x800FE4CC` | 92 bytes | `inferred_slot_857C0` | 1: `func_800FE4CC` | 1 |
 | `code_800FE528` | `0x000B48E8` | `0x800FE528` | 64 bytes | `inferred_slot_857C0` | 1: `func_800FE528` | 1 |
 | `code_800FE568` | `0x000B4928` | `0x800FE568` | 140 bytes | `inferred_slot_857C0` | 1: `func_800FE568` | 1 |
-| `code_800FE5F4` | `0x000B49B4` | `0x800FE5F4` | 80 bytes | `inferred_slot_857C0` | 1: [func\_800FE5F4](../progress/src/func_800FE5F4.c "[[func_800FE5F4]]") | 1 |
+| `code_800FE5F4` | `0x000B49B4` | `0x800FE5F4` | 80 bytes | `inferred_slot_857C0` | 1: `func_800FE5F4` | 1 |
 | `code_800FE644` | `0x000B4A04` | `0x800FE644` | 60 bytes | `inferred_slot_857C0` | 1: [func\_800FE644](../progress/src/func_800FE644.c "[[func_800FE644]]") | 1 |
 | `code_800FE680` | `0x000B4A40` | `0x800FE680` | 40 bytes | `inferred_slot_857C0` | 1: [func\_800FE680](../progress/src/func_800FE680.c "[[func_800FE680]]") | 1 |
 | `code_800FE6A8` | `0x000B4A68` | `0x800FE6A8` | 224 bytes | `inferred_slot_857C0` | 1: [setupCarTimedAction](../progress/src/setupCarTimedAction.c "[[setupCarTimedAction]]") | 1 |
@@ -121,7 +121,7 @@ The parts of the game file that hold code, and where each is loaded in memory. S
 | `code_80101308` | `0x000B76C8` | `0x80101308` | 12 bytes | `inferred_slot_857C0` | 1: [func\_80101308](../progress/src/func_80101308.c "[[func_80101308]]") | 1 |
 | `code_80101314` | `0x000B76D4` | `0x80101314` | 28 bytes | `inferred_slot_857C0` | 1: [func\_80101314](../progress/src/func_80101314.c "[[func_80101314]]") | 1 |
 | `code_80101330` | `0x000B76F0` | `0x80101330` | 28 bytes | `inferred_slot_857C0` | 1: [func\_80101330](../progress/src/func_80101330.c "[[func_80101330]]") | 1 |
-| `code_8010134C` | `0x000B770C` | `0x8010134C` | 80 bytes | `inferred_slot_857C0` | 1: [func\_8010134C](../progress/src/func_8010134C.c "[[func_8010134C]]") | 1 |
+| `code_8010134C` | `0x000B770C` | `0x8010134C` | 80 bytes | `inferred_slot_857C0` | 1: `func_8010134C` | 1 |
 | `code_8010139C` | `0x000B775C` | `0x8010139C` | 284 bytes | `inferred_slot_857C0` | 1: [allocLinkedSlots](../progress/src/allocLinkedSlots.c "[[allocLinkedSlots]]") | 1 |
 | `code_801014B8` | `0x000B7878` | `0x801014B8` | 64 bytes | `inferred_slot_857C0` | 1: `func_801014B8` | 1 |
 | `code_801014F8` | `0x000B78B8` | `0x801014F8` | 100 bytes | `inferred_slot_857C0` | 1: [acquirePoolObject](../progress/src/acquirePoolObject.c "[[acquirePoolObject]]") | 1 |
@@ -159,7 +159,7 @@ The parts of the game file that hold code, and where each is loaded in memory. S
 | `code_801025AC` | `0x000B896C` | `0x801025AC` | 80 bytes | `inferred_slot_857C0` | 1: `func_801025AC` | 1 |
 | `code_801025FC` | `0x000B89BC` | `0x801025FC` | 152 bytes | `inferred_slot_857C0` | 1: `func_801025FC` | 1 |
 | `code_801026A0` | `0x000B8A60` | `0x801026A0` | 68 bytes | `inferred_slot_857C0` | 1: [func\_801026A0](../progress/src/func_801026A0.c "[[func_801026A0]]") | 1 |
-| `code_801026E4` | `0x000B8AA4` | `0x801026E4` | 80 bytes | `inferred_slot_857C0` | 1: [func\_801026E4](../progress/src/func_801026E4.c "[[func_801026E4]]") | 1 |
+| `code_801026E4` | `0x000B8AA4` | `0x801026E4` | 80 bytes | `inferred_slot_857C0` | 1: `func_801026E4` | 1 |
 | `code_80102734` | `0x000B8AF4` | `0x80102734` | 84 bytes | `inferred_slot_857C0` | 1: `func_80102734` | 1 |
 | `code_80102788` | `0x000B8B48` | `0x80102788` | 20 bytes | `inferred_slot_857C0` | 1: [func\_80102788](../progress/src/func_80102788.c "[[func_80102788]]") | 1 |
 | `code_801027A4` | `0x000B8B64` | `0x801027A4` | 20 bytes | `inferred_slot_857C0` | 1: [setEntryWords](../progress/src/setEntryWords.c "[[setEntryWords]]") | 1 |
@@ -195,7 +195,7 @@ The parts of the game file that hold code, and where each is loaded in memory. S
 | `code_80105260` | `0x000BB620` | `0x80105260` | 744 bytes | `inferred_slot_857C0` | 2: [teardownRaceVoices](../progress/src/teardownRaceVoices.c "[[teardownRaceVoices]]"), [loadCommonGameData](../progress/src/loadCommonGameData.c "[[loadCommonGameData]]") | 2 |
 | `code_80105548` | `0x000BB908` | `0x80105548` | 108 bytes | `inferred_slot_857C0` | 1: `func_80105548` | 1 |
 | `code_801055B4` | `0x000BB974` | `0x801055B4` | 96 bytes | `inferred_slot_857C0` | 1: `func_801055B4` | 1 |
-| `code_80105614` | `0x000BB9D4` | `0x80105614` | 80 bytes | `inferred_slot_857C0` | 1: [func\_80105614](../progress/src/func_80105614.c "[[func_80105614]]") | 1 |
+| `code_80105614` | `0x000BB9D4` | `0x80105614` | 80 bytes | `inferred_slot_857C0` | 1: `func_80105614` | 1 |
 | `code_80105664` | `0x000BBA24` | `0x80105664` | 960 bytes | `inferred_slot_857C0` | 1: [loadSceneParts](../progress/src/loadSceneParts.c "[[loadSceneParts]]") | 1 |
 | `code_80105A24` | `0x000BBDE4` | `0x80105A24` | 284 bytes | `inferred_slot_857C0` | 1: [releaseRacerAssets](../progress/src/releaseRacerAssets.c "[[releaseRacerAssets]]") | 1 |
 | `code_80105B40` | `0x000BBF00` | `0x80105B40` | 828 bytes | `inferred_slot_857C0` | 1: [loadRacerStreams](../progress/src/loadRacerStreams.c "[[loadRacerStreams]]") | 1 |
