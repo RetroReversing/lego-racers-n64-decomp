@@ -8,13 +8,15 @@ Code that came with the console's SDK or another library, not written for this g
 
 | Library | Version | Functions | Code |
 | --- | --- | --- | --- |
-| libultra |  | 22: `osCreatePiManager`, `__osDisableInt`, `__osEPiRawStartDma`, `osCartRomInit`, `osAiSetFrequency`, … | 8,352 bytes |
 | libultra C library | libultra 2.0J–2.0L | 14: `alAuxBusPull`, `_ldexpf`, `alMainBusPull`, `alSavePull`, `alLink`, … | 1,428 bytes |
+| decompals/ultralib e24c836796df |  | 13: `__osDisableInt`, `osAiSetFrequency`, `_Printf`, `_Litob`, `_Ldtob`, … | 6,968 bytes |
 | libultra handwritten assembly | libultra 2.0I–2.0L | 10: `__osRestoreInt`, `osGetCount`, `__osSetCompare`, `__osProbeTLB`, `osUnmapTLBAll`, … | 448 bytes |
+| libultra |  | 7: `osPfsFileState`, `osPfsFindFile`, `osPfsFreeBlocks`, `osPfsInitPak`, `__osPfsRequestOneChannel`, … | 2,768 bytes |
 | libultra C library | libultra 2.0J | 5: `guMtxF2L`, `guMtxL2F`, `guMtxIdentF`, `guMtxIdent`, `strlen` | 676 bytes |
-| libc |  | 3: `_Printf`, `_Litob`, `_Ldtob` | 3,060 bytes |
+| libultra 2.0D |  | 4: `setInterruptState`, `__osEPiRawStartDma`, `osCartRomInit`, `__osEnqueueAndYield` | 1,292 bytes |
 | libgcc C runtime | libgcc build A | 3: `func_80024070`, `func_80024660`, `func_80024BF0` | 4,196 bytes |
-| libultra 2.0D |  | 1: `setInterruptState` | 160 bytes |
+| LIB 2.0H / LIBGULTR.A / sha256:a208d80b8f279749e2aa2b155bbd9ccbb101e9f5175787dbaf10b0d372fd7413 |  | 2: `osCreateThread`, `osStartThread` | 488 bytes |
+| libultra 2.0H / LIBGULTRA_ROM.A / sha256:57ddc0a4d24548bbf301ad8bb9de60a69e9e79f84fc1024d8e634cac5c048629 |  | 1: `osCreatePiManager` | 400 bytes |
 | naudio |  | 1: [alFxPull](../progress/src/alFxPull.c "[[alFxPull]]") | 884 bytes |
 | libultra handwritten assembly | scheduled data cache invalidation | 1: `osInvalDCache` | 176 bytes |
 | libultra handwritten assembly | scheduled instruction cache invalidation | 1: `osInvalICache` | 116 bytes |
@@ -25,7 +27,6 @@ Code that came with the console's SDK or another library, not written for this g
 | libultra handwritten assembly | scheduler queue pop | 1: `__osPopThread` | 16 bytes |
 | libultra handwritten assembly | overlap-aware scheduled copy | 1: `bcopy` | 796 bytes |
 | libultra handwritten assembly | period GNU assembler: move -> addu | 1: `bcmp` | 272 bytes |
-| decompals/ultralib e24c836796df |  | 1: `corrupted_init` | 344 bytes |
 
 ## Libraries that name themselves
 
@@ -37,13 +38,13 @@ None recognised.
 
 | Address | Function | SDK name | Library | What it does | Recognised by |
 | --- | --- | --- | --- | --- | --- |
-| `0x80015AA0` | `setInterruptState` | `osSetIntMask` | libultra 2.0D |  | Its name |
-| `0x80015B40` | `osCreatePiManager` | `osCreatePiManager` | libultra | Creates and starts the PI manager thread that serialises cartridge DMA and I/O requests sent to its command queue. | Its name |
-| `0x80015CD0` | `__osDisableInt` | `__osDisableInt` | libultra | Disables interrupts and returns the previous interrupt state. | Its name |
+| `0x80015AA0` | `setInterruptState` | `osSetIntMask` | libultra 2.0D |  | Exact bytes |
+| `0x80015B40` | `osCreatePiManager` | `osCreatePiManager` | libultra 2.0H / LIBGULTRA_ROM.A / sha256:57ddc0a4d24548bbf301ad8bb9de60a69e9e79f84fc1024d8e634cac5c048629 | Creates and starts the PI manager thread that serialises cartridge DMA and I/O requests sent to its command queue. | Exact bytes |
+| `0x80015CD0` | `__osDisableInt` | `__osDisableInt` | decompals/ultralib e24c836796df | Disables interrupts and returns the previous interrupt state. | Exact bytes |
 | `0x80015D40` | `__osRestoreInt` | `__osRestoreInt` | libultra handwritten assembly |  | Exact bytes |
-| `0x80015E30` | `__osEPiRawStartDma` | `__osEPiRawStartDma` | libultra | Starts a PI DMA for a device given its handle, setting its bus timings, without locking. | Its name |
-| `0x800160E0` | `osCartRomInit` | `osCartRomInit` | libultra | Initialises and returns the PI handle for the cartridge ROM. | Its name |
-| `0x80016B50` | `osAiSetFrequency` | `osAiSetFrequency` | libultra | Sets the audio DAC output frequency, returning the rate actually used. | Its name |
+| `0x80015E30` | `__osEPiRawStartDma` | `__osEPiRawStartDma` | libultra 2.0D | Starts a PI DMA for a device given its handle, setting its bus timings, without locking. | Exact bytes |
+| `0x800160E0` | `osCartRomInit` | `osCartRomInit` | libultra 2.0D | Initialises and returns the PI handle for the cartridge ROM. | Exact bytes |
+| `0x80016B50` | `osAiSetFrequency` | `osAiSetFrequency` | decompals/ultralib e24c836796df | Sets the audio DAC output frequency, returning the rate actually used. | Exact bytes |
 | `0x80018070` | `alAuxBusPull` | `alAuxBusPull` | libultra C library | Auxiliary bus pull: mixes the output of its sources into the bus buffer. | Exact bytes |
 | `0x80018B08` | `_ldexpf` | `_ldexpf` | libultra C library | Multiplies a float by a power of two (ldexp for float). | Exact bytes |
 | `0x80018E50` | `alMainBusPull` | `alMainBusPull` | libultra C library | Main bus pull: mixes its sources into the main output buffer. | Exact bytes |
@@ -65,28 +66,28 @@ None recognised.
 | `0x8001B720` | `bzero` | `bzero` | libultra handwritten assembly | Sets a block of memory of the given length to zero. | Exact bytes |
 | `0x8001B7F8` | `strlen` | `strlen` | libultra C library | Returns the length of a NUL-terminated string. | Exact bytes |
 | `0x8001B81C` | `memcpy` | `memcpy` | libultra C library | Copies a given number of bytes from source to destination and returns the destination. | Exact bytes |
-| `0x8001B8E0` | `_Printf` | `_Printf` | libc | The core formatter behind sprintf and osSyncPrintf: parses the format string and passes output through a callback. | Its name |
-| `0x8001C310` | `_Litob` | `_Litob` | libc | Converts an integer to text in decimal, octal or hex for printf's %d, %o, %u, %x and %X conversions. | Its name |
+| `0x8001B8E0` | `_Printf` | `_Printf` | decompals/ultralib e24c836796df | The core formatter behind sprintf and osSyncPrintf: parses the format string and passes output through a callback. | Exact bytes |
+| `0x8001C310` | `_Litob` | `_Litob` | decompals/ultralib e24c836796df | Converts an integer to text in decimal, octal or hex for printf's %d, %o, %u, %x and %X conversions. | Exact bytes |
 | `0x8001C560` | `ldiv` | `ldiv` | libultra C library | Divides two longs, returning the quotient and remainder in an ldiv_t. | Exact bytes |
-| `0x8001C720` | `_Ldtob` | `_Ldtob` | libc | Converts a floating-point value to text for printf's %e, %f and %g conversions. | Its name |
-| `0x8001D98C` | `__osEnqueueAndYield` | `__osEnqueueAndYield` | libultra | Saves the running thread's context, queues it and dispatches the next thread. | Its name |
+| `0x8001C720` | `_Ldtob` | `_Ldtob` | decompals/ultralib e24c836796df | Converts a floating-point value to text for printf's %e, %f and %g conversions. | Exact bytes |
+| `0x8001D98C` | `__osEnqueueAndYield` | `__osEnqueueAndYield` | libultra 2.0D | Saves the running thread's context, queues it and dispatches the next thread. | Exact bytes |
 | `0x8001DA94` | `__osEnqueueThread` | `__osEnqueueThread` | libultra handwritten assembly | Inserts a thread into a queue ordered by priority. | Exact bytes |
 | `0x8001DADC` | `__osPopThread` | `__osPopThread` | libultra handwritten assembly |  | Exact bytes |
-| `0x8001DEE0` | `osSetEventMesg` | `osSetEventMesg` | libultra | Associates a system event (SP, DP, VI, PI, SI, timer, pre-NMI...) with a message queue and message to send when it occurs. | Its name |
+| `0x8001DEE0` | `osSetEventMesg` | `osSetEventMesg` | decompals/ultralib e24c836796df | Associates a system event (SP, DP, VI, PI, SI, timer, pre-NMI...) with a message queue and message to send when it occurs. | Exact bytes |
 | `0x8001E1D0` | `bcopy` | `bcopy` | libultra handwritten assembly | Copies a block of bytes from source to destination, handling overlapping buffers. | Exact bytes |
-| `0x8001ED54` | `__scExec` | `__scExec` | libultra | Scheduler helper: starts a task on the RSP (and RDP, for graphics) and marks those units busy. | Its name |
-| `0x8001F2D0` | `osCreateThread` | `osCreateThread` | libultra | Initialises a thread control block with its entry point, argument, stack and priority, leaving it stopped until osStartThread. | Its name |
-| `0x8001F3A0` | `osDestroyThread` | `osDestroyThread` | libultra | Removes a thread from all scheduler queues so it never runs again; destroying the current thread switches to another. | Its name |
-| `0x8001F570` | `osStartThread` | `osStartThread` | libultra | Makes a stopped or new thread runnable, switching to it if it has higher priority than the caller. | Its name |
+| `0x8001ED54` | `__scExec` | `__scExec` | decompals/ultralib e24c836796df | Scheduler helper: starts a task on the RSP (and RDP, for graphics) and marks those units busy. | Exact bytes |
+| `0x8001F2D0` | `osCreateThread` | `osCreateThread` | LIB 2.0H / LIBGULTR.A / sha256:a208d80b8f279749e2aa2b155bbd9ccbb101e9f5175787dbaf10b0d372fd7413 | Initialises a thread control block with its entry point, argument, stack and priority, leaving it stopped until osStartThread. | Exact bytes |
+| `0x8001F3A0` | `osDestroyThread` | `osDestroyThread` | decompals/ultralib e24c836796df | Removes a thread from all scheduler queues so it never runs again; destroying the current thread switches to another. | Exact bytes |
+| `0x8001F570` | `osStartThread` | `osStartThread` | LIB 2.0H / LIBGULTR.A / sha256:a208d80b8f279749e2aa2b155bbd9ccbb101e9f5175787dbaf10b0d372fd7413 | Makes a stopped or new thread runnable, switching to it if it has higher priority than the caller. | Exact bytes |
 | `0x8001F870` | `osGetCount` | `osGetCount` | libultra handwritten assembly |  | Exact bytes |
 | `0x8001FC20` | `__osSetCompare` | `__osSetCompare` | libultra handwritten assembly |  | Exact bytes |
 | `0x8001FC30` | `__osProbeTLB` | `__osProbeTLB` | libultra handwritten assembly | Looks up a virtual address in the TLB and returns its physical address, or -1. | Exact bytes |
 | `0x8001FCF0` | `osUnmapTLBAll` | `osUnmapTLBAll` | libultra handwritten assembly | Invalidates all TLB entries. | Exact bytes |
-| `0x80020C80` | `osPfsAllocateFile` | `osPfsAllocateFile` | libultra | Creates a Controller Pak note of the given company code, game code, name and size. | Its name |
-| `0x80020F8C` | `__osPfsDeclearPage` | `__osPfsDeclearPage` | libultra | Marks a Controller Pak file's pages free. | Its name |
-| `0x800210B0` | `osPfsDeleteFile` | `osPfsDeleteFile` | libultra | Deletes a Controller Pak note and frees its pages. | Its name |
+| `0x80020C80` | `osPfsAllocateFile` | `osPfsAllocateFile` | decompals/ultralib e24c836796df | Creates a Controller Pak note of the given company code, game code, name and size. | Exact bytes |
+| `0x80020F8C` | `__osPfsDeclearPage` | `__osPfsDeclearPage` | decompals/ultralib e24c836796df | Marks a Controller Pak file's pages free. | Exact bytes |
+| `0x800210B0` | `osPfsDeleteFile` | `osPfsDeleteFile` | decompals/ultralib e24c836796df | Deletes a Controller Pak note and frees its pages. | Exact bytes |
 | `0x8002125C` | `__osPfsReleasePages` | `__osPfsReleasePages` | libultra C library | Frees a file's pages in the Controller Pak's inode table. | Exact bytes |
-| `0x800212D0` | `osPfsReadWriteFile` | `osPfsReadWriteFile` | libultra | Reads or writes bytes of a Controller Pak note at an offset. | Its name |
+| `0x800212D0` | `osPfsReadWriteFile` | `osPfsReadWriteFile` | decompals/ultralib e24c836796df | Reads or writes bytes of a Controller Pak note at an offset. | Exact bytes |
 | `0x80021710` | `osPfsFileState` | `osPfsFileState` | libultra | Fills a state structure with a Controller Pak note's size, codes and name. | Its name |
 | `0x800218B0` | `osPfsFindFile` | `osPfsFindFile` | libultra | Looks up a Controller Pak note by codes and name and returns its file number. | Its name |
 | `0x80021D50` | `osPfsFreeBlocks` | `osPfsFreeBlocks` | libultra | Returns the number of free bytes on the Controller Pak. | Its name |
@@ -103,6 +104,6 @@ None recognised.
 | `0x80023F30` | `__osSetFpcCsr` | `__osSetFpcCsr` | libultra handwritten assembly |  | Exact bytes |
 | `0x80023F40` | `__osSetSR` | `__osSetSR` | libultra handwritten assembly |  | Exact bytes |
 | `0x80024010` | `osMapTLBRdb` | `osMapTLBRdb` | libultra handwritten assembly | Maps a TLB entry over the rdb debug port's address range for host communication. | Exact bytes |
-| `0x80024070` | `func_80024070` | `__divdi3` | libgcc C runtime |  | Its name |
-| `0x80024660` | `func_80024660` | `__udivdi3` | libgcc C runtime |  | Its name |
-| `0x80024BF0` | `func_80024BF0` | `__umoddi3` | libgcc C runtime |  | Its name |
+| `0x80024070` | `func_80024070` | `__divdi3` | libgcc C runtime |  | Exact bytes |
+| `0x80024660` | `func_80024660` | `__udivdi3` | libgcc C runtime |  | Exact bytes |
+| `0x80024BF0` | `func_80024BF0` | `__umoddi3` | libgcc C runtime |  | Exact bytes |
